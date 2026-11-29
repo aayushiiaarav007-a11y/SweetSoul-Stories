@@ -34,7 +34,9 @@
       "Subscribe for daily proof that the world still has soft edges.",
       "Subscribe — the next small, sweet thing is one day away.",
       "If your day got a little better, that's all we wanted. Subscribe for more.",
-      "If you smiled, that's the whole job done. Subscribe for more."
+      "If you smiled, that's the whole job done. Subscribe for more.",
+      "Stay for tomorrow's story. It's just as soft as this one.",
+      "We'll be back tomorrow with another one. Follow so you don't miss it."
     ],
     "desc_ctas": [
       "New wholesome moment every single day. Hit subscribe.",
@@ -49,7 +51,8 @@
       "Subscribe and let something gentle reach you every day.",
       "If this made your day, subscribing takes two seconds and keeps them coming.",
       "Subscribe — one small, kind story lands here every single day.",
-      "If you want more of this in your feed, subscribing is the whole trick."
+      "If you want more of this in your feed, subscribing is the whole trick.",
+      "Follow for the softest thirty seconds of your day, daily."
     ],
     "desc_openers": [
       "Saving this one for a rough day. {teaser}",
@@ -66,7 +69,8 @@
       "Some days you just need a {anchor_lc} video like this. {teaser}",
       "{teaser} Watch to the end — the last few seconds are the whole thing.",
       "{teaser} Pure, simple, wholesome joy in under a minute.",
-      "{teaser} Watch it twice — the second time is even sweeter."
+      "{teaser} Watch it twice — the second time is even sweeter.",
+      "{anchor} moments like this are why the internet is worth it. {teaser}"
     ],
     "desc_questions": [
       "What was the exact second that got you? Comment the timestamp 👇",
@@ -89,7 +93,8 @@
       "Comment 🥹 if the ending got you too.",
       "Who should see this today? Tag them.",
       "Would your pet do the same thing? Tell us below 👇",
-      "First time here? Say hello in the comments 👋"
+      "First time here? Say hello in the comments 👋",
+      "Be honest — how many times did you rewatch? Comment the number 👇"
     ],
     "flashes": [
       "FAST ASLEEP",
@@ -138,7 +143,10 @@
       "SO CAREFUL",
       "PROUD OF HER",
       "NO STOPPING HIM",
-      "HE DID IT"
+      "HE DID IT",
+      "OUT COLD",
+      "COMMITTED",
+      "DID YOU SEE"
     ],
     "hooks": [
       "This tiny thing changed one family forever.",
@@ -233,7 +241,8 @@
       "This little puppy just became everyone's favorite hero.",
       "He does not know he is being kind. He just is.",
       "This is going to be your favourite thirty seconds today.",
-      "It started with a sound at the door."
+      "It started with a sound at the door.",
+      "This one is for anyone having a hard week."
     ],
     "pinned_comments": [
       "Sound on is a completely different video, by the way 🔊",
@@ -257,7 +266,8 @@
       "Watched it again while uploading it. No regrets.",
       "We watched this 6 times before uploading it. Sorry not sorry 🐾",
       "Tag the person who sends you every animal video. It's their turn.",
-      "Saving this one for a bad day. Recommend you do the same."
+      "Saving this one for a bad day. Recommend you do the same.",
+      "Okay but the part at the end though 🥹 What was your favourite second?"
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -272,7 +282,8 @@
       "TINY BUT MIGHTY",
       "GUARDING HIS BABY",
       "FIRST SOFT BED",
-      "THE SOFTEST THING"
+      "THE SOFTEST THING",
+      "THE ENDING THOUGH"
     ],
     "title_patterns": [
       "{core} | Daily Dose Of Cute",
@@ -287,7 +298,8 @@
       "{core} | Proof The Internet Is Fine",
       "{core} | Wholesome {anchor}",
       "{core} | {anchor} Done Right",
-      "How Is This Real 🥺 {core}"
+      "How Is This Real 🥺 {core}",
+      "{core} | {anchor} Compilation Worthy"
     ],
     "topics": [
       "a puppy meeting a puddle and deciding to sit in it",
@@ -412,12 +424,14 @@
       "a toddler brushing a very tolerant cat",
       "a puppy and a goat who both think they are dogs",
       "a cat who wakes the family at the exact same minute daily",
-      "a puppy trying to fit in a box three sizes too small"
+      "a puppy trying to fit in a box three sizes too small",
+      "a puppy and kitten cuddling under a warm blanket"
     ],
     "voices": [
       "en-GB-SoniaNeural",
       "en-US-JennyNeural",
-      "en-US-EmmaNeural"
+      "en-US-EmmaNeural",
+      "en-US-MichelleNeural"
     ]
   }
 }
