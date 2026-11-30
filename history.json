@@ -1,8 +1,8 @@
 {
   "cycles": {
     "ctas": 25,
-    "desc_ctas": 35,
-    "desc_openers": 31,
+    "desc_ctas": 36,
+    "desc_openers": 32,
     "desc_questions": 25,
     "flashes": 11,
     "hooks": 4,
@@ -10,7 +10,7 @@
     "screen_hooks": 7,
     "title_patterns": 14,
     "topics": 3,
-    "voices": 95
+    "voices": 96
   },
   "used": {
     "ctas": [
@@ -40,48 +40,19 @@
       "If this made you smile, SweetSoul Stories has one of these for you daily.",
       "Save this channel for the days you need something soft. Subscribe.",
       "Follow along, and tomorrow we'll find another one of these together.",
-      "Stick around. The next one is just as soft as this."
+      "Stick around. The next one is just as soft as this.",
+      "One good thing a day. Subscribe and let us handle it.",
+      "New story, same warmth, every day. Subscribe so you don't miss it."
     ],
     "desc_ctas": [
-      "New wholesome moment every single day. Hit subscribe.",
-      "Follow SweetSoul Stories for daily feel-good animal and baby moments.",
-      "Hit subscribe — we post a fresh dose of cute daily, and you don't want to miss tomorrow's.",
-      "Subscribe to SweetSoul Stories for a new heartwarming moment every single day.",
-      "One good thing a day. Subscribe and we'll handle the rest.",
-      "We post daily. Subscribing means the next one finds you without looking.",
-      "New wholesome story every day. Subscribe so the next one finds you.",
-      "There is a new one of these tomorrow. Subscribe so you catch it.",
-      "Subscribe for daily proof that the world still has soft edges.",
-      "Subscribe and let something gentle reach you every day.",
-      "If this made your day, subscribing takes two seconds and keeps them coming.",
-      "Subscribe — one small, kind story lands here every single day.",
-      "If you want more of this in your feed, subscribing is the whole trick.",
-      "Follow for the softest thirty seconds of your day, daily.",
-      "Subscribe for your daily dose of joy — one small, sweet story at a time.",
-      "Subscribe — this channel exists for exactly the day you're having."
+      "Subscribe to SweetSoul Stories for a new heartwarming moment every single day."
     ],
     "desc_openers": [
-      "Saving this one for a rough day. {teaser}",
-      "A very short {anchor_lc} story with a very large heart. {teaser}",
-      "We rewatched this more times than we should admit. {teaser}",
-      "If you needed a reason to smile today, here it is. {teaser}",
-      "{teaser} The kind of clip you send to one specific person.",
-      "{teaser} Small moment, disproportionate effect on your mood.",
-      "{teaser} Thirty seconds of {anchor_lc} that asks nothing of you.",
-      "This one melted us. {teaser}",
-      "This is the soft part of the internet. {teaser}",
-      "Here is your {anchor_lc} moment for today. {teaser}",
-      "{teaser} This is the kind of {anchor_lc} moment that makes your whole day better.",
-      "Some days you just need a {anchor_lc} video like this. {teaser}",
-      "{teaser} Watch to the end — the last few seconds are the whole thing.",
-      "{teaser} Pure, simple, wholesome joy in under a minute.",
-      "{teaser} Watch it twice — the second time is even sweeter.",
-      "{anchor} moments like this are why the internet is worth it. {teaser}",
-      "{teaser} Nothing dramatic happens here, and that is exactly the point.",
-      "{anchor} alert: {teaser}"
+      "{teaser} This is the kind of {anchor_lc} moment that makes your whole day better."
     ],
     "desc_questions": [
-      "What should we call this little one? Best comment wins 🏆"
+      "What should we call this little one? Best comment wins 🏆",
+      "Comment where you're watching from — we love seeing the map fill up 🌍"
     ],
     "flashes": [
       "FAST ASLEEP",
@@ -139,7 +110,10 @@
       "OKAY THEN",
       "OH NO 😭",
       "SO MUCH TRYING",
-      "PLOT TWIST"
+      "PLOT TWIST",
+      "HER SPOT",
+      "PROUD OF HIM",
+      "SHE'S HAD ENOUGH"
     ],
     "hooks": [
       "This tiny thing changed one family forever.",
@@ -237,7 +211,8 @@
       "It started with a sound at the door.",
       "This one is for anyone having a hard week.",
       "Confidence: enormous. Coordination: none.",
-      "Small paws, enormous heart."
+      "Small paws, enormous heart.",
+      "This is what trust looks like when it is brand new."
     ],
     "pinned_comments": [
       "Sound on is a completely different video, by the way 🔊",
@@ -264,7 +239,8 @@
       "Saving this one for a bad day. Recommend you do the same.",
       "Okay but the part at the end though 🥹 What was your favourite second?",
       "We read every comment on this channel. Say something and find out.",
-      "Rate the ending out of 10 — I'm giving it a firm 10."
+      "Rate the ending out of 10 — I'm giving it a firm 10.",
+      "Name this little one. We're taking suggestions seriously."
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -282,7 +258,8 @@
       "THE SOFTEST THING",
       "THE ENDING THOUGH",
       "THIS MELTED ME",
-      "JUST WAIT 🥺"
+      "JUST WAIT 🥺",
+      "THE GENTLEST BOY"
     ],
     "title_patterns": [
       "{core} | Daily Dose Of Cute",
@@ -300,7 +277,8 @@
       "How Is This Real 🥺 {core}",
       "{core} | {anchor} Compilation Worthy",
       "{core} 💛 Wholesome {anchor}",
-      "The Internet Loves This {anchor} | {core}"
+      "The Internet Loves This {anchor} | {core}",
+      "{anchor}: {core} — Stay Till The End"
     ],
     "topics": [
       "a puppy meeting a puddle and deciding to sit in it",
@@ -428,14 +406,10 @@
       "a puppy trying to fit in a box three sizes too small",
       "a puppy and kitten cuddling under a warm blanket",
       "a puppy's first autumn and a very large pile of leaves",
-      "a puppy trying to carry a stick far too big for him"
+      "a puppy trying to carry a stick far too big for him",
+      "a kitten meeting the family's old gentle dog"
     ],
     "voices": [
-      "en-GB-SoniaNeural",
-      "en-US-JennyNeural",
-      "en-US-EmmaNeural",
-      "en-US-MichelleNeural",
-      "en-US-AnaNeural",
       "en-US-AriaNeural"
     ]
   }
