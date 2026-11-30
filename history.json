@@ -42,17 +42,22 @@
       "Follow along, and tomorrow we'll find another one of these together.",
       "Stick around. The next one is just as soft as this.",
       "One good thing a day. Subscribe and let us handle it.",
-      "New story, same warmth, every day. Subscribe so you don't miss it."
+      "New story, same warmth, every day. Subscribe so you don't miss it.",
+      "Subscribe — there's a new little moment here every single morning.",
+      "Tomorrow's story is already waiting for you. Follow along."
     ],
     "desc_ctas": [
-      "Subscribe to SweetSoul Stories for a new heartwarming moment every single day."
+      "Subscribe to SweetSoul Stories for a new heartwarming moment every single day.",
+      "New wholesome moment every single day. Hit subscribe."
     ],
     "desc_openers": [
-      "{teaser} This is the kind of {anchor_lc} moment that makes your whole day better."
+      "{teaser} This is the kind of {anchor_lc} moment that makes your whole day better.",
+      "{anchor} alert: {teaser}"
     ],
     "desc_questions": [
       "What should we call this little one? Best comment wins 🏆",
-      "Comment where you're watching from — we love seeing the map fill up 🌍"
+      "Comment where you're watching from — we love seeing the map fill up 🌍",
+      "Who should see this today? Tag them."
     ],
     "flashes": [
       "FAST ASLEEP",
@@ -113,7 +118,10 @@
       "PLOT TWIST",
       "HER SPOT",
       "PROUD OF HIM",
-      "SHE'S HAD ENOUGH"
+      "SHE'S HAD ENOUGH",
+      "ALWAYS GENTLE",
+      "NO SHARING",
+      "AWWW"
     ],
     "hooks": [
       "This tiny thing changed one family forever.",
@@ -212,7 +220,8 @@
       "This one is for anyone having a hard week.",
       "Confidence: enormous. Coordination: none.",
       "Small paws, enormous heart.",
-      "This is what trust looks like when it is brand new."
+      "This is what trust looks like when it is brand new.",
+      "This is the part of the day everyone waits for."
     ],
     "pinned_comments": [
       "Sound on is a completely different video, by the way 🔊",
@@ -240,7 +249,8 @@
       "Okay but the part at the end though 🥹 What was your favourite second?",
       "We read every comment on this channel. Say something and find out.",
       "Rate the ending out of 10 — I'm giving it a firm 10.",
-      "Name this little one. We're taking suggestions seriously."
+      "Name this little one. We're taking suggestions seriously.",
+      "New here? Welcome. We do this every single day 🐾"
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -259,7 +269,8 @@
       "THE ENDING THOUGH",
       "THIS MELTED ME",
       "JUST WAIT 🥺",
-      "THE GENTLEST BOY"
+      "THE GENTLEST BOY",
+      "PURE JOY INCOMING"
     ],
     "title_patterns": [
       "{core} | Daily Dose Of Cute",
@@ -278,7 +289,8 @@
       "{core} | {anchor} Compilation Worthy",
       "{core} 💛 Wholesome {anchor}",
       "The Internet Loves This {anchor} | {core}",
-      "{anchor}: {core} — Stay Till The End"
+      "{anchor}: {core} — Stay Till The End",
+      "Not A Dry Eye | {core}"
     ],
     "topics": [
       "a puppy meeting a puddle and deciding to sit in it",
@@ -407,10 +419,12 @@
       "a puppy and kitten cuddling under a warm blanket",
       "a puppy's first autumn and a very large pile of leaves",
       "a puppy trying to carry a stick far too big for him",
-      "a kitten meeting the family's old gentle dog"
+      "a kitten meeting the family's old gentle dog",
+      "a dog who saved his own dinner to share with a stray"
     ],
     "voices": [
-      "en-US-AriaNeural"
+      "en-US-AriaNeural",
+      "en-US-MichelleNeural"
     ]
   }
 }
