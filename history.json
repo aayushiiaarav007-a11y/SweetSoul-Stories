@@ -46,23 +46,28 @@
       "Subscribe — there's a new little moment here every single morning.",
       "Tomorrow's story is already waiting for you. Follow along.",
       "Subscribe to SweetSoul Stories — a new little moment like this every day.",
-      "Subscribe to SweetSoul Stories and let the good part reach you daily."
+      "Subscribe to SweetSoul Stories and let the good part reach you daily.",
+      "Follow for more of this. Tomorrow's is already written.",
+      "Follow SweetSoul Stories — we keep the gentle ones coming."
     ],
     "desc_ctas": [
       "Subscribe to SweetSoul Stories for a new heartwarming moment every single day.",
       "New wholesome moment every single day. Hit subscribe.",
-      "There is a new one of these tomorrow. Subscribe so you catch it."
+      "There is a new one of these tomorrow. Subscribe so you catch it.",
+      "Follow SweetSoul Stories for daily feel-good animal and baby moments."
     ],
     "desc_openers": [
       "{teaser} This is the kind of {anchor_lc} moment that makes your whole day better.",
       "{anchor} alert: {teaser}",
-      "{teaser} Pure, simple, wholesome joy in under a minute."
+      "{teaser} Pure, simple, wholesome joy in under a minute.",
+      "This one melted us. {teaser}"
     ],
     "desc_questions": [
       "What should we call this little one? Best comment wins 🏆",
       "Comment where you're watching from — we love seeing the map fill up 🌍",
       "Who should see this today? Tag them.",
-      "If this is your kind of thing, comment 🐾 and we'll make more."
+      "If this is your kind of thing, comment 🐾 and we'll make more.",
+      "Rate this little one out of 10. No wrong answers."
     ],
     "flashes": [
       "FAST ASLEEP",
@@ -129,7 +134,10 @@
       "AWWW",
       "OH DEAR 😅",
       "HIS OWN WAY",
-      "PHYSICS WHO"
+      "PHYSICS WHO",
+      "BEST FRIENDS",
+      "PROTECT THEM BOTH",
+      "NOBODY MOVES"
     ],
     "hooks": [
       "This tiny thing changed one family forever.",
@@ -230,7 +238,8 @@
       "Small paws, enormous heart.",
       "This is what trust looks like when it is brand new.",
       "This is the part of the day everyone waits for.",
-      "The way this baby laughs will instantly make your day."
+      "The way this baby laughs will instantly make your day.",
+      "One small moment, one enormous amount of love."
     ],
     "pinned_comments": [
       "Sound on is a completely different video, by the way 🔊",
@@ -260,7 +269,8 @@
       "Rate the ending out of 10 — I'm giving it a firm 10.",
       "Name this little one. We're taking suggestions seriously.",
       "New here? Welcome. We do this every single day 🐾",
-      "Genuine question: how did nobody cry filming this?"
+      "Genuine question: how did nobody cry filming this?",
+      "Be honest, how many times did you watch this? I'll go first: eleven."
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -281,7 +291,8 @@
       "JUST WAIT 🥺",
       "THE GENTLEST BOY",
       "PURE JOY INCOMING",
-      "SHE PICKED THE BABY"
+      "SHE PICKED THE BABY",
+      "WAIT FOR THE END 🥹"
     ],
     "title_patterns": [
       "{core} | Daily Dose Of Cute",
@@ -302,7 +313,8 @@
       "The Internet Loves This {anchor} | {core}",
       "{anchor}: {core} — Stay Till The End",
       "Not A Dry Eye | {core}",
-      "I Watched This 10 Times | {core}"
+      "I Watched This 10 Times | {core}",
+      "{anchor} | {core} ❤️"
     ],
     "topics": [
       "a puppy meeting a puddle and deciding to sit in it",
@@ -433,12 +445,14 @@
       "a puppy trying to carry a stick far too big for him",
       "a kitten meeting the family's old gentle dog",
       "a dog who saved his own dinner to share with a stray",
-      "a baby's first steps guided by a loyal gentle dog"
+      "a baby's first steps guided by a loyal gentle dog",
+      "a kitten who adopted a litter of orphaned puppies"
     ],
     "voices": [
       "en-US-AriaNeural",
       "en-US-MichelleNeural",
-      "en-US-JennyNeural"
+      "en-US-JennyNeural",
+      "en-US-AnaNeural"
     ]
   }
 }
