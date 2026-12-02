@@ -1,6 +1,6 @@
 {
   "cycles": {
-    "ctas": 25,
+    "ctas": 26,
     "desc_ctas": 36,
     "desc_openers": 32,
     "desc_questions": 25,
@@ -14,51 +14,8 @@
   },
   "used": {
     "ctas": [
-      "Every day, one gentle story. Subscribe and let it find you.",
-      "Come for one story, stay for the daily ones. Subscribe.",
-      "Follow SweetSoul Stories for your daily dose of joy.",
-      "Stay a while. We post something gentle here every day.",
-      "There is more where this came from. Subscribe and find out.",
-      "Subscribe for more of the quiet, lovely parts of the internet.",
-      "Subscribe for one small, kind story a day. That's all we do here.",
-      "That's today's dose of soft. Follow for tomorrow's.",
-      "There's a new sweet story here every single day. Come back tomorrow.",
-      "Subscribe, and tomorrow this will find you again.",
-      "Subscribe, and let us hand you one good thing every single day.",
-      "Follow now, and tomorrow's story will be waiting for you.",
-      "New story every day, no exceptions. Follow SweetSoul Stories.",
-      "Come back tomorrow. There's always another small moment worth seeing.",
-      "Follow SweetSoul Stories — tiny stories, big hearts, daily.",
-      "That's all for today. Follow along and we'll see you tomorrow.",
-      "Subscribe and let something gentle find you every day.",
-      "Subscribe for daily proof that the world still has soft edges.",
-      "Subscribe — the next small, sweet thing is one day away.",
-      "If your day got a little better, that's all we wanted. Subscribe for more.",
-      "If you smiled, that's the whole job done. Subscribe for more.",
-      "Stay for tomorrow's story. It's just as soft as this one.",
-      "We'll be back tomorrow with another one. Follow so you don't miss it.",
-      "If this made you smile, SweetSoul Stories has one of these for you daily.",
-      "Save this channel for the days you need something soft. Subscribe.",
-      "Follow along, and tomorrow we'll find another one of these together.",
-      "Stick around. The next one is just as soft as this.",
-      "One good thing a day. Subscribe and let us handle it.",
-      "New story, same warmth, every day. Subscribe so you don't miss it.",
-      "Subscribe — there's a new little moment here every single morning.",
-      "Tomorrow's story is already waiting for you. Follow along.",
-      "Subscribe to SweetSoul Stories — a new little moment like this every day.",
-      "Subscribe to SweetSoul Stories and let the good part reach you daily.",
-      "Follow for more of this. Tomorrow's is already written.",
-      "Follow SweetSoul Stories — we keep the gentle ones coming.",
-      "Subscribe for the quiet, lovely corner of your feed.",
-      "If you needed this today, subscribe — we'll be here again tomorrow.",
-      "SweetSoul Stories, every day, for the days you need something kind.",
-      "Follow along — the next tiny story is already waiting.",
-      "One tiny story a day, every day. Subscribe so you catch the next.",
-      "If this was your favourite thirty seconds today, subscribe for tomorrow's.",
-      "Stay with SweetSoul Stories. There's always another gentle one coming.",
       "Follow for daily reminders that small things carry a lot of love.",
-      "One small, sweet story every day. Subscribe and we'll see you tomorrow.",
-      "If that helped even a little, subscribe and we'll do it again tomorrow."
+      "Tomorrow's story is already waiting for you. Follow along."
     ],
     "desc_ctas": [
       "Subscribe to SweetSoul Stories for a new heartwarming moment every single day.",
@@ -69,7 +26,8 @@
       "New wholesome story every day. Subscribe so the next one finds you.",
       "Subscribe for daily proof that the world still has soft edges.",
       "Subscribe — one small, kind story lands here every single day.",
-      "Follow for the softest thirty seconds of your day, daily."
+      "Follow for the softest thirty seconds of your day, daily.",
+      "Subscribe — this channel exists for exactly the day you're having."
     ],
     "desc_openers": [
       "{teaser} This is the kind of {anchor_lc} moment that makes your whole day better.",
@@ -80,7 +38,8 @@
       "{teaser} Watch to the end — the last few seconds are the whole thing.",
       "If you needed a reason to smile today, here it is. {teaser}",
       "Here is your {anchor_lc} moment for today. {teaser}",
-      "A very short {anchor_lc} story with a very large heart. {teaser}"
+      "A very short {anchor_lc} story with a very large heart. {teaser}",
+      "{teaser} Small moment, disproportionate effect on your mood."
     ],
     "desc_questions": [
       "What should we call this little one? Best comment wins 🏆",
@@ -92,7 +51,8 @@
       "Who else needed this today? Say hi in the comments 👋",
       "What was the exact second that got you? Comment the timestamp 👇",
       "What is your pet's most ridiculous habit? Comment below.",
-      "Did this make you smile? Drop a ❤️ in the comments so we know!"
+      "Did this make you smile? Drop a ❤️ in the comments so we know!",
+      "Would your pet do the same thing? Tell us below 👇"
     ],
     "flashes": [
       "FAST ASLEEP",
@@ -177,7 +137,10 @@
       "DIDN'T SEE IT",
       "ZERO FEAR",
       "TAIL GOING WILD",
-      "SO SMALL"
+      "SO SMALL",
+      "HERE IT COMES",
+      "BRAVE TODAY",
+      "NO BRAKES"
     ],
     "hooks": [
       "This tiny thing changed one family forever.",
@@ -284,14 +247,16 @@
       "He is trying so hard and it is going so badly.",
       "This one is going to sit with you for a while.",
       "She had no idea he'd been waiting by the door all morning.",
-      "Watch till the very end — it gets even better."
+      "Watch till the very end — it gets even better.",
+      "Watch how she waits for him. She always waits."
     ],
     "pinned_comments": [
       "Sound on is a completely different video, by the way 🔊",
       "Genuine question: who is cuter here? Reply with your pick 👇",
       "New here? Welcome. We do this every single day 🐾",
       "Genuine question: how did nobody cry filming this?",
-      "One word for how this made you feel. Mine was 'oh'."
+      "One word for how this made you feel. Mine was 'oh'.",
+      "Small channel, real replies. Comment and we'll talk 🐾"
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -318,7 +283,8 @@
       "WATCH HIM THINK",
       "HE THINKS HE'S BIG",
       "NOT A SINGLE PLAN",
-      "FULL COMMITMENT"
+      "FULL COMMITMENT",
+      "WATCH WHAT HE DOES"
     ],
     "title_patterns": [
       "{core} | Daily Dose Of Cute",
@@ -345,7 +311,8 @@
       "{core} | Tiny Heart, Huge Moment",
       "{core} (This Got Me) | {anchor}",
       "{core} — And It Gets Better",
-      "{anchor} - {core}"
+      "{anchor} - {core}",
+      "The Sweetest {anchor} | {core}"
     ],
     "topics": [
       "a puppy meeting a puddle and deciding to sit in it",
@@ -482,12 +449,14 @@
       "a kitten who insists on supervising bath time",
       "a puppy discovering snow for the first time",
       "a puppy learning to fetch and bringing back the wrong thing",
-      "a rescue dog sleeping in a real bed for the first time"
+      "a rescue dog sleeping in a real bed for the first time",
+      "an old dog teaching a clumsy puppy how to be calm"
     ],
     "voices": [
       "en-US-EmmaNeural",
       "en-US-AnaNeural",
-      "en-US-AriaNeural"
+      "en-US-AriaNeural",
+      "en-US-JennyNeural"
     ]
   }
 }
