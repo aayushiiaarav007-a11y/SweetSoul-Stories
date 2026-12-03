@@ -30,7 +30,8 @@
       "Tell someone this story tonight, and subscribe for the next one.",
       "Every story here carries a lesson. Subscribe and collect them all.",
       "Subscribe for a brand-new story every single day!",
-      "If your children enjoyed this, subscribe — there is a new one waiting."
+      "If your children enjoyed this, subscribe — there is a new one waiting.",
+      "There are many more stories like this one. Subscribe so you do not miss them."
     ],
     "topics": [
       [
@@ -252,6 +253,10 @@
       [
         "truthfulness",
         "a girl who invents a story and watches it grow out of control"
+      ],
+      [
+        "persistence",
+        "a girl who tries ninety-nine times to light a lamp in the wind"
       ]
     ]
   }
