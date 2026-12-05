@@ -33,15 +33,19 @@
       "That's today's dose of soft. Follow for tomorrow's.",
       "Follow SweetSoul Stories — we keep the gentle ones coming.",
       "Subscribe to SweetSoul Stories and let the good part reach you daily.",
-      "There's a new sweet story here every single day. Come back tomorrow."
+      "There's a new sweet story here every single day. Come back tomorrow.",
+      "One good thing a day. Subscribe and let us handle it.",
+      "If you needed this today, subscribe — we'll be here again tomorrow."
     ],
     "desc_ctas": [
       "Subscribe to SweetSoul Stories for a new heartwarming moment every single day.",
       "Subscribe for daily proof that the world still has soft edges.",
-      "Hit subscribe — we post a fresh dose of cute daily, and you don't want to miss tomorrow's."
+      "Hit subscribe — we post a fresh dose of cute daily, and you don't want to miss tomorrow's.",
+      "Subscribe and let something gentle reach you every day."
     ],
     "desc_openers": [
-      "Some days you just need a {anchor_lc} video like this. {teaser}"
+      "Some days you just need a {anchor_lc} video like this. {teaser}",
+      "{teaser} Small moment, disproportionate effect on your mood."
     ],
     "desc_questions": [
       "What should we call this little one? Best comment wins 🏆",
@@ -63,7 +67,8 @@
       "First time here? Say hello in the comments 👋",
       "One word for how this made you feel. Go 👇",
       "Did you watch with the sound on or off? Genuinely curious 👇",
-      "Be honest — how many times did you rewatch? Comment the number 👇"
+      "Be honest — how many times did you rewatch? Comment the number 👇",
+      "On a scale of 1-10, how cute was that? Comment your score!"
     ],
     "flashes": [
       "FAST ASLEEP",
@@ -178,7 +183,10 @@
       "THERE SHE IS",
       "THAT'S THE ONE",
       "ON DUTY",
-      "THERE IT IS"
+      "THERE IT IS",
+      "TINY YAWN",
+      "TOGETHER NOW",
+      "RIGHT HERE"
     ],
     "hooks": [
       "This tiny thing changed one family forever.",
@@ -295,7 +303,8 @@
       "The whole house went quiet when this happened.",
       "This is the good part of the internet.",
       "One tiny decision, and two lives got better.",
-      "Nobody expected the baby to react like that."
+      "Nobody expected the baby to react like that.",
+      "This tiny kitten just did something nobody saw coming."
     ],
     "pinned_comments": [
       "Sound on is a completely different video, by the way 🔊",
@@ -312,7 +321,8 @@
       "Tag the person who sends you every animal video. It's their turn.",
       "What should tomorrow's story be about? Best idea gets made.",
       "Name this little one. We're taking suggestions seriously.",
-      "If you made it to the end, you're my favourite kind of person 🤍"
+      "If you made it to the end, you're my favourite kind of person 🤍",
+      "Cat person or dog person? Deciding this in the comments today."
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -349,7 +359,8 @@
       "SOUND ON 🔊",
       "SOMEBODY PICKED HIM",
       "TWO SECONDS IN 🥹",
-      "FOR A HARD DAY"
+      "FOR A HARD DAY",
+      "EVERY SINGLE MORNING"
     ],
     "title_patterns": [
       "{core} | Daily Dose Of Cute",
@@ -386,7 +397,8 @@
       "{core} | Softest Thing Today",
       "Nobody Expected This | {core}",
       "{core} | Best {anchor} Of The Day",
-      "{anchor} Moment Of The Day | {core}"
+      "{anchor} Moment Of The Day | {core}",
+      "{anchor}: {core} 😭❤️"
     ],
     "topics": [
       "a puppy meeting a puddle and deciding to sit in it",
@@ -533,10 +545,12 @@
       "a puppy discovering rain and trying to bite it",
       "a dog who brings his toy to whoever looks sad",
       "a stray puppy following a child home in the rain",
-      "a puppy who fell asleep holding the toddler's sleeve"
+      "a puppy who fell asleep holding the toddler's sleeve",
+      "two rescue kittens meeting on their first day home"
     ],
     "voices": [
-      "en-US-JennyNeural"
+      "en-US-JennyNeural",
+      "en-US-MichelleNeural"
     ]
   }
 }
