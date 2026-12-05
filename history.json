@@ -37,19 +37,23 @@
       "One good thing a day. Subscribe and let us handle it.",
       "If you needed this today, subscribe — we'll be here again tomorrow.",
       "Stick around. The next one is just as soft as this.",
-      "Subscribe to SweetSoul Stories — a new little moment like this every day."
+      "Subscribe to SweetSoul Stories — a new little moment like this every day.",
+      "Follow for more of this. Tomorrow's is already written.",
+      "SweetSoul Stories, every day, for the days you need something kind."
     ],
     "desc_ctas": [
       "Subscribe to SweetSoul Stories for a new heartwarming moment every single day.",
       "Subscribe for daily proof that the world still has soft edges.",
       "Hit subscribe — we post a fresh dose of cute daily, and you don't want to miss tomorrow's.",
       "Subscribe and let something gentle reach you every day.",
-      "If you want more of this in your feed, subscribing is the whole trick."
+      "If you want more of this in your feed, subscribing is the whole trick.",
+      "New wholesome moment every single day. Hit subscribe."
     ],
     "desc_openers": [
       "Some days you just need a {anchor_lc} video like this. {teaser}",
       "{teaser} Small moment, disproportionate effect on your mood.",
-      "This is the soft part of the internet. {teaser}"
+      "This is the soft part of the internet. {teaser}",
+      "{teaser} The kind of clip you send to one specific person."
     ],
     "desc_questions": [
       "What should we call this little one? Best comment wins 🏆",
@@ -73,7 +77,8 @@
       "Did you watch with the sound on or off? Genuinely curious 👇",
       "Be honest — how many times did you rewatch? Comment the number 👇",
       "On a scale of 1-10, how cute was that? Comment your score!",
-      "Comment 🥹 if the ending got you too."
+      "Comment 🥹 if the ending got you too.",
+      "Does your pet have a habit like this? Tell us about it below."
     ],
     "flashes": [
       "FAST ASLEEP",
@@ -194,7 +199,10 @@
       "RIGHT HERE",
       "NOT MOVING",
       "ALMOST GOT IT",
-      "TOTALLY WORTH IT"
+      "TOTALLY WORTH IT",
+      "FIRST TIME",
+      "THIS ONE HURTS",
+      "SO CLOSE"
     ],
     "hooks": [
       "This tiny thing changed one family forever.",
@@ -313,7 +321,8 @@
       "One tiny decision, and two lives got better.",
       "Nobody expected the baby to react like that.",
       "This tiny kitten just did something nobody saw coming.",
-      "Their first hello turned into their whole friendship."
+      "Their first hello turned into their whole friendship.",
+      "Wait for it, because this will melt your heart."
     ],
     "pinned_comments": [
       "Sound on is a completely different video, by the way 🔊",
@@ -332,7 +341,8 @@
       "Name this little one. We're taking suggestions seriously.",
       "If you made it to the end, you're my favourite kind of person 🤍",
       "Cat person or dog person? Deciding this in the comments today.",
-      "Which second got you? Drop the timestamp and we'll compare."
+      "Which second got you? Drop the timestamp and we'll compare.",
+      "Tag the person who always sends you cute animal videos."
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -371,7 +381,8 @@
       "TWO SECONDS IN 🥹",
       "FOR A HARD DAY",
       "EVERY SINGLE MORNING",
-      "SMALL PAWS BIG HEART"
+      "SMALL PAWS BIG HEART",
+      "MADE MY WHOLE WEEK"
     ],
     "title_patterns": [
       "{core} | Daily Dose Of Cute",
@@ -410,7 +421,8 @@
       "{core} | Best {anchor} Of The Day",
       "{anchor} Moment Of The Day | {core}",
       "{anchor}: {core} 😭❤️",
-      "This Is Why We Love {anchor}s | {core}"
+      "This Is Why We Love {anchor}s | {core}",
+      "{anchor} You Need To See: {core}"
     ],
     "topics": [
       "a puppy meeting a puddle and deciding to sit in it",
@@ -559,12 +571,14 @@
       "a stray puppy following a child home in the rain",
       "a puppy who fell asleep holding the toddler's sleeve",
       "two rescue kittens meeting on their first day home",
-      "a kitten who sleeps in the fruit bowl and refuses to move"
+      "a kitten who sleeps in the fruit bowl and refuses to move",
+      "a puppy who insists on sleeping in the cat's bed"
     ],
     "voices": [
       "en-US-JennyNeural",
       "en-US-MichelleNeural",
-      "en-US-EmmaNeural"
+      "en-US-EmmaNeural",
+      "en-GB-SoniaNeural"
     ]
   }
 }
