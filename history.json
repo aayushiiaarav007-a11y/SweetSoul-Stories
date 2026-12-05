@@ -3,7 +3,7 @@
     "ctas": 26,
     "desc_ctas": 37,
     "desc_openers": 33,
-    "desc_questions": 25,
+    "desc_questions": 26,
     "flashes": 11,
     "hooks": 4,
     "pinned_comments": 20,
@@ -39,7 +39,9 @@
       "Stick around. The next one is just as soft as this.",
       "Subscribe to SweetSoul Stories — a new little moment like this every day.",
       "Follow for more of this. Tomorrow's is already written.",
-      "SweetSoul Stories, every day, for the days you need something kind."
+      "SweetSoul Stories, every day, for the days you need something kind.",
+      "Follow SweetSoul Stories — tiny stories, big hearts, daily.",
+      "Subscribe, and let us hand you one good thing every single day."
     ],
     "desc_ctas": [
       "Subscribe to SweetSoul Stories for a new heartwarming moment every single day.",
@@ -47,38 +49,18 @@
       "Hit subscribe — we post a fresh dose of cute daily, and you don't want to miss tomorrow's.",
       "Subscribe and let something gentle reach you every day.",
       "If you want more of this in your feed, subscribing is the whole trick.",
-      "New wholesome moment every single day. Hit subscribe."
+      "New wholesome moment every single day. Hit subscribe.",
+      "New wholesome story every day. Subscribe so the next one finds you."
     ],
     "desc_openers": [
       "Some days you just need a {anchor_lc} video like this. {teaser}",
       "{teaser} Small moment, disproportionate effect on your mood.",
       "This is the soft part of the internet. {teaser}",
-      "{teaser} The kind of clip you send to one specific person."
+      "{teaser} The kind of clip you send to one specific person.",
+      "{anchor} alert: {teaser}"
     ],
     "desc_questions": [
-      "What should we call this little one? Best comment wins 🏆",
-      "Comment where you're watching from — we love seeing the map fill up 🌍",
-      "Who should see this today? Tag them.",
-      "If this is your kind of thing, comment 🐾 and we'll make more.",
-      "Rate this little one out of 10. No wrong answers.",
-      "Comment 🐾 if you watched this more than once.",
-      "Who else needed this today? Say hi in the comments 👋",
-      "What was the exact second that got you? Comment the timestamp 👇",
-      "What is your pet's most ridiculous habit? Comment below.",
-      "Did this make you smile? Drop a ❤️ in the comments so we know!",
-      "Would your pet do the same thing? Tell us below 👇",
-      "Cat person or dog person? Settle it in the comments.",
-      "What should tomorrow's story be about? We read every comment.",
-      "Tag someone who needs to see this right now.",
-      "Which one would you take home? Comment your pick.",
-      "Which part made you smile the most? Tell us in the comments 👇",
-      "First time here? Say hello in the comments 👋",
-      "One word for how this made you feel. Go 👇",
-      "Did you watch with the sound on or off? Genuinely curious 👇",
-      "Be honest — how many times did you rewatch? Comment the number 👇",
-      "On a scale of 1-10, how cute was that? Comment your score!",
-      "Comment 🥹 if the ending got you too.",
-      "Does your pet have a habit like this? Tell us about it below."
+      "What should tomorrow's story be about? We read every comment."
     ],
     "flashes": [
       "FAST ASLEEP",
@@ -202,7 +184,10 @@
       "TOTALLY WORTH IT",
       "FIRST TIME",
       "THIS ONE HURTS",
-      "SO CLOSE"
+      "SO CLOSE",
+      "WE LOVE HIM",
+      "THE BEST BIT",
+      "LIKE CLOCKWORK"
     ],
     "hooks": [
       "This tiny thing changed one family forever.",
@@ -322,7 +307,8 @@
       "Nobody expected the baby to react like that.",
       "This tiny kitten just did something nobody saw coming.",
       "Their first hello turned into their whole friendship.",
-      "Wait for it, because this will melt your heart."
+      "Wait for it, because this will melt your heart.",
+      "This is what pure joy looks like — and it's adorable."
     ],
     "pinned_comments": [
       "Sound on is a completely different video, by the way 🔊",
@@ -342,7 +328,8 @@
       "If you made it to the end, you're my favourite kind of person 🤍",
       "Cat person or dog person? Deciding this in the comments today.",
       "Which second got you? Drop the timestamp and we'll compare.",
-      "Tag the person who always sends you cute animal videos."
+      "Tag the person who always sends you cute animal videos.",
+      "We read every comment on this channel. Say something and find out."
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -382,7 +369,8 @@
       "FOR A HARD DAY",
       "EVERY SINGLE MORNING",
       "SMALL PAWS BIG HEART",
-      "MADE MY WHOLE WEEK"
+      "MADE MY WHOLE WEEK",
+      "HE FINALLY RELAXED"
     ],
     "title_patterns": [
       "{core} | Daily Dose Of Cute",
@@ -422,7 +410,8 @@
       "{anchor} Moment Of The Day | {core}",
       "{anchor}: {core} 😭❤️",
       "This Is Why We Love {anchor}s | {core}",
-      "{anchor} You Need To See: {core}"
+      "{anchor} You Need To See: {core}",
+      "{core} 🥹 {anchor}"
     ],
     "topics": [
       "a puppy meeting a puddle and deciding to sit in it",
@@ -572,13 +561,15 @@
       "a puppy who fell asleep holding the toddler's sleeve",
       "two rescue kittens meeting on their first day home",
       "a kitten who sleeps in the fruit bowl and refuses to move",
-      "a puppy who insists on sleeping in the cat's bed"
+      "a puppy who insists on sleeping in the cat's bed",
+      "a toddler building a pillow fort for a shy puppy"
     ],
     "voices": [
       "en-US-JennyNeural",
       "en-US-MichelleNeural",
       "en-US-EmmaNeural",
-      "en-GB-SoniaNeural"
+      "en-GB-SoniaNeural",
+      "en-US-AriaNeural"
     ]
   }
 }
