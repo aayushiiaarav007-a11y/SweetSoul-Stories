@@ -45,7 +45,9 @@
       "Every day, one gentle story. Subscribe and let it find you.",
       "New story, same warmth, every day. Subscribe so you don't miss it.",
       "New story every day, no exceptions. Follow SweetSoul Stories.",
-      "Follow along — the next tiny story is already waiting."
+      "Follow along — the next tiny story is already waiting.",
+      "Follow SweetSoul Stories for your daily dose of joy.",
+      "We'll be back tomorrow with another one. Follow so you don't miss it."
     ],
     "desc_ctas": [
       "Subscribe to SweetSoul Stories for a new heartwarming moment every single day.",
@@ -56,7 +58,8 @@
       "New wholesome moment every single day. Hit subscribe.",
       "New wholesome story every day. Subscribe so the next one finds you.",
       "We post daily. Subscribing means the next one finds you without looking.",
-      "If this made your day, subscribing takes two seconds and keeps them coming."
+      "If this made your day, subscribing takes two seconds and keeps them coming.",
+      "Subscribe — this channel exists for exactly the day you're having."
     ],
     "desc_openers": [
       "Some days you just need a {anchor_lc} video like this. {teaser}",
@@ -65,12 +68,14 @@
       "{teaser} The kind of clip you send to one specific person.",
       "{anchor} alert: {teaser}",
       "Saving this one for a rough day. {teaser}",
-      "A very short {anchor_lc} story with a very large heart. {teaser}"
+      "A very short {anchor_lc} story with a very large heart. {teaser}",
+      "{teaser} Watch it twice — the second time is even sweeter."
     ],
     "desc_questions": [
       "What should tomorrow's story be about? We read every comment.",
       "Comment 🐾 if you watched this more than once.",
-      "Did this make you smile? Drop a ❤️ in the comments so we know!"
+      "Did this make you smile? Drop a ❤️ in the comments so we know!",
+      "Would your pet do the same thing? Tell us below 👇"
     ],
     "flashes": [
       "FAST ASLEEP",
@@ -203,10 +208,14 @@
       "THOSE EYES",
       "FEELS SAFE NOW",
       "EVERY DAY THIS",
-      "THIS BIT 👇"
+      "THIS BIT 👇",
+      "HIS OWN BED",
+      "RIGHT ON TIME",
+      "THE EARS"
     ],
     "hooks": [
-      "This is the sweetest thing I've filmed all year."
+      "This is the sweetest thing I've filmed all year.",
+      "Watch till the very end — it gets even better."
     ],
     "pinned_comments": [
       "Sound on is a completely different video, by the way 🔊",
@@ -229,7 +238,8 @@
       "Tag the person who always sends you cute animal videos.",
       "We read every comment on this channel. Say something and find out.",
       "Okay but the part at the end though 🥹 What was your favourite second?",
-      "Fun fact: this took 40 takes of nothing happening before THIS happened 😅"
+      "Fun fact: this took 40 takes of nothing happening before THIS happened 😅",
+      "Tell us in one word how this made you feel 👇"
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -272,16 +282,20 @@
       "MADE MY WHOLE WEEK",
       "HE FINALLY RELAXED",
       "DON'T SCROLL PAST",
-      "BEST FRIENDS ALREADY"
+      "BEST FRIENDS ALREADY",
+      "BAD PLAN, GREAT RESULT"
     ],
     "title_patterns": [
-      "{core} 🥹 {anchor}"
+      "{core} 🥹 {anchor}",
+      "Everyone Needs To See This {anchor} | {core}"
     ],
     "topics": [
-      "a puppy who greets every single person on the morning walk"
+      "a puppy who greets every single person on the morning walk",
+      "a shy shelter dog wagging his tail for the very first time"
     ],
     "voices": [
-      "en-GB-SoniaNeural"
+      "en-GB-SoniaNeural",
+      "en-US-MichelleNeural"
     ]
   }
 }
