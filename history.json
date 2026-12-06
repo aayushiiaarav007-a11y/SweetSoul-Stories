@@ -41,7 +41,9 @@
       "Follow for more of this. Tomorrow's is already written.",
       "SweetSoul Stories, every day, for the days you need something kind.",
       "Follow SweetSoul Stories — tiny stories, big hearts, daily.",
-      "Subscribe, and let us hand you one good thing every single day."
+      "Subscribe, and let us hand you one good thing every single day.",
+      "Every day, one gentle story. Subscribe and let it find you.",
+      "New story, same warmth, every day. Subscribe so you don't miss it."
     ],
     "desc_ctas": [
       "Subscribe to SweetSoul Stories for a new heartwarming moment every single day.",
@@ -50,17 +52,20 @@
       "Subscribe and let something gentle reach you every day.",
       "If you want more of this in your feed, subscribing is the whole trick.",
       "New wholesome moment every single day. Hit subscribe.",
-      "New wholesome story every day. Subscribe so the next one finds you."
+      "New wholesome story every day. Subscribe so the next one finds you.",
+      "We post daily. Subscribing means the next one finds you without looking."
     ],
     "desc_openers": [
       "Some days you just need a {anchor_lc} video like this. {teaser}",
       "{teaser} Small moment, disproportionate effect on your mood.",
       "This is the soft part of the internet. {teaser}",
       "{teaser} The kind of clip you send to one specific person.",
-      "{anchor} alert: {teaser}"
+      "{anchor} alert: {teaser}",
+      "Saving this one for a rough day. {teaser}"
     ],
     "desc_questions": [
-      "What should tomorrow's story be about? We read every comment."
+      "What should tomorrow's story be about? We read every comment.",
+      "Comment 🐾 if you watched this more than once."
     ],
     "flashes": [
       "FAST ASLEEP",
@@ -187,7 +192,10 @@
       "SO CLOSE",
       "WE LOVE HIM",
       "THE BEST BIT",
-      "LIKE CLOCKWORK"
+      "LIKE CLOCKWORK",
+      "NO MORE HIDING",
+      "GUARD MODE",
+      "THOSE EYES"
     ],
     "hooks": [
       "This tiny thing changed one family forever.",
@@ -308,7 +316,8 @@
       "This tiny kitten just did something nobody saw coming.",
       "Their first hello turned into their whole friendship.",
       "Wait for it, because this will melt your heart.",
-      "This is what pure joy looks like — and it's adorable."
+      "This is what pure joy looks like — and it's adorable.",
+      "This is your sign to be gentle with something small today."
     ],
     "pinned_comments": [
       "Sound on is a completely different video, by the way 🔊",
@@ -329,7 +338,8 @@
       "Cat person or dog person? Deciding this in the comments today.",
       "Which second got you? Drop the timestamp and we'll compare.",
       "Tag the person who always sends you cute animal videos.",
-      "We read every comment on this channel. Say something and find out."
+      "We read every comment on this channel. Say something and find out.",
+      "Okay but the part at the end though 🥹 What was your favourite second?"
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -370,7 +380,8 @@
       "EVERY SINGLE MORNING",
       "SMALL PAWS BIG HEART",
       "MADE MY WHOLE WEEK",
-      "HE FINALLY RELAXED"
+      "HE FINALLY RELAXED",
+      "DON'T SCROLL PAST"
     ],
     "title_patterns": [
       "{core} | Daily Dose Of Cute",
@@ -411,7 +422,8 @@
       "{anchor}: {core} 😭❤️",
       "This Is Why We Love {anchor}s | {core}",
       "{anchor} You Need To See: {core}",
-      "{core} 🥹 {anchor}"
+      "{core} 🥹 {anchor}",
+      "{core} | Save This For A Bad Day"
     ],
     "topics": [
       "a puppy meeting a puddle and deciding to sit in it",
@@ -562,14 +574,16 @@
       "two rescue kittens meeting on their first day home",
       "a kitten who sleeps in the fruit bowl and refuses to move",
       "a puppy who insists on sleeping in the cat's bed",
-      "a toddler building a pillow fort for a shy puppy"
+      "a toddler building a pillow fort for a shy puppy",
+      "a puppy meeting his reflection and deciding to make friends"
     ],
     "voices": [
       "en-US-JennyNeural",
       "en-US-MichelleNeural",
       "en-US-EmmaNeural",
       "en-GB-SoniaNeural",
-      "en-US-AriaNeural"
+      "en-US-AriaNeural",
+      "en-US-AnaNeural"
     ]
   }
 }
