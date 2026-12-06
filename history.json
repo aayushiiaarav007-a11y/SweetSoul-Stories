@@ -49,7 +49,9 @@
       "Follow SweetSoul Stories for your daily dose of joy.",
       "We'll be back tomorrow with another one. Follow so you don't miss it.",
       "Stay a while. We post something gentle here every day.",
-      "Save this channel for the days you need something soft. Subscribe."
+      "Save this channel for the days you need something soft. Subscribe.",
+      "Subscribe, and tomorrow this will find you again.",
+      "There is more where this came from. Subscribe and find out."
     ],
     "desc_ctas": [
       "Subscribe to SweetSoul Stories for a new heartwarming moment every single day.",
@@ -62,7 +64,8 @@
       "We post daily. Subscribing means the next one finds you without looking.",
       "If this made your day, subscribing takes two seconds and keeps them coming.",
       "Subscribe — this channel exists for exactly the day you're having.",
-      "Subscribe for your daily dose of joy — one small, sweet story at a time."
+      "Subscribe for your daily dose of joy — one small, sweet story at a time.",
+      "Follow for the softest thirty seconds of your day, daily."
     ],
     "desc_openers": [
       "Some days you just need a {anchor_lc} video like this. {teaser}",
@@ -73,14 +76,16 @@
       "Saving this one for a rough day. {teaser}",
       "A very short {anchor_lc} story with a very large heart. {teaser}",
       "{teaser} Watch it twice — the second time is even sweeter.",
-      "{anchor} moments like this are why the internet is worth it. {teaser}"
+      "{anchor} moments like this are why the internet is worth it. {teaser}",
+      "{teaser} Thirty seconds of {anchor_lc} that asks nothing of you."
     ],
     "desc_questions": [
       "What should tomorrow's story be about? We read every comment.",
       "Comment 🐾 if you watched this more than once.",
       "Did this make you smile? Drop a ❤️ in the comments so we know!",
       "Would your pet do the same thing? Tell us below 👇",
-      "Comment 🥹 if the ending got you too."
+      "Comment 🥹 if the ending got you too.",
+      "Tag someone who needs to see this right now."
     ],
     "flashes": [
       "FAST ASLEEP",
@@ -219,12 +224,16 @@
       "THE EARS",
       "SLOWLY NOW",
       "HIS JOB NOW",
-      "IT WORKED?!"
+      "IT WORKED?!",
+      "SHE DECIDED",
+      "IT'S HAPPENING",
+      "SLEEPY BOY"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
       "Watch till the very end — it gets even better.",
-      "You'll want to share this with everyone you love."
+      "You'll want to share this with everyone you love.",
+      "Nobody in the family remembers life before this."
     ],
     "pinned_comments": [
       "Sound on is a completely different video, by the way 🔊",
@@ -249,7 +258,8 @@
       "Okay but the part at the end though 🥹 What was your favourite second?",
       "Fun fact: this took 40 takes of nothing happening before THIS happened 😅",
       "Tell us in one word how this made you feel 👇",
-      "If this made you smile, that's all we wanted today ❤️"
+      "If this made you smile, that's all we wanted today ❤️",
+      "We watched this 6 times before uploading it. Sorry not sorry 🐾"
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -294,22 +304,26 @@
       "DON'T SCROLL PAST",
       "BEST FRIENDS ALREADY",
       "BAD PLAN, GREAT RESULT",
-      "THIS IS THE ONE"
+      "THIS IS THE ONE",
+      "YOU'LL WATCH TWICE"
     ],
     "title_patterns": [
       "{core} 🥹 {anchor}",
       "Everyone Needs To See This {anchor} | {core}",
-      "I Watched This 10 Times | {core}"
+      "I Watched This 10 Times | {core}",
+      "{core} — Watch The Last 5 Seconds"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
       "a shy shelter dog wagging his tail for the very first time",
-      "two rescue kittens meeting on their first day home"
+      "two rescue kittens meeting on their first day home",
+      "a toddler and a kitten planting seeds in a tiny pot"
     ],
     "voices": [
       "en-GB-SoniaNeural",
       "en-US-MichelleNeural",
-      "en-US-JennyNeural"
+      "en-US-JennyNeural",
+      "en-US-AriaNeural"
     ]
   }
 }
