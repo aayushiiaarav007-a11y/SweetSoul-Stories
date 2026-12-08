@@ -20,12 +20,15 @@
       "Follow SweetSoul Stories — we keep the gentle ones coming.",
       "Subscribe, and let us hand you one good thing every single day.",
       "Follow along — the next tiny story is already waiting.",
-      "If you smiled, that's the whole job done. Subscribe for more."
+      "If you smiled, that's the whole job done. Subscribe for more.",
+      "If your day got a little better, that's all we wanted. Subscribe for more.",
+      "New story, same warmth, every day. Subscribe so you don't miss it."
     ],
     "desc_ctas": [
       "Follow for the softest thirty seconds of your day, daily.",
       "Subscribe and let something gentle reach you every day.",
-      "Hit subscribe — we post a fresh dose of cute daily, and you don't want to miss tomorrow's."
+      "Hit subscribe — we post a fresh dose of cute daily, and you don't want to miss tomorrow's.",
+      "If this made your day, subscribing takes two seconds and keeps them coming."
     ],
     "desc_openers": [
       "Some days you just need a {anchor_lc} video like this. {teaser}",
@@ -44,7 +47,8 @@
       "This one melted us. {teaser}",
       "{teaser} Pure, simple, wholesome joy in under a minute.",
       "We rewatched this more times than we should admit. {teaser}",
-      "{teaser} Watch to the end — the last few seconds are the whole thing."
+      "{teaser} Watch to the end — the last few seconds are the whole thing.",
+      "If you needed a reason to smile today, here it is. {teaser}"
     ],
     "desc_questions": [
       "What should tomorrow's story be about? We read every comment.",
@@ -59,7 +63,8 @@
       "First time here? Say hello in the comments 👋",
       "Comment where you're watching from — we love seeing the map fill up 🌍",
       "What should we call this little one? Best comment wins 🏆",
-      "Rate this little one out of 10. No wrong answers."
+      "Rate this little one out of 10. No wrong answers.",
+      "If this is your kind of thing, comment 🐾 and we'll make more."
     ],
     "flashes": [
       "HOLD ON 🥹",
@@ -70,7 +75,10 @@
       "LISTEN 🔊",
       "HERE WE GO",
       "WARM AND SAFE",
-      "ONE SECOND MORE"
+      "ONE SECOND MORE",
+      "FINALLY 🥹",
+      "TOO CUTE",
+      "FULL SPEED"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -83,11 +91,13 @@
       "One look and this little one had a home.",
       "There is a reason this clip refuses to leave my head.",
       "This puppy's first day home is the sweetest thing ever.",
-      "This is what trust looks like when it is brand new."
+      "This is what trust looks like when it is brand new.",
+      "There is nothing careful about this, and that is the beauty."
     ],
     "pinned_comments": [
       "Somebody tell me I'm not the only one who teared up here.",
-      "Small channel, real replies. Comment and we'll talk 🐾"
+      "Small channel, real replies. Comment and we'll talk 🐾",
+      "Okay but the part at the end though 🥹 What was your favourite second?"
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -140,7 +150,8 @@
       "NO SUPERVISION HERE",
       "THIS IS NEW TO HIM",
       "DAY ONE AT HOME",
-      "IT GETS BETTER"
+      "IT GETS BETTER",
+      "WATCH TILL THE END"
     ],
     "title_patterns": [
       "{core} 🥹 {anchor}",
@@ -153,7 +164,8 @@
       "{anchor}: {core} 😭❤️",
       "{core} | Wholesome {anchor}",
       "{anchor} Moment Of The Day | {core}",
-      "{anchor} | {core} ❤️"
+      "{anchor} | {core} ❤️",
+      "Not A Dry Eye | {core}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -166,14 +178,16 @@
       "a cat who moved her kittens onto the child's bed",
       "a baby and a puppy meeting their first butterfly",
       "a baby and a cat playing peekaboo through a doorway",
-      "a puppy learning to fetch and bringing back the wrong thing"
+      "a puppy learning to fetch and bringing back the wrong thing",
+      "a rescue dog sleeping in a real bed for the first time"
     ],
     "voices": [
       "en-US-AnaNeural",
       "en-US-MichelleNeural",
       "en-US-AriaNeural",
       "en-US-EmmaNeural",
-      "en-GB-SoniaNeural"
+      "en-GB-SoniaNeural",
+      "en-US-JennyNeural"
     ]
   }
 }
