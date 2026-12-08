@@ -6,7 +6,7 @@
     "desc_questions": 26,
     "flashes": 12,
     "hooks": 5,
-    "pinned_comments": 20,
+    "pinned_comments": 21,
     "screen_hooks": 7,
     "title_patterns": 15,
     "topics": 4,
@@ -16,10 +16,13 @@
     "ctas": [
       "One good thing a day. Subscribe and let us handle it.",
       "Come back tomorrow. There's always another small moment worth seeing.",
-      "New story every day, no exceptions. Follow SweetSoul Stories."
+      "New story every day, no exceptions. Follow SweetSoul Stories.",
+      "Follow SweetSoul Stories — we keep the gentle ones coming.",
+      "Subscribe, and let us hand you one good thing every single day."
     ],
     "desc_ctas": [
-      "Follow for the softest thirty seconds of your day, daily."
+      "Follow for the softest thirty seconds of your day, daily.",
+      "Subscribe and let something gentle reach you every day."
     ],
     "desc_openers": [
       "Some days you just need a {anchor_lc} video like this. {teaser}",
@@ -36,7 +39,8 @@
       "Here is your {anchor_lc} moment for today. {teaser}",
       "{teaser} Nothing dramatic happens here, and that is exactly the point.",
       "This one melted us. {teaser}",
-      "{teaser} Pure, simple, wholesome joy in under a minute."
+      "{teaser} Pure, simple, wholesome joy in under a minute.",
+      "We rewatched this more times than we should admit. {teaser}"
     ],
     "desc_questions": [
       "What should tomorrow's story be about? We read every comment.",
@@ -49,12 +53,16 @@
       "Who else needed this today? Say hi in the comments 👋",
       "One word for how this made you feel. Go 👇",
       "First time here? Say hello in the comments 👋",
-      "Comment where you're watching from — we love seeing the map fill up 🌍"
+      "Comment where you're watching from — we love seeing the map fill up 🌍",
+      "What should we call this little one? Best comment wins 🏆"
     ],
     "flashes": [
       "HOLD ON 🥹",
       "THE BEST BIT",
-      "SLEEPY BOY"
+      "SLEEPY BOY",
+      "THIS ONE HURTS",
+      "SHE DID IT",
+      "LISTEN 🔊"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -65,37 +73,10 @@
       "She has made a decision and there will be no discussion.",
       "You'll feel this one in your chest.",
       "One look and this little one had a home.",
-      "There is a reason this clip refuses to leave my head."
+      "There is a reason this clip refuses to leave my head.",
+      "This puppy's first day home is the sweetest thing ever."
     ],
     "pinned_comments": [
-      "Sound on is a completely different video, by the way 🔊",
-      "Genuine question: who is cuter here? Reply with your pick 👇",
-      "New here? Welcome. We do this every single day 🐾",
-      "Genuine question: how did nobody cry filming this?",
-      "One word for how this made you feel. Mine was 'oh'.",
-      "Small channel, real replies. Comment and we'll talk 🐾",
-      "Saving this one for a bad day. Recommend you do the same.",
-      "The last three seconds are the reason this exists 🥹",
-      "Comment 🐾 and we'll reply to every single one today.",
-      "This is the exact kind of thing this channel is for.",
-      "Watched it again while uploading it. No regrets.",
-      "Tag the person who sends you every animal video. It's their turn.",
-      "What should tomorrow's story be about? Best idea gets made.",
-      "Name this little one. We're taking suggestions seriously.",
-      "If you made it to the end, you're my favourite kind of person 🤍",
-      "Cat person or dog person? Deciding this in the comments today.",
-      "Which second got you? Drop the timestamp and we'll compare.",
-      "Tag the person who always sends you cute animal videos.",
-      "We read every comment on this channel. Say something and find out.",
-      "Okay but the part at the end though 🥹 What was your favourite second?",
-      "Fun fact: this took 40 takes of nothing happening before THIS happened 😅",
-      "Tell us in one word how this made you feel 👇",
-      "If this made you smile, that's all we wanted today ❤️",
-      "We watched this 6 times before uploading it. Sorry not sorry 🐾",
-      "Be honest, how many times did you watch this? I'll go first: eleven.",
-      "Rate the ending out of 10 — I'm giving it a firm 10.",
-      "Does your pet do this too? I need to know it's not just this one.",
-      "If this showed up at the right moment for you today, say so 👇",
       "Somebody tell me I'm not the only one who teared up here."
     ],
     "screen_hooks": [
@@ -147,7 +128,8 @@
       "ONE MINUTE OLD FRIENDS",
       "GOING SO BADLY 😭",
       "NO SUPERVISION HERE",
-      "THIS IS NEW TO HIM"
+      "THIS IS NEW TO HIM",
+      "DAY ONE AT HOME"
     ],
     "title_patterns": [
       "{core} 🥹 {anchor}",
@@ -158,7 +140,8 @@
       "{core} | {anchor} Compilation Worthy",
       "Two Seconds In And I Was Gone | {core}",
       "{anchor}: {core} 😭❤️",
-      "{core} | Wholesome {anchor}"
+      "{core} | Wholesome {anchor}",
+      "{anchor} Moment Of The Day | {core}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -169,12 +152,14 @@
       "a baby meeting a giant gentle dog and reaching out",
       "a kitten who steals one strawberry every single morning",
       "a cat who moved her kittens onto the child's bed",
-      "a baby and a puppy meeting their first butterfly"
+      "a baby and a puppy meeting their first butterfly",
+      "a baby and a cat playing peekaboo through a doorway"
     ],
     "voices": [
       "en-US-AnaNeural",
       "en-US-MichelleNeural",
-      "en-US-AriaNeural"
+      "en-US-AriaNeural",
+      "en-US-EmmaNeural"
     ]
   }
 }
