@@ -26,7 +26,9 @@
       "Follow SweetSoul Stories for your daily dose of joy.",
       "Save this channel for the days you need something soft. Subscribe.",
       "Subscribe to SweetSoul Stories and let the good part reach you daily.",
-      "Stick around. The next one is just as soft as this."
+      "Stick around. The next one is just as soft as this.",
+      "Subscribe for one small, kind story a day. That's all we do here.",
+      "If this was your favourite thirty seconds today, subscribe for tomorrow's."
     ],
     "desc_ctas": [
       "Follow for the softest thirty seconds of your day, daily.",
@@ -34,11 +36,13 @@
       "Hit subscribe — we post a fresh dose of cute daily, and you don't want to miss tomorrow's.",
       "If this made your day, subscribing takes two seconds and keeps them coming.",
       "Subscribe for your daily dose of joy — one small, sweet story at a time.",
-      "New wholesome moment every single day. Hit subscribe."
+      "New wholesome moment every single day. Hit subscribe.",
+      "There is a new one of these tomorrow. Subscribe so you catch it."
     ],
     "desc_openers": [
       "{teaser} Watch to the end — the last few seconds are the whole thing.",
-      "If you needed a reason to smile today, here it is. {teaser}"
+      "If you needed a reason to smile today, here it is. {teaser}",
+      "This one melted us. {teaser}"
     ],
     "desc_questions": [
       "What should tomorrow's story be about? We read every comment.",
@@ -56,7 +60,8 @@
       "Rate this little one out of 10. No wrong answers.",
       "If this is your kind of thing, comment 🐾 and we'll make more.",
       "Be honest — how many times did you rewatch? Comment the number 👇",
-      "What is your pet's most ridiculous habit? Comment below."
+      "What is your pet's most ridiculous habit? Comment below.",
+      "On a scale of 1-10, how cute was that? Comment your score!"
     ],
     "flashes": [
       "HOLD ON 🥹",
@@ -76,7 +81,10 @@
       "STRAIGHT IN",
       "APPROVED ✅",
       "BEST FRIENDS",
-      "ALMOST GOT IT"
+      "ALMOST GOT IT",
+      "HE REMEMBERED",
+      "SOMEHOW YES",
+      "TOTALLY WORTH IT"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -92,14 +100,16 @@
       "This is what trust looks like when it is brand new.",
       "There is nothing careful about this, and that is the beauty.",
       "Somebody is about to be very surprised.",
-      "You won't believe what this tiny puppy just did."
+      "You won't believe what this tiny puppy just did.",
+      "This one is going to sit with you for a while."
     ],
     "pinned_comments": [
       "Somebody tell me I'm not the only one who teared up here.",
       "Small channel, real replies. Comment and we'll talk 🐾",
       "Okay but the part at the end though 🥹 What was your favourite second?",
       "Tag the person who always sends you cute animal videos.",
-      "Sound on is a completely different video, by the way 🔊"
+      "Sound on is a completely different video, by the way 🔊",
+      "Genuine question: who is cuter here? Reply with your pick 👇"
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -155,7 +165,8 @@
       "IT GETS BETTER",
       "WATCH TILL THE END",
       "SHE NEVER MISSES",
-      "GENTLE GIANT"
+      "GENTLE GIANT",
+      "NO WORDS NEEDED"
     ],
     "title_patterns": [
       "{core} 🥹 {anchor}",
@@ -171,7 +182,8 @@
       "{anchor} | {core} ❤️",
       "Not A Dry Eye | {core}",
       "{anchor}: {core}",
-      "{core} — And It Gets Better"
+      "{core} — And It Gets Better",
+      "{core} | Best {anchor} Of The Day"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -187,11 +199,13 @@
       "a puppy learning to fetch and bringing back the wrong thing",
       "a rescue dog sleeping in a real bed for the first time",
       "a kitten who follows the toddler from room to room all day",
-      "a kitten discovering a window box full of flowers"
+      "a kitten discovering a window box full of flowers",
+      "a rescue dog meeting the child who chose him"
     ],
     "voices": [
       "en-US-JennyNeural",
-      "en-US-MichelleNeural"
+      "en-US-MichelleNeural",
+      "en-GB-SoniaNeural"
     ]
   }
 }
