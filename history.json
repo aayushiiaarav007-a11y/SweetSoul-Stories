@@ -28,7 +28,9 @@
       "Subscribe to SweetSoul Stories and let the good part reach you daily.",
       "Stick around. The next one is just as soft as this.",
       "Subscribe for one small, kind story a day. That's all we do here.",
-      "If this was your favourite thirty seconds today, subscribe for tomorrow's."
+      "If this was your favourite thirty seconds today, subscribe for tomorrow's.",
+      "There's a new sweet story here every single day. Come back tomorrow.",
+      "Follow for more of this. Tomorrow's is already written."
     ],
     "desc_ctas": [
       "Follow for the softest thirty seconds of your day, daily.",
@@ -37,12 +39,14 @@
       "If this made your day, subscribing takes two seconds and keeps them coming.",
       "Subscribe for your daily dose of joy — one small, sweet story at a time.",
       "New wholesome moment every single day. Hit subscribe.",
-      "There is a new one of these tomorrow. Subscribe so you catch it."
+      "There is a new one of these tomorrow. Subscribe so you catch it.",
+      "We post daily. Subscribing means the next one finds you without looking."
     ],
     "desc_openers": [
       "{teaser} Watch to the end — the last few seconds are the whole thing.",
       "If you needed a reason to smile today, here it is. {teaser}",
-      "This one melted us. {teaser}"
+      "This one melted us. {teaser}",
+      "{teaser} Thirty seconds of {anchor_lc} that asks nothing of you."
     ],
     "desc_questions": [
       "What should tomorrow's story be about? We read every comment.",
@@ -61,7 +65,8 @@
       "If this is your kind of thing, comment 🐾 and we'll make more.",
       "Be honest — how many times did you rewatch? Comment the number 👇",
       "What is your pet's most ridiculous habit? Comment below.",
-      "On a scale of 1-10, how cute was that? Comment your score!"
+      "On a scale of 1-10, how cute was that? Comment your score!",
+      "Does your pet have a habit like this? Tell us about it below."
     ],
     "flashes": [
       "HOLD ON 🥹",
@@ -84,7 +89,10 @@
       "ALMOST GOT IT",
       "HE REMEMBERED",
       "SOMEHOW YES",
-      "TOTALLY WORTH IT"
+      "TOTALLY WORTH IT",
+      "THIS BIT 👇",
+      "NEW FAVOURITE",
+      "AGAIN? OKAY"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -101,7 +109,8 @@
       "There is nothing careful about this, and that is the beauty.",
       "Somebody is about to be very surprised.",
       "You won't believe what this tiny puppy just did.",
-      "This one is going to sit with you for a while."
+      "This one is going to sit with you for a while.",
+      "He picked her, not the other way around."
     ],
     "pinned_comments": [
       "Somebody tell me I'm not the only one who teared up here.",
@@ -109,7 +118,8 @@
       "Okay but the part at the end though 🥹 What was your favourite second?",
       "Tag the person who always sends you cute animal videos.",
       "Sound on is a completely different video, by the way 🔊",
-      "Genuine question: who is cuter here? Reply with your pick 👇"
+      "Genuine question: who is cuter here? Reply with your pick 👇",
+      "What should tomorrow's story be about? Best idea gets made."
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -166,7 +176,8 @@
       "WATCH TILL THE END",
       "SHE NEVER MISSES",
       "GENTLE GIANT",
-      "NO WORDS NEEDED"
+      "NO WORDS NEEDED",
+      "SHE LET HIM CLOSE"
     ],
     "title_patterns": [
       "{core} 🥹 {anchor}",
@@ -183,7 +194,8 @@
       "Not A Dry Eye | {core}",
       "{anchor}: {core}",
       "{core} — And It Gets Better",
-      "{core} | Best {anchor} Of The Day"
+      "{core} | Best {anchor} Of The Day",
+      "This {anchor} Will Melt Your Heart | {core}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -200,12 +212,14 @@
       "a rescue dog sleeping in a real bed for the first time",
       "a kitten who follows the toddler from room to room all day",
       "a kitten discovering a window box full of flowers",
-      "a rescue dog meeting the child who chose him"
+      "a rescue dog meeting the child who chose him",
+      "a baby and a puppy watching rain on the window together"
     ],
     "voices": [
       "en-US-JennyNeural",
       "en-US-MichelleNeural",
-      "en-GB-SoniaNeural"
+      "en-GB-SoniaNeural",
+      "en-US-EmmaNeural"
     ]
   }
 }
