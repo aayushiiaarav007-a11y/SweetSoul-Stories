@@ -36,7 +36,9 @@
       "Tomorrow's story is already waiting for you. Follow along.",
       "Follow along, and tomorrow we'll find another one of these together.",
       "One tiny story a day, every day. Subscribe so you catch the next.",
-      "That's today's dose of soft. Follow for tomorrow's."
+      "That's today's dose of soft. Follow for tomorrow's.",
+      "Follow now, and tomorrow's story will be waiting for you.",
+      "We'll be back tomorrow with another one. Follow so you don't miss it."
     ],
     "desc_ctas": [
       "Follow for the softest thirty seconds of your day, daily.",
@@ -49,7 +51,8 @@
       "We post daily. Subscribing means the next one finds you without looking.",
       "Subscribe — this channel exists for exactly the day you're having.",
       "Subscribe to SweetSoul Stories for a new heartwarming moment every single day.",
-      "One good thing a day. Subscribe and we'll handle the rest."
+      "One good thing a day. Subscribe and we'll handle the rest.",
+      "If you want more of this in your feed, subscribing is the whole trick."
     ],
     "desc_openers": [
       "{teaser} Watch to the end — the last few seconds are the whole thing.",
@@ -58,7 +61,8 @@
       "{teaser} Thirty seconds of {anchor_lc} that asks nothing of you.",
       "{teaser} The kind of clip you send to one specific person.",
       "Here is your {anchor_lc} moment for today. {teaser}",
-      "{teaser} Watch it twice — the second time is even sweeter."
+      "{teaser} Watch it twice — the second time is even sweeter.",
+      "Saving this one for a rough day. {teaser}"
     ],
     "desc_questions": [
       "What should tomorrow's story be about? We read every comment.",
@@ -81,7 +85,8 @@
       "Does your pet have a habit like this? Tell us about it below.",
       "Did you watch with the sound on or off? Genuinely curious 👇",
       "Which part made you smile the most? Tell us in the comments 👇",
-      "What was the exact second that got you? Comment the timestamp 👇"
+      "What was the exact second that got you? Comment the timestamp 👇",
+      "Which one would you take home? Comment your pick."
     ],
     "flashes": [
       "HOLD ON 🥹",
@@ -116,7 +121,10 @@
       "GOOD LUCK 😅",
       "PROUD BOY",
       "AWWW",
-      "STILL KNOWS HER"
+      "STILL KNOWS HER",
+      "DIDN'T SEE IT",
+      "SO SMALL",
+      "SO MUCH TRYING"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -137,7 +145,8 @@
       "He picked her, not the other way around.",
       "Two minutes earlier they were strangers.",
       "This happened by accident — and it's absolutely perfect.",
-      "One of them knows what is going on. It is not him."
+      "One of them knows what is going on. It is not him.",
+      "He is trying so hard and it is going so badly."
     ],
     "pinned_comments": [
       "Somebody tell me I'm not the only one who teared up here.",
@@ -149,7 +158,8 @@
       "What should tomorrow's story be about? Best idea gets made.",
       "This is the exact kind of thing this channel is for.",
       "One word for how this made you feel. Mine was 'oh'.",
-      "We read every comment on this channel. Say something and find out."
+      "We read every comment on this channel. Say something and find out.",
+      "The last three seconds are the reason this exists 🥹"
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -210,7 +220,8 @@
       "SHE LET HIM CLOSE",
       "SHE RUNS THIS HOUSE",
       "LOOK AT HIS FACE",
-      "WAIT FOR IT..."
+      "WAIT FOR IT...",
+      "TAKE THIRTY SECONDS"
     ],
     "title_patterns": [
       "{core} 🥹 {anchor}",
@@ -231,7 +242,8 @@
       "This {anchor} Will Melt Your Heart | {core}",
       "{anchor} That Fixed My Whole Day | {core}",
       "Someone Send Help 🥹 {core}",
-      "The Sweetest {anchor} | {core}"
+      "The Sweetest {anchor} | {core}",
+      "How Is This Real 🥺 {core}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -252,10 +264,12 @@
       "a baby and a puppy watching rain on the window together",
       "a puppy howling along to a baby's laughter",
       "a puppy who insists on sleeping in the cat's bed",
-      "a toddler and a fluffy cat playing hide and seek"
+      "a toddler and a fluffy cat playing hide and seek",
+      "a kitten and a parrot who taught each other to whistle"
     ],
     "voices": [
-      "en-US-AriaNeural"
+      "en-US-AriaNeural",
+      "en-US-EmmaNeural"
     ]
   }
 }
