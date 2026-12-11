@@ -44,7 +44,9 @@
       "If you needed this today, subscribe — we'll be here again tomorrow.",
       "Every day, one gentle story. Subscribe and let it find you.",
       "Subscribe to SweetSoul Stories — a new little moment like this every day.",
-      "Subscribe — there's a new little moment here every single morning."
+      "Subscribe — there's a new little moment here every single morning.",
+      "One small, sweet story every day. Subscribe and we'll see you tomorrow.",
+      "Subscribe, and tomorrow this will find you again."
     ],
     "desc_ctas": [
       "Follow for the softest thirty seconds of your day, daily.",
@@ -61,7 +63,8 @@
       "If you want more of this in your feed, subscribing is the whole trick.",
       "New wholesome story every day. Subscribe so the next one finds you.",
       "Follow SweetSoul Stories for daily feel-good animal and baby moments.",
-      "Subscribe for daily proof that the world still has soft edges."
+      "Subscribe for daily proof that the world still has soft edges.",
+      "Subscribe — one small, kind story lands here every single day."
     ],
     "desc_openers": [
       "{teaser} Watch to the end — the last few seconds are the whole thing.",
@@ -74,11 +77,13 @@
       "Saving this one for a rough day. {teaser}",
       "{anchor} alert: {teaser}",
       "A very short {anchor_lc} story with a very large heart. {teaser}",
-      "{teaser} Small moment, disproportionate effect on your mood."
+      "{teaser} Small moment, disproportionate effect on your mood.",
+      "This is the soft part of the internet. {teaser}"
     ],
     "desc_questions": [
       "Which one would you take home? Comment your pick.",
-      "Comment 🐾 if you watched this more than once."
+      "Comment 🐾 if you watched this more than once.",
+      "Who else needed this today? Say hi in the comments 👋"
     ],
     "flashes": [
       "HOLD ON 🥹",
@@ -125,7 +130,10 @@
       "SO CLOSE",
       "WHAT IS THAT",
       "TUCKED IN",
-      "TOO PURE"
+      "TOO PURE",
+      "TAIL GOING WILD",
+      "TINY LEGS",
+      "ONE MORE TRY"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -150,7 +158,8 @@
       "He is trying so hard and it is going so badly.",
       "She had no idea he'd been waiting by the door all morning.",
       "There is a right way to do this. He found another way.",
-      "This is a very short story about a very large heart."
+      "This is a very short story about a very large heart.",
+      "Keep watching, the best part is hiding at the end."
     ],
     "pinned_comments": [
       "Somebody tell me I'm not the only one who teared up here.",
@@ -166,7 +175,8 @@
       "The last three seconds are the reason this exists 🥹",
       "Name this little one. We're taking suggestions seriously.",
       "If you made it to the end, you're my favourite kind of person 🤍",
-      "Genuine question: how did nobody cry filming this?"
+      "Genuine question: how did nobody cry filming this?",
+      "Rate the ending out of 10 — I'm giving it a firm 10."
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -231,7 +241,8 @@
       "TAKE THIRTY SECONDS",
       "HIS FIRST TIME",
       "THIS IS TRUST",
-      "THIS JUST HAPPENED"
+      "THIS JUST HAPPENED",
+      "HOME AT LAST ❤️"
     ],
     "title_patterns": [
       "{core} 🥹 {anchor}",
@@ -256,7 +267,8 @@
       "How Is This Real 🥺 {core}",
       "{core} 🐾 {anchor}",
       "{core} | You Have To See This",
-      "{core} | Tiny Heart, Huge Moment"
+      "{core} | Tiny Heart, Huge Moment",
+      "{core} (This Got Me) | {anchor}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -281,14 +293,16 @@
       "a kitten and a parrot who taught each other to whistle",
       "a toddler reading the alphabet out loud to a listening dog",
       "a big dog letting three kittens use him as a bed",
-      "a baby's first giggle triggered by a playful dog"
+      "a baby's first giggle triggered by a playful dog",
+      "a puppy trying to carry a stick far too big for him"
     ],
     "voices": [
       "en-US-AriaNeural",
       "en-US-EmmaNeural",
       "en-US-MichelleNeural",
       "en-GB-SoniaNeural",
-      "en-US-JennyNeural"
+      "en-US-JennyNeural",
+      "en-US-AnaNeural"
     ]
   }
 }
