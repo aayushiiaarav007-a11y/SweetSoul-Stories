@@ -4,7 +4,8 @@
   },
   "used": {
     "ctas": [
-      "Stay with us — tomorrow's story is already waiting for you."
+      "Stay with us — tomorrow's story is already waiting for you.",
+      "Subscribe, and we will meet again in the next story."
     ],
     "topics": [
       [
@@ -242,6 +243,10 @@
       [
         "friendship across differences",
         "a cat and a mouse who agree to a truce"
+      ],
+      [
+        "bravery",
+        "a girl who stands up to a bully twice her size"
       ]
     ]
   }
