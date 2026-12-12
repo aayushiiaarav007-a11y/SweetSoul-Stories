@@ -54,13 +54,16 @@
       "Subscribe — the next small, sweet thing is one day away.",
       "Stay with SweetSoul Stories. There's always another gentle one coming.",
       "SweetSoul Stories, every day, for the days you need something kind.",
-      "Subscribe and let something gentle find you every day."
+      "Subscribe and let something gentle find you every day.",
+      "If this made you smile, SweetSoul Stories has one of these for you daily.",
+      "Stay for tomorrow's story. It's just as soft as this one."
     ],
     "desc_ctas": [
       "New wholesome moment every single day. Hit subscribe.",
       "Subscribe and let something gentle reach you every day.",
       "Follow for the softest thirty seconds of your day, daily.",
-      "Subscribe for daily proof that the world still has soft edges."
+      "Subscribe for daily proof that the world still has soft edges.",
+      "We post daily. Subscribing means the next one finds you without looking."
     ],
     "desc_openers": [
       "{teaser} Watch to the end — the last few seconds are the whole thing.",
@@ -78,7 +81,8 @@
       "Some days you just need a {anchor_lc} video like this. {teaser}",
       "We rewatched this more times than we should admit. {teaser}",
       "{teaser} Pure, simple, wholesome joy in under a minute.",
-      "{anchor} moments like this are why the internet is worth it. {teaser}"
+      "{anchor} moments like this are why the internet is worth it. {teaser}",
+      "{teaser} This is the kind of {anchor_lc} moment that makes your whole day better."
     ],
     "desc_questions": [
       "Which one would you take home? Comment your pick.",
@@ -87,7 +91,8 @@
       "Cat person or dog person? Settle it in the comments.",
       "What is your pet's most ridiculous habit? Comment below.",
       "Be honest — how many times did you rewatch? Comment the number 👇",
-      "Did you watch with the sound on or off? Genuinely curious 👇"
+      "Did you watch with the sound on or off? Genuinely curious 👇",
+      "What should we call this little one? Best comment wins 🏆"
     ],
     "flashes": [
       "HOLD ON 🥹",
@@ -149,7 +154,10 @@
       "HE APPROVES",
       "SNORING NOW",
       "MY HEART",
-      "ANY SECOND NOW"
+      "ANY SECOND NOW",
+      "SHE DECIDED",
+      "MINE NOW",
+      "WATCH THIS"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -179,7 +187,8 @@
       "Absolutely nobody asked for this friendship, and yet.",
       "She has decided he belongs to her now.",
       "He has one plan, and it is a bad plan, and it is wonderful.",
-      "This is what happens when nobody is supervising."
+      "This is what happens when nobody is supervising.",
+      "Wait for it, because this will melt your heart."
     ],
     "pinned_comments": [
       "Somebody tell me I'm not the only one who teared up here.",
@@ -200,7 +209,8 @@
       "We watched this 6 times before uploading it. Sorry not sorry 🐾",
       "If this showed up at the right moment for you today, say so 👇",
       "Watched it again while uploading it. No regrets.",
-      "Tell us in one word how this made you feel 👇"
+      "Tell us in one word how this made you feel 👇",
+      "Comment 🐾 and we'll reply to every single one today."
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -270,7 +280,8 @@
       "CUTEST THING TODAY",
       "SHE ALWAYS WAITS",
       "ALMOST TOO CUTE",
-      "NOBODY EXPECTED THIS"
+      "NOBODY EXPECTED THIS",
+      "FIRST TIME OUTSIDE"
     ],
     "title_patterns": [
       "{core} 🥹 {anchor}",
@@ -300,7 +311,8 @@
       "{anchor} You Need To See: {core}",
       "{core} | Daily Dose Of Cute",
       "{core} (Try Not To Smile) | {anchor}",
-      "{core} | Save This For A Bad Day"
+      "{core} | Save This For A Bad Day",
+      "The Internet Loves This {anchor} | {core}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -330,13 +342,15 @@
       "a toddler meeting the puppy she has been drawing for weeks",
       "a baby sharing snacks with a patient gentle dog",
       "a puppy meeting his reflection and deciding to make friends",
-      "a puppy meeting a duckling in the backyard"
+      "a puppy meeting a duckling in the backyard",
+      "a cat who wakes the family at the exact same minute daily"
     ],
     "voices": [
       "en-US-MichelleNeural",
       "en-US-JennyNeural",
       "en-US-AriaNeural",
-      "en-US-EmmaNeural"
+      "en-US-EmmaNeural",
+      "en-US-AnaNeural"
     ]
   }
 }
