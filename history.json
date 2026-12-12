@@ -52,12 +52,15 @@
       "Subscribe for more of the quiet, lovely parts of the internet.",
       "Subscribe for daily proof that the world still has soft edges.",
       "Subscribe — the next small, sweet thing is one day away.",
-      "Stay with SweetSoul Stories. There's always another gentle one coming."
+      "Stay with SweetSoul Stories. There's always another gentle one coming.",
+      "SweetSoul Stories, every day, for the days you need something kind.",
+      "Subscribe and let something gentle find you every day."
     ],
     "desc_ctas": [
       "New wholesome moment every single day. Hit subscribe.",
       "Subscribe and let something gentle reach you every day.",
-      "Follow for the softest thirty seconds of your day, daily."
+      "Follow for the softest thirty seconds of your day, daily.",
+      "Subscribe for daily proof that the world still has soft edges."
     ],
     "desc_openers": [
       "{teaser} Watch to the end — the last few seconds are the whole thing.",
@@ -74,7 +77,8 @@
       "This is the soft part of the internet. {teaser}",
       "Some days you just need a {anchor_lc} video like this. {teaser}",
       "We rewatched this more times than we should admit. {teaser}",
-      "{teaser} Pure, simple, wholesome joy in under a minute."
+      "{teaser} Pure, simple, wholesome joy in under a minute.",
+      "{anchor} moments like this are why the internet is worth it. {teaser}"
     ],
     "desc_questions": [
       "Which one would you take home? Comment your pick.",
@@ -82,7 +86,8 @@
       "Who else needed this today? Say hi in the comments 👋",
       "Cat person or dog person? Settle it in the comments.",
       "What is your pet's most ridiculous habit? Comment below.",
-      "Be honest — how many times did you rewatch? Comment the number 👇"
+      "Be honest — how many times did you rewatch? Comment the number 👇",
+      "Did you watch with the sound on or off? Genuinely curious 👇"
     ],
     "flashes": [
       "HOLD ON 🥹",
@@ -141,7 +146,10 @@
       "PROUD OF HIM",
       "NO MORE HIDING",
       "GUARD MODE",
-      "HE APPROVES"
+      "HE APPROVES",
+      "SNORING NOW",
+      "MY HEART",
+      "ANY SECOND NOW"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -170,7 +178,8 @@
       "Keep watching, the best part is hiding at the end.",
       "Absolutely nobody asked for this friendship, and yet.",
       "She has decided he belongs to her now.",
-      "He has one plan, and it is a bad plan, and it is wonderful."
+      "He has one plan, and it is a bad plan, and it is wonderful.",
+      "This is what happens when nobody is supervising."
     ],
     "pinned_comments": [
       "Somebody tell me I'm not the only one who teared up here.",
@@ -190,7 +199,8 @@
       "Rate the ending out of 10 — I'm giving it a firm 10.",
       "We watched this 6 times before uploading it. Sorry not sorry 🐾",
       "If this showed up at the right moment for you today, say so 👇",
-      "Watched it again while uploading it. No regrets."
+      "Watched it again while uploading it. No regrets.",
+      "Tell us in one word how this made you feel 👇"
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -259,7 +269,8 @@
       "HOME AT LAST ❤️",
       "CUTEST THING TODAY",
       "SHE ALWAYS WAITS",
-      "ALMOST TOO CUTE"
+      "ALMOST TOO CUTE",
+      "NOBODY EXPECTED THIS"
     ],
     "title_patterns": [
       "{core} 🥹 {anchor}",
@@ -288,7 +299,8 @@
       "{core} (This Got Me) | {anchor}",
       "{anchor} You Need To See: {core}",
       "{core} | Daily Dose Of Cute",
-      "{core} (Try Not To Smile) | {anchor}"
+      "{core} (Try Not To Smile) | {anchor}",
+      "{core} | Save This For A Bad Day"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -317,12 +329,14 @@
       "a puppy trying to carry a stick far too big for him",
       "a toddler meeting the puppy she has been drawing for weeks",
       "a baby sharing snacks with a patient gentle dog",
-      "a puppy meeting his reflection and deciding to make friends"
+      "a puppy meeting his reflection and deciding to make friends",
+      "a puppy meeting a duckling in the backyard"
     ],
     "voices": [
       "en-US-MichelleNeural",
       "en-US-JennyNeural",
-      "en-US-AriaNeural"
+      "en-US-AriaNeural",
+      "en-US-EmmaNeural"
     ]
   }
 }
