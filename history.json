@@ -50,11 +50,14 @@
       "Follow SweetSoul Stories — tiny stories, big hearts, daily.",
       "That's all for today. Follow along and we'll see you tomorrow.",
       "Subscribe for more of the quiet, lovely parts of the internet.",
-      "Subscribe for daily proof that the world still has soft edges."
+      "Subscribe for daily proof that the world still has soft edges.",
+      "Subscribe — the next small, sweet thing is one day away.",
+      "Stay with SweetSoul Stories. There's always another gentle one coming."
     ],
     "desc_ctas": [
       "New wholesome moment every single day. Hit subscribe.",
-      "Subscribe and let something gentle reach you every day."
+      "Subscribe and let something gentle reach you every day.",
+      "Follow for the softest thirty seconds of your day, daily."
     ],
     "desc_openers": [
       "{teaser} Watch to the end — the last few seconds are the whole thing.",
@@ -70,14 +73,16 @@
       "{teaser} Small moment, disproportionate effect on your mood.",
       "This is the soft part of the internet. {teaser}",
       "Some days you just need a {anchor_lc} video like this. {teaser}",
-      "We rewatched this more times than we should admit. {teaser}"
+      "We rewatched this more times than we should admit. {teaser}",
+      "{teaser} Pure, simple, wholesome joy in under a minute."
     ],
     "desc_questions": [
       "Which one would you take home? Comment your pick.",
       "Comment 🐾 if you watched this more than once.",
       "Who else needed this today? Say hi in the comments 👋",
       "Cat person or dog person? Settle it in the comments.",
-      "What is your pet's most ridiculous habit? Comment below."
+      "What is your pet's most ridiculous habit? Comment below.",
+      "Be honest — how many times did you rewatch? Comment the number 👇"
     ],
     "flashes": [
       "HOLD ON 🥹",
@@ -133,7 +138,10 @@
       "HIS OWN BED",
       "WORTH THE WAIT",
       "ONE MORE TIME",
-      "PROUD OF HIM"
+      "PROUD OF HIM",
+      "NO MORE HIDING",
+      "GUARD MODE",
+      "HE APPROVES"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -161,7 +169,8 @@
       "This is a very short story about a very large heart.",
       "Keep watching, the best part is hiding at the end.",
       "Absolutely nobody asked for this friendship, and yet.",
-      "She has decided he belongs to her now."
+      "She has decided he belongs to her now.",
+      "He has one plan, and it is a bad plan, and it is wonderful."
     ],
     "pinned_comments": [
       "Somebody tell me I'm not the only one who teared up here.",
@@ -180,7 +189,8 @@
       "Genuine question: how did nobody cry filming this?",
       "Rate the ending out of 10 — I'm giving it a firm 10.",
       "We watched this 6 times before uploading it. Sorry not sorry 🐾",
-      "If this showed up at the right moment for you today, say so 👇"
+      "If this showed up at the right moment for you today, say so 👇",
+      "Watched it again while uploading it. No regrets."
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -248,7 +258,8 @@
       "THIS JUST HAPPENED",
       "HOME AT LAST ❤️",
       "CUTEST THING TODAY",
-      "SHE ALWAYS WAITS"
+      "SHE ALWAYS WAITS",
+      "ALMOST TOO CUTE"
     ],
     "title_patterns": [
       "{core} 🥹 {anchor}",
@@ -276,7 +287,8 @@
       "{core} | Tiny Heart, Huge Moment",
       "{core} (This Got Me) | {anchor}",
       "{anchor} You Need To See: {core}",
-      "{core} | Daily Dose Of Cute"
+      "{core} | Daily Dose Of Cute",
+      "{core} (Try Not To Smile) | {anchor}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -304,11 +316,13 @@
       "a baby's first giggle triggered by a playful dog",
       "a puppy trying to carry a stick far too big for him",
       "a toddler meeting the puppy she has been drawing for weeks",
-      "a baby sharing snacks with a patient gentle dog"
+      "a baby sharing snacks with a patient gentle dog",
+      "a puppy meeting his reflection and deciding to make friends"
     ],
     "voices": [
       "en-US-MichelleNeural",
-      "en-US-JennyNeural"
+      "en-US-JennyNeural",
+      "en-US-AriaNeural"
     ]
   }
 }
