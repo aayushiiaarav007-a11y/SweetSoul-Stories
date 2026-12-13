@@ -15,7 +15,9 @@
   "used": {
     "ctas": [
       "That's all for today. Follow along and we'll see you tomorrow.",
-      "New story, same warmth, every day. Subscribe so you don't miss it."
+      "New story, same warmth, every day. Subscribe so you don't miss it.",
+      "If you smiled, that's the whole job done. Subscribe for more.",
+      "Follow for daily reminders that small things carry a lot of love."
     ],
     "desc_ctas": [
       "New wholesome moment every single day. Hit subscribe.",
@@ -24,10 +26,12 @@
       "Subscribe for daily proof that the world still has soft edges.",
       "We post daily. Subscribing means the next one finds you without looking.",
       "New wholesome story every day. Subscribe so the next one finds you.",
-      "Hit subscribe — we post a fresh dose of cute daily, and you don't want to miss tomorrow's."
+      "Hit subscribe — we post a fresh dose of cute daily, and you don't want to miss tomorrow's.",
+      "One good thing a day. Subscribe and we'll handle the rest."
     ],
     "desc_openers": [
-      "{teaser} The kind of clip you send to one specific person."
+      "{teaser} The kind of clip you send to one specific person.",
+      "{teaser} Nothing dramatic happens here, and that is exactly the point."
     ],
     "desc_questions": [
       "Which one would you take home? Comment your pick.",
@@ -39,7 +43,8 @@
       "Did you watch with the sound on or off? Genuinely curious 👇",
       "What should we call this little one? Best comment wins 🏆",
       "What was the exact second that got you? Comment the timestamp 👇",
-      "On a scale of 1-10, how cute was that? Comment your score!"
+      "On a scale of 1-10, how cute was that? Comment your score!",
+      "Which part made you smile the most? Tell us in the comments 👇"
     ],
     "flashes": [
       "HOLD ON 🥹",
@@ -110,7 +115,10 @@
       "THERE SHE IS",
       "WAIT...",
       "DID YOU SEE",
-      "FEELS SAFE NOW"
+      "FEELS SAFE NOW",
+      "WATCH TO THE END",
+      "SAFE AT LAST",
+      "HE CAME BACK"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -143,7 +151,8 @@
       "This is what happens when nobody is supervising.",
       "Wait for it, because this will melt your heart.",
       "That little sigh at the end broke me.",
-      "It only took one afternoon to change everything."
+      "It only took one afternoon to change everything.",
+      "Some moments are too small to photograph and too big to forget."
     ],
     "pinned_comments": [
       "Somebody tell me I'm not the only one who teared up here.",
@@ -167,7 +176,8 @@
       "Tell us in one word how this made you feel 👇",
       "Comment 🐾 and we'll reply to every single one today.",
       "Which second got you? Drop the timestamp and we'll compare.",
-      "Fun fact: this took 40 takes of nothing happening before THIS happened 😅"
+      "Fun fact: this took 40 takes of nothing happening before THIS happened 😅",
+      "New here? Welcome. We do this every single day 🐾"
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -240,7 +250,8 @@
       "NOBODY EXPECTED THIS",
       "FIRST TIME OUTSIDE",
       "STAY FOR 15 SECONDS",
-      "FIRST HELLO ❤️"
+      "FIRST HELLO ❤️",
+      "SOMEONE'S ABOUT TO LOSE"
     ],
     "title_patterns": [
       "{core} 🥹 {anchor}",
@@ -273,7 +284,8 @@
       "{core} | Save This For A Bad Day",
       "The Internet Loves This {anchor} | {core}",
       "{core} | Softest Thing Today",
-      "You'll Watch This Twice | {core}"
+      "You'll Watch This Twice | {core}",
+      "{anchor}: {core} — Stay Till The End"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -306,10 +318,12 @@
       "a puppy meeting a duckling in the backyard",
       "a cat who wakes the family at the exact same minute daily",
       "a toddler and a puppy jumping in the same puddle",
-      "a kitten who yawns bigger than his own head"
+      "a kitten who yawns bigger than his own head",
+      "a puppy and a duckling that grew up in the same yard"
     ],
     "voices": [
-      "en-US-MichelleNeural"
+      "en-US-MichelleNeural",
+      "en-US-JennyNeural"
     ]
   }
 }
