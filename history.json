@@ -21,7 +21,9 @@
       "Subscribe — there's a new little moment here every single morning.",
       "If this was your favourite thirty seconds today, subscribe for tomorrow's.",
       "Follow now, and tomorrow's story will be waiting for you.",
-      "Stick around. The next one is just as soft as this."
+      "Stick around. The next one is just as soft as this.",
+      "Subscribe, and tomorrow this will find you again.",
+      "One small, sweet story every day. Subscribe and we'll see you tomorrow."
     ],
     "desc_ctas": [
       "New wholesome moment every single day. Hit subscribe.",
@@ -33,13 +35,15 @@
       "Hit subscribe — we post a fresh dose of cute daily, and you don't want to miss tomorrow's.",
       "One good thing a day. Subscribe and we'll handle the rest.",
       "Subscribe — this channel exists for exactly the day you're having.",
-      "If you want more of this in your feed, subscribing is the whole trick."
+      "If you want more of this in your feed, subscribing is the whole trick.",
+      "Follow SweetSoul Stories for daily feel-good animal and baby moments."
     ],
     "desc_openers": [
       "{teaser} The kind of clip you send to one specific person.",
       "{teaser} Nothing dramatic happens here, and that is exactly the point.",
       "{teaser} Thirty seconds of {anchor_lc} that asks nothing of you.",
-      "Saving this one for a rough day. {teaser}"
+      "Saving this one for a rough day. {teaser}",
+      "{teaser} Pure, simple, wholesome joy in under a minute."
     ],
     "desc_questions": [
       "Which one would you take home? Comment your pick.",
@@ -54,7 +58,8 @@
       "On a scale of 1-10, how cute was that? Comment your score!",
       "Which part made you smile the most? Tell us in the comments 👇",
       "First time here? Say hello in the comments 👋",
-      "Did this make you smile? Drop a ❤️ in the comments so we know!"
+      "Did this make you smile? Drop a ❤️ in the comments so we know!",
+      "Comment where you're watching from — we love seeing the map fill up 🌍"
     ],
     "flashes": [
       "HOLD ON 🥹",
@@ -134,7 +139,10 @@
       "HE DID IT",
       "THAT'S THE ONE",
       "RIGHT ON TIME",
-      "TINY YAWN"
+      "TINY YAWN",
+      "SO SOFT",
+      "HERE IT COMES",
+      "THERE IT IS"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -170,7 +178,8 @@
       "It only took one afternoon to change everything.",
       "Some moments are too small to photograph and too big to forget.",
       "They have known each other for exactly one minute.",
-      "This is the sound of somebody being happy."
+      "This is the sound of somebody being happy.",
+      "This little rescue story will stay with you all day."
     ],
     "pinned_comments": [
       "Somebody tell me I'm not the only one who teared up here.",
@@ -197,7 +206,8 @@
       "Fun fact: this took 40 takes of nothing happening before THIS happened 😅",
       "New here? Welcome. We do this every single day 🐾",
       "Tag the person who sends you every animal video. It's their turn.",
-      "Be honest, how many times did you watch this? I'll go first: eleven."
+      "Be honest, how many times did you watch this? I'll go first: eleven.",
+      "If this made you smile, that's all we wanted today ❤️"
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -273,7 +283,8 @@
       "FIRST HELLO ❤️",
       "SOMEONE'S ABOUT TO LOSE",
       "ZERO COORDINATION",
-      "HE CHECKS ON HER"
+      "HE CHECKS ON HER",
+      "SHE WAITED ALL DAY"
     ],
     "title_patterns": [
       "{core} 🥹 {anchor}",
@@ -309,7 +320,8 @@
       "You'll Watch This Twice | {core}",
       "{anchor}: {core} — Stay Till The End",
       "This Is Why We Love {anchor}s | {core}",
-      "{core} 💛 Wholesome {anchor}"
+      "{core} 💛 Wholesome {anchor}",
+      "{core} | Proof The Internet Is Fine"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -345,13 +357,15 @@
       "a kitten who yawns bigger than his own head",
       "a puppy and a duckling that grew up in the same yard",
       "a puppy discovering rain and trying to bite it",
-      "a cat who grooms the puppy every morning without fail"
+      "a cat who grooms the puppy every morning without fail",
+      "a kitten who purrs only when the baby is nearby"
     ],
     "voices": [
       "en-US-MichelleNeural",
       "en-US-JennyNeural",
       "en-US-EmmaNeural",
-      "en-US-AriaNeural"
+      "en-US-AriaNeural",
+      "en-GB-SoniaNeural"
     ]
   }
 }
