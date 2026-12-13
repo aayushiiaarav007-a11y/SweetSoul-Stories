@@ -17,7 +17,9 @@
       "That's all for today. Follow along and we'll see you tomorrow.",
       "New story, same warmth, every day. Subscribe so you don't miss it.",
       "If you smiled, that's the whole job done. Subscribe for more.",
-      "Follow for daily reminders that small things carry a lot of love."
+      "Follow for daily reminders that small things carry a lot of love.",
+      "Subscribe — there's a new little moment here every single morning.",
+      "If this was your favourite thirty seconds today, subscribe for tomorrow's."
     ],
     "desc_ctas": [
       "New wholesome moment every single day. Hit subscribe.",
@@ -27,11 +29,13 @@
       "We post daily. Subscribing means the next one finds you without looking.",
       "New wholesome story every day. Subscribe so the next one finds you.",
       "Hit subscribe — we post a fresh dose of cute daily, and you don't want to miss tomorrow's.",
-      "One good thing a day. Subscribe and we'll handle the rest."
+      "One good thing a day. Subscribe and we'll handle the rest.",
+      "Subscribe — this channel exists for exactly the day you're having."
     ],
     "desc_openers": [
       "{teaser} The kind of clip you send to one specific person.",
-      "{teaser} Nothing dramatic happens here, and that is exactly the point."
+      "{teaser} Nothing dramatic happens here, and that is exactly the point.",
+      "{teaser} Thirty seconds of {anchor_lc} that asks nothing of you."
     ],
     "desc_questions": [
       "Which one would you take home? Comment your pick.",
@@ -44,7 +48,8 @@
       "What should we call this little one? Best comment wins 🏆",
       "What was the exact second that got you? Comment the timestamp 👇",
       "On a scale of 1-10, how cute was that? Comment your score!",
-      "Which part made you smile the most? Tell us in the comments 👇"
+      "Which part made you smile the most? Tell us in the comments 👇",
+      "First time here? Say hello in the comments 👋"
     ],
     "flashes": [
       "HOLD ON 🥹",
@@ -118,7 +123,10 @@
       "FEELS SAFE NOW",
       "WATCH TO THE END",
       "SAFE AT LAST",
-      "HE CAME BACK"
+      "HE CAME BACK",
+      "HIS JOB NOW",
+      "WELL THEN 😭",
+      "HE DID IT"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -152,7 +160,8 @@
       "Wait for it, because this will melt your heart.",
       "That little sigh at the end broke me.",
       "It only took one afternoon to change everything.",
-      "Some moments are too small to photograph and too big to forget."
+      "Some moments are too small to photograph and too big to forget.",
+      "They have known each other for exactly one minute."
     ],
     "pinned_comments": [
       "Somebody tell me I'm not the only one who teared up here.",
@@ -177,7 +186,8 @@
       "Comment 🐾 and we'll reply to every single one today.",
       "Which second got you? Drop the timestamp and we'll compare.",
       "Fun fact: this took 40 takes of nothing happening before THIS happened 😅",
-      "New here? Welcome. We do this every single day 🐾"
+      "New here? Welcome. We do this every single day 🐾",
+      "Tag the person who sends you every animal video. It's their turn."
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -251,7 +261,8 @@
       "FIRST TIME OUTSIDE",
       "STAY FOR 15 SECONDS",
       "FIRST HELLO ❤️",
-      "SOMEONE'S ABOUT TO LOSE"
+      "SOMEONE'S ABOUT TO LOSE",
+      "ZERO COORDINATION"
     ],
     "title_patterns": [
       "{core} 🥹 {anchor}",
@@ -285,7 +296,8 @@
       "The Internet Loves This {anchor} | {core}",
       "{core} | Softest Thing Today",
       "You'll Watch This Twice | {core}",
-      "{anchor}: {core} — Stay Till The End"
+      "{anchor}: {core} — Stay Till The End",
+      "This Is Why We Love {anchor}s | {core}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -319,11 +331,13 @@
       "a cat who wakes the family at the exact same minute daily",
       "a toddler and a puppy jumping in the same puddle",
       "a kitten who yawns bigger than his own head",
-      "a puppy and a duckling that grew up in the same yard"
+      "a puppy and a duckling that grew up in the same yard",
+      "a puppy discovering rain and trying to bite it"
     ],
     "voices": [
       "en-US-MichelleNeural",
-      "en-US-JennyNeural"
+      "en-US-JennyNeural",
+      "en-US-EmmaNeural"
     ]
   }
 }
