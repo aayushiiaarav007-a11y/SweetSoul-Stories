@@ -27,7 +27,9 @@
       "Follow for more of this. Tomorrow's is already written.",
       "If your day got a little better, that's all we wanted. Subscribe for more.",
       "Follow SweetSoul Stories for your daily dose of joy.",
-      "Stay for tomorrow's story. It's just as soft as this one."
+      "Stay for tomorrow's story. It's just as soft as this one.",
+      "Subscribe for daily proof that the world still has soft edges.",
+      "One good thing a day. Subscribe and let us handle it."
     ],
     "desc_ctas": [
       "New wholesome moment every single day. Hit subscribe.",
@@ -42,7 +44,8 @@
       "If you want more of this in your feed, subscribing is the whole trick.",
       "Follow SweetSoul Stories for daily feel-good animal and baby moments.",
       "Subscribe — one small, kind story lands here every single day.",
-      "Subscribe for your daily dose of joy — one small, sweet story at a time."
+      "Subscribe for your daily dose of joy — one small, sweet story at a time.",
+      "If this made your day, subscribing takes two seconds and keeps them coming."
     ],
     "desc_openers": [
       "{teaser} The kind of clip you send to one specific person.",
@@ -51,7 +54,8 @@
       "Saving this one for a rough day. {teaser}",
       "{teaser} Pure, simple, wholesome joy in under a minute.",
       "This is the soft part of the internet. {teaser}",
-      "Some days you just need a {anchor_lc} video like this. {teaser}"
+      "Some days you just need a {anchor_lc} video like this. {teaser}",
+      "We rewatched this more times than we should admit. {teaser}"
     ],
     "desc_questions": [
       "Which one would you take home? Comment your pick.",
@@ -69,7 +73,8 @@
       "Did this make you smile? Drop a ❤️ in the comments so we know!",
       "Comment where you're watching from — we love seeing the map fill up 🌍",
       "Tag someone who needs to see this right now.",
-      "Comment 🥹 if the ending got you too."
+      "Comment 🥹 if the ending got you too.",
+      "One word for how this made you feel. Go 👇"
     ],
     "flashes": [
       "HOLD ON 🥹",
@@ -158,7 +163,10 @@
       "PERFECTLY BALANCED",
       "WE LOVE HIM",
       "ALMOST 🥺",
-      "PLOT TWIST"
+      "PLOT TWIST",
+      "NO SHARING",
+      "MASSIVE EFFORT",
+      "PROTECT THEM BOTH"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -197,7 +205,8 @@
       "This is the sound of somebody being happy.",
       "This little rescue story will stay with you all day.",
       "This is the part of the day everyone waits for.",
-      "The whole house went quiet when this happened."
+      "The whole house went quiet when this happened.",
+      "You will rewind this. I already know."
     ],
     "pinned_comments": [
       "Somebody tell me I'm not the only one who teared up here.",
@@ -227,7 +236,8 @@
       "Be honest, how many times did you watch this? I'll go first: eleven.",
       "If this made you smile, that's all we wanted today ❤️",
       "Saving this one for a bad day. Recommend you do the same.",
-      "Cat person or dog person? Deciding this in the comments today."
+      "Cat person or dog person? Deciding this in the comments today.",
+      "Does your pet do this too? I need to know it's not just this one."
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -306,7 +316,8 @@
       "HE CHECKS ON HER",
       "SHE WAITED ALL DAY",
       "STILL WAITING 🥺",
-      "TOOK A MONTH 🥹"
+      "TOOK A MONTH 🥹",
+      "NOBODY TAUGHT HIM"
     ],
     "title_patterns": [
       "{core} 🥹 {anchor}",
@@ -345,7 +356,8 @@
       "{core} 💛 Wholesome {anchor}",
       "{core} | Proof The Internet Is Fine",
       "{core} | {anchor}",
-      "Wait For The End 🥺 {core}"
+      "Wait For The End 🥺 {core}",
+      "{core} | {anchor} Done Right"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -384,10 +396,12 @@
       "a cat who grooms the puppy every morning without fail",
       "a kitten who purrs only when the baby is nearby",
       "a cat who checks on every family member before sleeping",
-      "a rescue dog who guards the baby's door every night"
+      "a rescue dog who guards the baby's door every night",
+      "a puppy who will only sleep if he can hear someone breathing"
     ],
     "voices": [
-      "en-US-JennyNeural"
+      "en-US-JennyNeural",
+      "en-US-MichelleNeural"
     ]
   }
 }
