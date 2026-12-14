@@ -6,7 +6,7 @@
     "desc_questions": 27,
     "flashes": 12,
     "hooks": 5,
-    "pinned_comments": 21,
+    "pinned_comments": 22,
     "screen_hooks": 7,
     "title_patterns": 15,
     "topics": 4,
@@ -29,7 +29,9 @@
       "Follow SweetSoul Stories for your daily dose of joy.",
       "Stay for tomorrow's story. It's just as soft as this one.",
       "Subscribe for daily proof that the world still has soft edges.",
-      "One good thing a day. Subscribe and let us handle it."
+      "One good thing a day. Subscribe and let us handle it.",
+      "That's today's dose of soft. Follow for tomorrow's.",
+      "Follow SweetSoul Stories — tiny stories, big hearts, daily."
     ],
     "desc_ctas": [
       "New wholesome moment every single day. Hit subscribe.",
@@ -45,7 +47,8 @@
       "Follow SweetSoul Stories for daily feel-good animal and baby moments.",
       "Subscribe — one small, kind story lands here every single day.",
       "Subscribe for your daily dose of joy — one small, sweet story at a time.",
-      "If this made your day, subscribing takes two seconds and keeps them coming."
+      "If this made your day, subscribing takes two seconds and keeps them coming.",
+      "Subscribe to SweetSoul Stories for a new heartwarming moment every single day."
     ],
     "desc_openers": [
       "{teaser} The kind of clip you send to one specific person.",
@@ -55,7 +58,8 @@
       "{teaser} Pure, simple, wholesome joy in under a minute.",
       "This is the soft part of the internet. {teaser}",
       "Some days you just need a {anchor_lc} video like this. {teaser}",
-      "We rewatched this more times than we should admit. {teaser}"
+      "We rewatched this more times than we should admit. {teaser}",
+      "{teaser} Small moment, disproportionate effect on your mood."
     ],
     "desc_questions": [
       "Which one would you take home? Comment your pick.",
@@ -74,7 +78,8 @@
       "Comment where you're watching from — we love seeing the map fill up 🌍",
       "Tag someone who needs to see this right now.",
       "Comment 🥹 if the ending got you too.",
-      "One word for how this made you feel. Go 👇"
+      "One word for how this made you feel. Go 👇",
+      "Would your pet do the same thing? Tell us below 👇"
     ],
     "flashes": [
       "HOLD ON 🥹",
@@ -166,7 +171,10 @@
       "PLOT TWIST",
       "NO SHARING",
       "MASSIVE EFFORT",
-      "PROTECT THEM BOTH"
+      "PROTECT THEM BOTH",
+      "EVERY DAY THIS",
+      "WE DON'T KNOW EITHER",
+      "STILL THERE"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -206,38 +214,11 @@
       "This little rescue story will stay with you all day.",
       "This is the part of the day everyone waits for.",
       "The whole house went quiet when this happened.",
-      "You will rewind this. I already know."
+      "You will rewind this. I already know.",
+      "He is far too small to understand what he just did."
     ],
     "pinned_comments": [
-      "Somebody tell me I'm not the only one who teared up here.",
-      "Small channel, real replies. Comment and we'll talk 🐾",
-      "Okay but the part at the end though 🥹 What was your favourite second?",
-      "Tag the person who always sends you cute animal videos.",
-      "Sound on is a completely different video, by the way 🔊",
-      "Genuine question: who is cuter here? Reply with your pick 👇",
-      "What should tomorrow's story be about? Best idea gets made.",
-      "This is the exact kind of thing this channel is for.",
-      "One word for how this made you feel. Mine was 'oh'.",
-      "We read every comment on this channel. Say something and find out.",
-      "The last three seconds are the reason this exists 🥹",
-      "Name this little one. We're taking suggestions seriously.",
-      "If you made it to the end, you're my favourite kind of person 🤍",
-      "Genuine question: how did nobody cry filming this?",
-      "Rate the ending out of 10 — I'm giving it a firm 10.",
-      "We watched this 6 times before uploading it. Sorry not sorry 🐾",
-      "If this showed up at the right moment for you today, say so 👇",
-      "Watched it again while uploading it. No regrets.",
-      "Tell us in one word how this made you feel 👇",
-      "Comment 🐾 and we'll reply to every single one today.",
-      "Which second got you? Drop the timestamp and we'll compare.",
-      "Fun fact: this took 40 takes of nothing happening before THIS happened 😅",
-      "New here? Welcome. We do this every single day 🐾",
-      "Tag the person who sends you every animal video. It's their turn.",
-      "Be honest, how many times did you watch this? I'll go first: eleven.",
-      "If this made you smile, that's all we wanted today ❤️",
-      "Saving this one for a bad day. Recommend you do the same.",
-      "Cat person or dog person? Deciding this in the comments today.",
-      "Does your pet do this too? I need to know it's not just this one."
+      "Tag the person who always sends you cute animal videos."
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -317,7 +298,8 @@
       "SHE WAITED ALL DAY",
       "STILL WAITING 🥺",
       "TOOK A MONTH 🥹",
-      "NOBODY TAUGHT HIM"
+      "NOBODY TAUGHT HIM",
+      "WATCH HER EYES"
     ],
     "title_patterns": [
       "{core} 🥹 {anchor}",
@@ -357,7 +339,8 @@
       "{core} | Proof The Internet Is Fine",
       "{core} | {anchor}",
       "Wait For The End 🥺 {core}",
-      "{core} | {anchor} Done Right"
+      "{core} | {anchor} Done Right",
+      "{anchor} - {core}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -397,11 +380,13 @@
       "a kitten who purrs only when the baby is nearby",
       "a cat who checks on every family member before sleeping",
       "a rescue dog who guards the baby's door every night",
-      "a puppy who will only sleep if he can hear someone breathing"
+      "a puppy who will only sleep if he can hear someone breathing",
+      "a baby who claps every single time the dog walks in"
     ],
     "voices": [
       "en-US-JennyNeural",
-      "en-US-MichelleNeural"
+      "en-US-MichelleNeural",
+      "en-GB-SoniaNeural"
     ]
   }
 }
