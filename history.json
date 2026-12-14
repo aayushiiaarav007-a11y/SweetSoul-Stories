@@ -10,7 +10,7 @@
     "screen_hooks": 7,
     "title_patterns": 15,
     "topics": 4,
-    "voices": 105
+    "voices": 106
   },
   "used": {
     "ctas": [
@@ -25,7 +25,9 @@
       "Subscribe, and tomorrow this will find you again.",
       "One small, sweet story every day. Subscribe and we'll see you tomorrow.",
       "Follow for more of this. Tomorrow's is already written.",
-      "If your day got a little better, that's all we wanted. Subscribe for more."
+      "If your day got a little better, that's all we wanted. Subscribe for more.",
+      "Follow SweetSoul Stories for your daily dose of joy.",
+      "Stay for tomorrow's story. It's just as soft as this one."
     ],
     "desc_ctas": [
       "New wholesome moment every single day. Hit subscribe.",
@@ -39,7 +41,8 @@
       "Subscribe — this channel exists for exactly the day you're having.",
       "If you want more of this in your feed, subscribing is the whole trick.",
       "Follow SweetSoul Stories for daily feel-good animal and baby moments.",
-      "Subscribe — one small, kind story lands here every single day."
+      "Subscribe — one small, kind story lands here every single day.",
+      "Subscribe for your daily dose of joy — one small, sweet story at a time."
     ],
     "desc_openers": [
       "{teaser} The kind of clip you send to one specific person.",
@@ -47,7 +50,8 @@
       "{teaser} Thirty seconds of {anchor_lc} that asks nothing of you.",
       "Saving this one for a rough day. {teaser}",
       "{teaser} Pure, simple, wholesome joy in under a minute.",
-      "This is the soft part of the internet. {teaser}"
+      "This is the soft part of the internet. {teaser}",
+      "Some days you just need a {anchor_lc} video like this. {teaser}"
     ],
     "desc_questions": [
       "Which one would you take home? Comment your pick.",
@@ -64,7 +68,8 @@
       "First time here? Say hello in the comments 👋",
       "Did this make you smile? Drop a ❤️ in the comments so we know!",
       "Comment where you're watching from — we love seeing the map fill up 🌍",
-      "Tag someone who needs to see this right now."
+      "Tag someone who needs to see this right now.",
+      "Comment 🥹 if the ending got you too."
     ],
     "flashes": [
       "HOLD ON 🥹",
@@ -150,7 +155,10 @@
       "THERE IT IS",
       "NO BRAKES",
       "ZERO FEAR",
-      "PERFECTLY BALANCED"
+      "PERFECTLY BALANCED",
+      "WE LOVE HIM",
+      "ALMOST 🥺",
+      "PLOT TWIST"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -188,7 +196,8 @@
       "They have known each other for exactly one minute.",
       "This is the sound of somebody being happy.",
       "This little rescue story will stay with you all day.",
-      "This is the part of the day everyone waits for."
+      "This is the part of the day everyone waits for.",
+      "The whole house went quiet when this happened."
     ],
     "pinned_comments": [
       "Somebody tell me I'm not the only one who teared up here.",
@@ -217,7 +226,8 @@
       "Tag the person who sends you every animal video. It's their turn.",
       "Be honest, how many times did you watch this? I'll go first: eleven.",
       "If this made you smile, that's all we wanted today ❤️",
-      "Saving this one for a bad day. Recommend you do the same."
+      "Saving this one for a bad day. Recommend you do the same.",
+      "Cat person or dog person? Deciding this in the comments today."
     ],
     "screen_hooks": [
       "STAY A SECOND",
@@ -295,7 +305,8 @@
       "ZERO COORDINATION",
       "HE CHECKS ON HER",
       "SHE WAITED ALL DAY",
-      "STILL WAITING 🥺"
+      "STILL WAITING 🥺",
+      "TOOK A MONTH 🥹"
     ],
     "title_patterns": [
       "{core} 🥹 {anchor}",
@@ -333,7 +344,8 @@
       "This Is Why We Love {anchor}s | {core}",
       "{core} 💛 Wholesome {anchor}",
       "{core} | Proof The Internet Is Fine",
-      "{core} | {anchor}"
+      "{core} | {anchor}",
+      "Wait For The End 🥺 {core}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -371,15 +383,11 @@
       "a puppy discovering rain and trying to bite it",
       "a cat who grooms the puppy every morning without fail",
       "a kitten who purrs only when the baby is nearby",
-      "a cat who checks on every family member before sleeping"
+      "a cat who checks on every family member before sleeping",
+      "a rescue dog who guards the baby's door every night"
     ],
     "voices": [
-      "en-US-MichelleNeural",
-      "en-US-JennyNeural",
-      "en-US-EmmaNeural",
-      "en-US-AriaNeural",
-      "en-GB-SoniaNeural",
-      "en-US-AnaNeural"
+      "en-US-JennyNeural"
     ]
   }
 }
