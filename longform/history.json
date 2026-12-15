@@ -5,7 +5,8 @@
   "used": {
     "ctas": [
       "Stay with us — tomorrow's story is already waiting for you.",
-      "Subscribe, and we will meet again in the next story."
+      "Subscribe, and we will meet again in the next story.",
+      "Thank you for listening all the way to the end. Subscribe for the next one."
     ],
     "topics": [
       [
@@ -247,6 +248,10 @@
       [
         "bravery",
         "a girl who stands up to a bully twice her size"
+      ],
+      [
+        "effort over talent",
+        "the slowest runner in the village who trains all winter"
       ]
     ]
   }
