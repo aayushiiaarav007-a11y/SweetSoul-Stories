@@ -47,7 +47,9 @@
       "Follow along — the next tiny story is already waiting.",
       "SweetSoul Stories, every day, for the days you need something kind.",
       "Subscribe and let something gentle find you every day.",
-      "Subscribe for more of the quiet, lovely parts of the internet."
+      "Subscribe for more of the quiet, lovely parts of the internet.",
+      "If that helped even a little, subscribe and we'll do it again tomorrow.",
+      "Come back tomorrow. There's always another small moment worth seeing."
     ],
     "desc_ctas": [
       "There is a new one of these tomorrow. Subscribe so you catch it.",
@@ -56,7 +58,8 @@
       "Subscribe for daily proof that the world still has soft edges.",
       "Follow for the softest thirty seconds of your day, daily.",
       "We post daily. Subscribing means the next one finds you without looking.",
-      "Follow SweetSoul Stories for daily feel-good animal and baby moments."
+      "Follow SweetSoul Stories for daily feel-good animal and baby moments.",
+      "Subscribe — this channel exists for exactly the day you're having."
     ],
     "desc_openers": [
       "{teaser} The kind of clip you send to one specific person.",
@@ -75,12 +78,14 @@
       "{anchor} alert: {teaser}",
       "A very short {anchor_lc} story with a very large heart. {teaser}",
       "Here is your {anchor_lc} moment for today. {teaser}",
-      "If you needed a reason to smile today, here it is. {teaser}"
+      "If you needed a reason to smile today, here it is. {teaser}",
+      "{teaser} Watch it twice — the second time is even sweeter."
     ],
     "desc_questions": [
       "What should tomorrow's story be about? We read every comment.",
       "Comment 🥹 if the ending got you too.",
-      "Cat person or dog person? Settle it in the comments."
+      "Cat person or dog person? Settle it in the comments.",
+      "What is your pet's most ridiculous habit? Comment below."
     ],
     "flashes": [
       "HOLD ON 🥹",
@@ -199,7 +204,10 @@
       "CERTIFIED CUTE",
       "CAME OUT AT LAST",
       "THE PAWS",
-      "HE'S TRYING"
+      "HE'S TRYING",
+      "NEVER FORGOT",
+      "STILL GOING",
+      "BRAVE TODAY"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -248,7 +256,8 @@
       "This is the exact moment he realises what he has done.",
       "It took four seconds for these two to become inseparable.",
       "He believes he is enormous. He is not.",
-      "What happened next made the whole family burst into tears."
+      "What happened next made the whole family burst into tears.",
+      "This is the good part of the internet."
     ],
     "pinned_comments": [
       "Tag the person who always sends you cute animal videos.",
@@ -259,7 +268,8 @@
       "Somebody tell me I'm not the only one who teared up here.",
       "Okay but the part at the end though 🥹 What was your favourite second?",
       "Be honest, how many times did you watch this? I'll go first: eleven.",
-      "We watched this 6 times before uploading it. Sorry not sorry 🐾"
+      "We watched this 6 times before uploading it. Sorry not sorry 🐾",
+      "Fun fact: this took 40 takes of nothing happening before THIS happened 😅"
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
@@ -268,7 +278,8 @@
       "WATCH WHAT HE DOES",
       "KEEP WATCHING",
       "VERY PROUD OF HIMSELF",
-      "THE QUIET ONES HIT"
+      "THE QUIET ONES HIT",
+      "NO WORDS NEEDED"
     ],
     "title_patterns": [
       "Nobody Expected This | {core}",
@@ -277,7 +288,8 @@
       "{anchor} Moment Of The Day | {core}",
       "{core} (Try Not To Smile) | {anchor}",
       "This Is Why We Love {anchor}s | {core}",
-      "The Sweetest {anchor} | {core}"
+      "The Sweetest {anchor} | {core}",
+      "{core} | You Have To See This"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -326,14 +338,16 @@
       "a baby meeting the family cat through a glass door",
       "a toddler brushing a very tolerant cat",
       "a puppy and a goat who both think they are dogs",
-      "a puppy discovering his own tail exists"
+      "a puppy discovering his own tail exists",
+      "a toddler carefully feeding a bottle to a rescued kitten"
     ],
     "voices": [
       "en-US-AriaNeural",
       "en-GB-SoniaNeural",
       "en-US-EmmaNeural",
       "en-US-JennyNeural",
-      "en-US-MichelleNeural"
+      "en-US-MichelleNeural",
+      "en-US-AnaNeural"
     ]
   }
 }
