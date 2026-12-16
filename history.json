@@ -43,14 +43,17 @@
       "Stay with SweetSoul Stories. There's always another gentle one coming.",
       "New story every day, no exceptions. Follow SweetSoul Stories.",
       "There is more where this came from. Subscribe and find out.",
-      "Subscribe for one small, kind story a day. That's all we do here."
+      "Subscribe for one small, kind story a day. That's all we do here.",
+      "Follow along — the next tiny story is already waiting.",
+      "SweetSoul Stories, every day, for the days you need something kind."
     ],
     "desc_ctas": [
       "There is a new one of these tomorrow. Subscribe so you catch it.",
       "If you want more of this in your feed, subscribing is the whole trick.",
       "One good thing a day. Subscribe and we'll handle the rest.",
       "Subscribe for daily proof that the world still has soft edges.",
-      "Follow for the softest thirty seconds of your day, daily."
+      "Follow for the softest thirty seconds of your day, daily.",
+      "We post daily. Subscribing means the next one finds you without looking."
     ],
     "desc_openers": [
       "{teaser} The kind of clip you send to one specific person.",
@@ -67,10 +70,12 @@
       "This one melted us. {teaser}",
       "{teaser} Watch to the end — the last few seconds are the whole thing.",
       "{anchor} alert: {teaser}",
-      "A very short {anchor_lc} story with a very large heart. {teaser}"
+      "A very short {anchor_lc} story with a very large heart. {teaser}",
+      "Here is your {anchor_lc} moment for today. {teaser}"
     ],
     "desc_questions": [
-      "What should tomorrow's story be about? We read every comment."
+      "What should tomorrow's story be about? We read every comment.",
+      "Comment 🥹 if the ending got you too."
     ],
     "flashes": [
       "HOLD ON 🥹",
@@ -183,7 +188,10 @@
       "LOOK 👀",
       "NEW BLANKET",
       "RIGHT HERE",
-      "CLOSE ENOUGH"
+      "CLOSE ENOUGH",
+      "LOOK HOW LITTLE",
+      "LOOK AT HIM GO",
+      "CERTIFIED CUTE"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -230,7 +238,8 @@
       "Sometimes the smallest creatures carry the biggest love.",
       "This might be the softest thing on the internet today.",
       "This is the exact moment he realises what he has done.",
-      "It took four seconds for these two to become inseparable."
+      "It took four seconds for these two to become inseparable.",
+      "He believes he is enormous. He is not."
     ],
     "pinned_comments": [
       "Tag the person who always sends you cute animal videos.",
@@ -239,21 +248,24 @@
       "Saving this one for a bad day. Recommend you do the same.",
       "Genuine question: how did nobody cry filming this?",
       "Somebody tell me I'm not the only one who teared up here.",
-      "Okay but the part at the end though 🥹 What was your favourite second?"
+      "Okay but the part at the end though 🥹 What was your favourite second?",
+      "Be honest, how many times did you watch this? I'll go first: eleven."
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
       "STILL WAITING 🥺",
       "THE ENDING THOUGH",
       "WATCH WHAT HE DOES",
-      "KEEP WATCHING"
+      "KEEP WATCHING",
+      "VERY PROUD OF HIMSELF"
     ],
     "title_patterns": [
       "Nobody Expected This | {core}",
       "{core} 🐾 {anchor}",
       "{core} | Proof The Internet Is Fine",
       "{anchor} Moment Of The Day | {core}",
-      "{core} (Try Not To Smile) | {anchor}"
+      "{core} (Try Not To Smile) | {anchor}",
+      "This Is Why We Love {anchor}s | {core}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -300,12 +312,14 @@
       "a baby and a dog sharing a picnic blanket in the garden",
       "a dog who swims in the lake every summer morning",
       "a baby meeting the family cat through a glass door",
-      "a toddler brushing a very tolerant cat"
+      "a toddler brushing a very tolerant cat",
+      "a puppy and a goat who both think they are dogs"
     ],
     "voices": [
       "en-US-AriaNeural",
       "en-GB-SoniaNeural",
-      "en-US-EmmaNeural"
+      "en-US-EmmaNeural",
+      "en-US-JennyNeural"
     ]
   }
 }
