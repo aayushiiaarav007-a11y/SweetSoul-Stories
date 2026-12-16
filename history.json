@@ -2,7 +2,7 @@
   "cycles": {
     "ctas": 28,
     "desc_ctas": 40,
-    "desc_openers": 35,
+    "desc_openers": 36,
     "desc_questions": 28,
     "flashes": 12,
     "hooks": 5,
@@ -10,7 +10,7 @@
     "screen_hooks": 8,
     "title_patterns": 16,
     "topics": 4,
-    "voices": 107
+    "voices": 108
   },
   "used": {
     "ctas": [
@@ -49,7 +49,9 @@
       "Subscribe and let something gentle find you every day.",
       "Subscribe for more of the quiet, lovely parts of the internet.",
       "If that helped even a little, subscribe and we'll do it again tomorrow.",
-      "Come back tomorrow. There's always another small moment worth seeing."
+      "Come back tomorrow. There's always another small moment worth seeing.",
+      "One tiny story a day, every day. Subscribe so you catch the next.",
+      "Stay a while. We post something gentle here every day."
     ],
     "desc_ctas": [
       "There is a new one of these tomorrow. Subscribe so you catch it.",
@@ -59,33 +61,18 @@
       "Follow for the softest thirty seconds of your day, daily.",
       "We post daily. Subscribing means the next one finds you without looking.",
       "Follow SweetSoul Stories for daily feel-good animal and baby moments.",
-      "Subscribe — this channel exists for exactly the day you're having."
+      "Subscribe — this channel exists for exactly the day you're having.",
+      "Subscribe for your daily dose of joy — one small, sweet story at a time."
     ],
     "desc_openers": [
-      "{teaser} The kind of clip you send to one specific person.",
-      "{teaser} Nothing dramatic happens here, and that is exactly the point.",
-      "{teaser} Thirty seconds of {anchor_lc} that asks nothing of you.",
-      "Saving this one for a rough day. {teaser}",
-      "{teaser} Pure, simple, wholesome joy in under a minute.",
-      "This is the soft part of the internet. {teaser}",
-      "Some days you just need a {anchor_lc} video like this. {teaser}",
-      "We rewatched this more times than we should admit. {teaser}",
-      "{teaser} Small moment, disproportionate effect on your mood.",
-      "{teaser} This is the kind of {anchor_lc} moment that makes your whole day better.",
-      "{anchor} moments like this are why the internet is worth it. {teaser}",
-      "This one melted us. {teaser}",
-      "{teaser} Watch to the end — the last few seconds are the whole thing.",
-      "{anchor} alert: {teaser}",
-      "A very short {anchor_lc} story with a very large heart. {teaser}",
-      "Here is your {anchor_lc} moment for today. {teaser}",
-      "If you needed a reason to smile today, here it is. {teaser}",
-      "{teaser} Watch it twice — the second time is even sweeter."
+      "A very short {anchor_lc} story with a very large heart. {teaser}"
     ],
     "desc_questions": [
       "What should tomorrow's story be about? We read every comment.",
       "Comment 🥹 if the ending got you too.",
       "Cat person or dog person? Settle it in the comments.",
-      "What is your pet's most ridiculous habit? Comment below."
+      "What is your pet's most ridiculous habit? Comment below.",
+      "Comment where you're watching from — we love seeing the map fill up 🌍"
     ],
     "flashes": [
       "HOLD ON 🥹",
@@ -207,7 +194,10 @@
       "HE'S TRYING",
       "NEVER FORGOT",
       "STILL GOING",
-      "BRAVE TODAY"
+      "BRAVE TODAY",
+      "FAST ASLEEP",
+      "OKAY THEN",
+      "MAKES NO SENSE"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -257,7 +247,8 @@
       "It took four seconds for these two to become inseparable.",
       "He believes he is enormous. He is not.",
       "What happened next made the whole family burst into tears.",
-      "This is the good part of the internet."
+      "This is the good part of the internet.",
+      "Small paws, enormous heart."
     ],
     "pinned_comments": [
       "Tag the person who always sends you cute animal videos.",
@@ -269,7 +260,8 @@
       "Okay but the part at the end though 🥹 What was your favourite second?",
       "Be honest, how many times did you watch this? I'll go first: eleven.",
       "We watched this 6 times before uploading it. Sorry not sorry 🐾",
-      "Fun fact: this took 40 takes of nothing happening before THIS happened 😅"
+      "Fun fact: this took 40 takes of nothing happening before THIS happened 😅",
+      "Name this little one. We're taking suggestions seriously."
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
@@ -279,7 +271,8 @@
       "KEEP WATCHING",
       "VERY PROUD OF HIMSELF",
       "THE QUIET ONES HIT",
-      "NO WORDS NEEDED"
+      "NO WORDS NEEDED",
+      "ZERO COORDINATION"
     ],
     "title_patterns": [
       "Nobody Expected This | {core}",
@@ -289,7 +282,8 @@
       "{core} (Try Not To Smile) | {anchor}",
       "This Is Why We Love {anchor}s | {core}",
       "The Sweetest {anchor} | {core}",
-      "{core} | You Have To See This"
+      "{core} | You Have To See This",
+      "{anchor}: {core}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -339,15 +333,11 @@
       "a toddler brushing a very tolerant cat",
       "a puppy and a goat who both think they are dogs",
       "a puppy discovering his own tail exists",
-      "a toddler carefully feeding a bottle to a rescued kitten"
+      "a toddler carefully feeding a bottle to a rescued kitten",
+      "a baby crawling across the room to reach a sleeping puppy"
     ],
     "voices": [
-      "en-US-AriaNeural",
-      "en-GB-SoniaNeural",
-      "en-US-EmmaNeural",
-      "en-US-JennyNeural",
-      "en-US-MichelleNeural",
-      "en-US-AnaNeural"
+      "en-GB-SoniaNeural"
     ]
   }
 }
