@@ -51,7 +51,9 @@
       "If that helped even a little, subscribe and we'll do it again tomorrow.",
       "Come back tomorrow. There's always another small moment worth seeing.",
       "One tiny story a day, every day. Subscribe so you catch the next.",
-      "Stay a while. We post something gentle here every day."
+      "Stay a while. We post something gentle here every day.",
+      "Follow along, and tomorrow we'll find another one of these together.",
+      "Follow SweetSoul Stories — we keep the gentle ones coming."
     ],
     "desc_ctas": [
       "There is a new one of these tomorrow. Subscribe so you catch it.",
@@ -62,17 +64,20 @@
       "We post daily. Subscribing means the next one finds you without looking.",
       "Follow SweetSoul Stories for daily feel-good animal and baby moments.",
       "Subscribe — this channel exists for exactly the day you're having.",
-      "Subscribe for your daily dose of joy — one small, sweet story at a time."
+      "Subscribe for your daily dose of joy — one small, sweet story at a time.",
+      "If this made your day, subscribing takes two seconds and keeps them coming."
     ],
     "desc_openers": [
-      "A very short {anchor_lc} story with a very large heart. {teaser}"
+      "A very short {anchor_lc} story with a very large heart. {teaser}",
+      "{teaser} Nothing dramatic happens here, and that is exactly the point."
     ],
     "desc_questions": [
       "What should tomorrow's story be about? We read every comment.",
       "Comment 🥹 if the ending got you too.",
       "Cat person or dog person? Settle it in the comments.",
       "What is your pet's most ridiculous habit? Comment below.",
-      "Comment where you're watching from — we love seeing the map fill up 🌍"
+      "Comment where you're watching from — we love seeing the map fill up 🌍",
+      "Rate this little one out of 10. No wrong answers."
     ],
     "flashes": [
       "HOLD ON 🥹",
@@ -197,7 +202,10 @@
       "BRAVE TODAY",
       "FAST ASLEEP",
       "OKAY THEN",
-      "MAKES NO SENSE"
+      "MAKES NO SENSE",
+      "ZERO REGRETS",
+      "NEVER LEAVES",
+      "THAT FACE"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -248,7 +256,8 @@
       "He believes he is enormous. He is not.",
       "What happened next made the whole family burst into tears.",
       "This is the good part of the internet.",
-      "Small paws, enormous heart."
+      "Small paws, enormous heart.",
+      "Give this ten seconds. Trust me."
     ],
     "pinned_comments": [
       "Tag the person who always sends you cute animal videos.",
@@ -261,7 +270,8 @@
       "Be honest, how many times did you watch this? I'll go first: eleven.",
       "We watched this 6 times before uploading it. Sorry not sorry 🐾",
       "Fun fact: this took 40 takes of nothing happening before THIS happened 😅",
-      "Name this little one. We're taking suggestions seriously."
+      "Name this little one. We're taking suggestions seriously.",
+      "Sound on is a completely different video, by the way 🔊"
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
@@ -272,7 +282,8 @@
       "VERY PROUD OF HIMSELF",
       "THE QUIET ONES HIT",
       "NO WORDS NEEDED",
-      "ZERO COORDINATION"
+      "ZERO COORDINATION",
+      "THE SOFTEST THING"
     ],
     "title_patterns": [
       "Nobody Expected This | {core}",
@@ -283,7 +294,8 @@
       "This Is Why We Love {anchor}s | {core}",
       "The Sweetest {anchor} | {core}",
       "{core} | You Have To See This",
-      "{anchor}: {core}"
+      "{anchor}: {core}",
+      "{core} | {anchor} Done Right"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -334,10 +346,12 @@
       "a puppy and a goat who both think they are dogs",
       "a puppy discovering his own tail exists",
       "a toddler carefully feeding a bottle to a rescued kitten",
-      "a baby crawling across the room to reach a sleeping puppy"
+      "a baby crawling across the room to reach a sleeping puppy",
+      "a dog who adopted an abandoned kitten as his own"
     ],
     "voices": [
-      "en-GB-SoniaNeural"
+      "en-GB-SoniaNeural",
+      "en-US-MichelleNeural"
     ]
   }
 }
