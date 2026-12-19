@@ -7,7 +7,8 @@
       "Stay with us — tomorrow's story is already waiting for you.",
       "Subscribe, and we will meet again in the next story.",
       "Thank you for listening all the way to the end. Subscribe for the next one.",
-      "Subscribe, and let us keep telling you stories worth remembering."
+      "Subscribe, and let us keep telling you stories worth remembering.",
+      "Tell someone this story tonight, and subscribe for the next one."
     ],
     "topics": [
       [
@@ -257,6 +258,10 @@
       [
         "teamwork",
         "four village children who cannot lift the log alone"
+      ],
+      [
+        "simple joys",
+        "a rich child who envies a poor child's kite"
       ]
     ]
   }
