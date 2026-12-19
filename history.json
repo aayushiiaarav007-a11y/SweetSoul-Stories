@@ -10,7 +10,7 @@
     "screen_hooks": 8,
     "title_patterns": 16,
     "topics": 4,
-    "voices": 109
+    "voices": 110
   },
   "used": {
     "ctas": [
@@ -28,13 +28,16 @@
       "Stay with SweetSoul Stories. There's always another gentle one coming.",
       "Follow along — the next tiny story is already waiting.",
       "New story every day, no exceptions. Follow SweetSoul Stories.",
-      "Follow along, and tomorrow we'll find another one of these together."
+      "Follow along, and tomorrow we'll find another one of these together.",
+      "New story, same warmth, every day. Subscribe so you don't miss it.",
+      "Subscribe, and let us hand you one good thing every single day."
     ],
     "desc_ctas": [
       "There is a new one of these tomorrow. Subscribe so you catch it.",
       "New wholesome story every day. Subscribe so the next one finds you.",
       "Follow SweetSoul Stories for daily feel-good animal and baby moments.",
-      "Follow for the softest thirty seconds of your day, daily."
+      "Follow for the softest thirty seconds of your day, daily.",
+      "Subscribe — one small, kind story lands here every single day."
     ],
     "desc_openers": [
       "A very short {anchor_lc} story with a very large heart. {teaser}",
@@ -48,7 +51,8 @@
       "Some days you just need a {anchor_lc} video like this. {teaser}",
       "Saving this one for a rough day. {teaser}",
       "{anchor} alert: {teaser}",
-      "We rewatched this more times than we should admit. {teaser}"
+      "We rewatched this more times than we should admit. {teaser}",
+      "This is the soft part of the internet. {teaser}"
     ],
     "desc_questions": [
       "What should tomorrow's story be about? We read every comment.",
@@ -66,13 +70,17 @@
       "Who should see this today? Tag them.",
       "Tag someone who needs to see this right now.",
       "Be honest — how many times did you rewatch? Comment the number 👇",
-      "If this is your kind of thing, comment 🐾 and we'll make more."
+      "If this is your kind of thing, comment 🐾 and we'll make more.",
+      "Which part made you smile the most? Tell us in the comments 👇"
     ],
     "flashes": [
       "SHE APPROVES",
       "SAME SPOT",
       "TINY LEGS",
-      "RIGHT HERE"
+      "RIGHT HERE",
+      "ZERO FEAR",
+      "APPROVED ✅",
+      "PROTECT THEM BOTH"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -134,7 +142,8 @@
       "This little puppy just became everyone's favorite hero.",
       "Watch his ears. That's when you'll know.",
       "This little kitten just stole every heart in the room.",
-      "This little moment made everyone in the room cry happy tears."
+      "This little moment made everyone in the room cry happy tears.",
+      "Their first hello turned into their whole friendship."
     ],
     "pinned_comments": [
       "Tag the person who always sends you cute animal videos.",
@@ -158,7 +167,8 @@
       "Watched it again while uploading it. No regrets.",
       "We read every comment on this channel. Say something and find out.",
       "The last three seconds are the reason this exists 🥹",
-      "Tell us in one word how this made you feel 👇"
+      "Tell us in one word how this made you feel 👇",
+      "Tag the person who sends you every animal video. It's their turn."
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
@@ -180,7 +190,8 @@
       "GIVE IT 10 SECONDS",
       "SHE LET HIM CLOSE",
       "ALMOST TOO CUTE",
-      "STAY FOR 15 SECONDS"
+      "STAY FOR 15 SECONDS",
+      "SOMEBODY PICKED HIM"
     ],
     "title_patterns": [
       "Nobody Expected This | {core}",
@@ -202,7 +213,8 @@
       "I Watched This 10 Times | {core}",
       "{core} (This Got Me) | {anchor}",
       "How Is This Real 🥺 {core}",
-      "Someone Send Help 🥹 {core}"
+      "Someone Send Help 🥹 {core}",
+      "{core} | {anchor}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -264,15 +276,11 @@
       "a puppy who carries his blanket everywhere he goes",
       "a toddler who insists the dog sits at the dinner table",
       "an old cat adopted by a family with a newborn",
-      "a blind kitten who learned the whole house by heart"
+      "a blind kitten who learned the whole house by heart",
+      "a baby's first word being the family dog's name"
     ],
     "voices": [
-      "en-US-EmmaNeural",
-      "en-US-JennyNeural",
-      "en-US-AnaNeural",
-      "en-US-MichelleNeural",
-      "en-GB-SoniaNeural",
-      "en-US-AriaNeural"
+      "en-GB-SoniaNeural"
     ]
   }
 }
