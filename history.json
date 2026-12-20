@@ -38,7 +38,9 @@
       "If you needed this today, subscribe — we'll be here again tomorrow.",
       "Follow now, and tomorrow's story will be waiting for you.",
       "Subscribe for the quiet, lovely corner of your feed.",
-      "That's today's dose of soft. Follow for tomorrow's."
+      "That's today's dose of soft. Follow for tomorrow's.",
+      "If this was your favourite thirty seconds today, subscribe for tomorrow's.",
+      "Tomorrow's story is already waiting for you. Follow along."
     ],
     "desc_ctas": [
       "There is a new one of these tomorrow. Subscribe so you catch it.",
@@ -49,7 +51,8 @@
       "Subscribe to SweetSoul Stories for a new heartwarming moment every single day.",
       "Subscribe for daily proof that the world still has soft edges.",
       "One good thing a day. Subscribe and we'll handle the rest.",
-      "Subscribe for your daily dose of joy — one small, sweet story at a time."
+      "Subscribe for your daily dose of joy — one small, sweet story at a time.",
+      "New wholesome moment every single day. Hit subscribe."
     ],
     "desc_openers": [
       "A very short {anchor_lc} story with a very large heart. {teaser}",
@@ -68,7 +71,8 @@
       "{anchor} moments like this are why the internet is worth it. {teaser}",
       "{teaser} Small moment, disproportionate effect on your mood.",
       "This one melted us. {teaser}",
-      "{teaser} Watch to the end — the last few seconds are the whole thing."
+      "{teaser} Watch to the end — the last few seconds are the whole thing.",
+      "{teaser} Thirty seconds of {anchor_lc} that asks nothing of you."
     ],
     "desc_questions": [
       "What should tomorrow's story be about? We read every comment.",
@@ -91,7 +95,8 @@
       "Comment 🐾 if you watched this more than once.",
       "Does your pet have a habit like this? Tell us about it below.",
       "What should we call this little one? Best comment wins 🏆",
-      "Which one would you take home? Comment your pick."
+      "Which one would you take home? Comment your pick.",
+      "Did this make you smile? Drop a ❤️ in the comments so we know!"
     ],
     "flashes": [
       "SHE APPROVES",
@@ -112,7 +117,10 @@
       "CLOSE ENOUGH",
       "NO STOPPING HIM",
       "HER SPOT",
-      "DID YOU SEE"
+      "DID YOU SEE",
+      "NOT LIKE THAT",
+      "AND THEN 🥹",
+      "TRUST 🤍"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -179,7 +187,8 @@
       "This is going to be your favourite thirty seconds today.",
       "This tiny soul proved that love has no size.",
       "This is the cutest thing you'll see all day.",
-      "It's the way he checks on her that gets me every time."
+      "It's the way he checks on her that gets me every time.",
+      "This is the friendship nobody asked for but everyone needed."
     ],
     "pinned_comments": [
       "Tag the person who always sends you cute animal videos.",
@@ -208,7 +217,8 @@
       "Cat person or dog person? Deciding this in the comments today.",
       "This is the exact kind of thing this channel is for.",
       "One word for how this made you feel. Mine was 'oh'.",
-      "Comment 🐾 and we'll reply to every single one today."
+      "Comment 🐾 and we'll reply to every single one today.",
+      "Rate the ending out of 10 — I'm giving it a firm 10."
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
@@ -235,7 +245,8 @@
       "EVERY SINGLE MORNING",
       "ATTEMPT FORTY-ONE",
       "FOR A HARD DAY",
-      "FIRST TIME OUTSIDE"
+      "FIRST TIME OUTSIDE",
+      "WAIT FOR IT..."
     ],
     "title_patterns": [
       "Nobody Expected This | {core}",
@@ -262,7 +273,8 @@
       "{anchor} You Need To See: {core}",
       "{core} | Wholesome {anchor}",
       "{core} | Daily Dose Of Cute",
-      "{anchor} - {core}"
+      "{anchor} - {core}",
+      "{core} | Best {anchor} Of The Day"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -329,14 +341,16 @@
       "a stray puppy following a child home in the rain",
       "a kitten stealing a baby's toy and returning it",
       "a kitten and a puppy learning to share one water bowl",
-      "a senior dog getting adopted on his last day at the shelter"
+      "a senior dog getting adopted on his last day at the shelter",
+      "a dog who insists on carrying the picnic basket himself"
     ],
     "voices": [
       "en-GB-SoniaNeural",
       "en-US-MichelleNeural",
       "en-US-AriaNeural",
       "en-US-JennyNeural",
-      "en-US-EmmaNeural"
+      "en-US-EmmaNeural",
+      "en-US-AnaNeural"
     ]
   }
 }
