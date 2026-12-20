@@ -44,7 +44,9 @@
       "One good thing a day. Subscribe and let us handle it.",
       "Save this channel for the days you need something soft. Subscribe.",
       "We'll be back tomorrow with another one. Follow so you don't miss it.",
-      "If you smiled, that's the whole job done. Subscribe for more."
+      "If you smiled, that's the whole job done. Subscribe for more.",
+      "Subscribe for daily proof that the world still has soft edges.",
+      "There's a new sweet story here every single day. Come back tomorrow."
     ],
     "desc_ctas": [
       "There is a new one of these tomorrow. Subscribe so you catch it.",
@@ -58,14 +60,17 @@
       "Subscribe for your daily dose of joy — one small, sweet story at a time.",
       "New wholesome moment every single day. Hit subscribe.",
       "Subscribe and let something gentle reach you every day.",
-      "If you want more of this in your feed, subscribing is the whole trick."
+      "If you want more of this in your feed, subscribing is the whole trick.",
+      "If this made your day, subscribing takes two seconds and keeps them coming."
     ],
     "desc_openers": [
       "This is the soft part of the internet. {teaser}",
-      "Here is your {anchor_lc} moment for today. {teaser}"
+      "Here is your {anchor_lc} moment for today. {teaser}",
+      "Saving this one for a rough day. {teaser}"
     ],
     "desc_questions": [
-      "Who else needed this today? Say hi in the comments 👋"
+      "Who else needed this today? Say hi in the comments 👋",
+      "Rate this little one out of 10. No wrong answers."
     ],
     "flashes": [
       "SHE APPROVES",
@@ -95,7 +100,10 @@
       "WE LOVE HER",
       "OUT COLD",
       "ALMOST OVER, STAY",
-      "PERFECTLY BALANCED"
+      "PERFECTLY BALANCED",
+      "WAIT...",
+      "MINE NOW",
+      "FEELS SAFE NOW"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -165,10 +173,12 @@
       "It's the way he checks on her that gets me every time.",
       "This is the friendship nobody asked for but everyone needed.",
       "The plan was simple. The plan did not survive.",
-      "He wasn't supposed to be able to do this yet."
+      "He wasn't supposed to be able to do this yet.",
+      "What this toddler did next left everyone speechless."
     ],
     "pinned_comments": [
-      "We read every comment on this channel. Say something and find out."
+      "We read every comment on this channel. Say something and find out.",
+      "Fun fact: this took 40 takes of nothing happening before THIS happened 😅"
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
@@ -198,7 +208,8 @@
       "FIRST TIME OUTSIDE",
       "WAIT FOR IT...",
       "FIRST HELLO ❤️",
-      "GENTLE GIANT"
+      "GENTLE GIANT",
+      "THIS IS NEW TO HIM"
     ],
     "title_patterns": [
       "Nobody Expected This | {core}",
@@ -228,7 +239,8 @@
       "{anchor} - {core}",
       "{core} | Best {anchor} Of The Day",
       "You'll Watch This Twice | {core}",
-      "{anchor}: {core} — Stay Till The End"
+      "{anchor}: {core} — Stay Till The End",
+      "The Internet Loves This {anchor} | {core}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -298,11 +310,13 @@
       "a senior dog getting adopted on his last day at the shelter",
       "a dog who insists on carrying the picnic basket himself",
       "an old dog teaching a clumsy puppy how to be calm",
-      "a dog who lets the family cat win every single time"
+      "a dog who lets the family cat win every single time",
+      "a kitten trying to catch a sunbeam on the wall"
     ],
     "voices": [
       "en-US-MichelleNeural",
-      "en-US-AriaNeural"
+      "en-US-AriaNeural",
+      "en-US-JennyNeural"
     ]
   }
 }
