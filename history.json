@@ -15,13 +15,16 @@
   "used": {
     "ctas": [
       "Come back tomorrow. There's always another small moment worth seeing.",
-      "There's a new sweet story here every single day. Come back tomorrow."
+      "There's a new sweet story here every single day. Come back tomorrow.",
+      "If you smiled, that's the whole job done. Subscribe for more.",
+      "Subscribe for one small, kind story a day. That's all we do here."
     ],
     "desc_ctas": [
       "New wholesome moment every single day. Hit subscribe.",
       "Hit subscribe — we post a fresh dose of cute daily, and you don't want to miss tomorrow's.",
       "Subscribe — one small, kind story lands here every single day.",
-      "Subscribe — this channel exists for exactly the day you're having."
+      "Subscribe — this channel exists for exactly the day you're having.",
+      "If this made your day, subscribing takes two seconds and keeps them coming."
     ],
     "desc_openers": [
       "This is the soft part of the internet. {teaser}",
@@ -33,7 +36,8 @@
       "{teaser} Watch it twice — the second time is even sweeter.",
       "This one melted us. {teaser}",
       "{teaser} Pure, simple, wholesome joy in under a minute.",
-      "We rewatched this more times than we should admit. {teaser}"
+      "We rewatched this more times than we should admit. {teaser}",
+      "{teaser} Nothing dramatic happens here, and that is exactly the point."
     ],
     "desc_questions": [
       "Who else needed this today? Say hi in the comments 👋",
@@ -44,7 +48,8 @@
       "Does your pet have a habit like this? Tell us about it below.",
       "What should we call this little one? Best comment wins 🏆",
       "First time here? Say hello in the comments 👋",
-      "Which one would you take home? Comment your pick."
+      "Which one would you take home? Comment your pick.",
+      "Which part made you smile the most? Tell us in the comments 👇"
     ],
     "flashes": [
       "SHE APPROVES",
@@ -98,7 +103,10 @@
       "EARS UP 🥺",
       "ALWAYS GENTLE",
       "TRY AGAIN BUDDY",
-      "SO MUCH TRYING"
+      "SO MUCH TRYING",
+      "ALMOST GOT IT",
+      "SO CLOSE",
+      "EVERY EVENING"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -176,7 +184,8 @@
       "One tiny decision, and two lives got better.",
       "Nobody in that room stayed dry-eyed.",
       "This is what pure joy looks like — and it's adorable.",
-      "Stop scrolling — you need to see this right now."
+      "Stop scrolling — you need to see this right now.",
+      "You are about to smile whether you like it or not."
     ],
     "pinned_comments": [
       "We read every comment on this channel. Say something and find out.",
@@ -187,7 +196,8 @@
       "What should tomorrow's story be about? Best idea gets made.",
       "If you made it to the end, you're my favourite kind of person 🤍",
       "Which second got you? Drop the timestamp and we'll compare.",
-      "We watched this 6 times before uploading it. Sorry not sorry 🐾"
+      "We watched this 6 times before uploading it. Sorry not sorry 🐾",
+      "Cat person or dog person? Deciding this in the comments today."
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
@@ -225,7 +235,8 @@
       "SHE HAD NO IDEA",
       "STAY A SECOND",
       "SHE NEVER MISSES",
-      "SOUND ON 🔊"
+      "SOUND ON 🔊",
+      "SMALL PAWS BIG HEART"
     ],
     "title_patterns": [
       "Nobody Expected This | {core}",
@@ -263,7 +274,8 @@
       "{anchor} That Fixed My Whole Day | {core}",
       "This {anchor} Will Melt Your Heart | {core}",
       "Two Seconds In And I Was Gone | {core}",
-      "Everyone Needs To See This {anchor} | {core}"
+      "Everyone Needs To See This {anchor} | {core}",
+      "{core} 💛 Wholesome {anchor}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -341,13 +353,15 @@
       "a puppy's first car ride with his head out the window",
       "a shy cat meeting a crawling baby for the first time",
       "a puppy learning to swim with a laughing toddler cheering",
-      "a dog who learned to be gentle only around the baby"
+      "a dog who learned to be gentle only around the baby",
+      "a cat and a dog sharing one very small sunbeam"
     ],
     "voices": [
       "en-US-AriaNeural",
       "en-GB-SoniaNeural",
       "en-US-AnaNeural",
-      "en-US-JennyNeural"
+      "en-US-JennyNeural",
+      "en-US-EmmaNeural"
     ]
   }
 }
