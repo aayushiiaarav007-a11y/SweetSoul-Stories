@@ -56,11 +56,14 @@
       "Subscribe to SweetSoul Stories and let the good part reach you daily.",
       "Subscribe, and tomorrow this will find you again.",
       "Stay a while. We post something gentle here every day.",
-      "Subscribe for more of the quiet, lovely parts of the internet."
+      "Subscribe for more of the quiet, lovely parts of the internet.",
+      "Subscribe — there's a new little moment here every single morning.",
+      "Follow for daily reminders that small things carry a lot of love."
     ],
     "desc_ctas": [
       "New wholesome moment every single day. Hit subscribe.",
-      "Hit subscribe — we post a fresh dose of cute daily, and you don't want to miss tomorrow's."
+      "Hit subscribe — we post a fresh dose of cute daily, and you don't want to miss tomorrow's.",
+      "Subscribe — one small, kind story lands here every single day."
     ],
     "desc_openers": [
       "This is the soft part of the internet. {teaser}",
@@ -70,7 +73,8 @@
       "{anchor} alert: {teaser}",
       "{teaser} This is the kind of {anchor_lc} moment that makes your whole day better.",
       "{teaser} Watch it twice — the second time is even sweeter.",
-      "This one melted us. {teaser}"
+      "This one melted us. {teaser}",
+      "{teaser} Pure, simple, wholesome joy in under a minute."
     ],
     "desc_questions": [
       "Who else needed this today? Say hi in the comments 👋",
@@ -79,7 +83,8 @@
       "If this is your kind of thing, comment 🐾 and we'll make more.",
       "Did this make you smile? Drop a ❤️ in the comments so we know!",
       "Does your pet have a habit like this? Tell us about it below.",
-      "What should we call this little one? Best comment wins 🏆"
+      "What should we call this little one? Best comment wins 🏆",
+      "First time here? Say hello in the comments 👋"
     ],
     "flashes": [
       "SHE APPROVES",
@@ -127,7 +132,10 @@
       "HE'S TRYING",
       "GOOD ENOUGH FOR HIM",
       "BEST FRIENDS",
-      "DIDN'T SEE IT"
+      "DIDN'T SEE IT",
+      "SO SMALL",
+      "SNORING NOW",
+      "EARS UP 🥺"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -203,7 +211,8 @@
       "Okay, you have to see what happens in about four seconds.",
       "This started as an ordinary Tuesday.",
       "One tiny decision, and two lives got better.",
-      "Nobody in that room stayed dry-eyed."
+      "Nobody in that room stayed dry-eyed.",
+      "This is what pure joy looks like — and it's adorable."
     ],
     "pinned_comments": [
       "We read every comment on this channel. Say something and find out.",
@@ -212,7 +221,8 @@
       "Genuine question: how did nobody cry filming this?",
       "If this showed up at the right moment for you today, say so 👇",
       "What should tomorrow's story be about? Best idea gets made.",
-      "If you made it to the end, you're my favourite kind of person 🤍"
+      "If you made it to the end, you're my favourite kind of person 🤍",
+      "Which second got you? Drop the timestamp and we'll compare."
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
@@ -248,7 +258,8 @@
       "TOO SMALL TO KNOW",
       "WAIT FOR THE END 🥹",
       "SHE HAD NO IDEA",
-      "STAY A SECOND"
+      "STAY A SECOND",
+      "SHE NEVER MISSES"
     ],
     "title_patterns": [
       "Nobody Expected This | {core}",
@@ -284,7 +295,8 @@
       "{core} — And It Gets Better",
       "{anchor} | {core} ❤️",
       "{anchor} That Fixed My Whole Day | {core}",
-      "This {anchor} Will Melt Your Heart | {core}"
+      "This {anchor} Will Melt Your Heart | {core}",
+      "Two Seconds In And I Was Gone | {core}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -360,11 +372,13 @@
       "a cat and a dog who greet each other nose to nose every morning",
       "a puppy and a lamb who follow each other everywhere",
       "a puppy's first car ride with his head out the window",
-      "a shy cat meeting a crawling baby for the first time"
+      "a shy cat meeting a crawling baby for the first time",
+      "a puppy learning to swim with a laughing toddler cheering"
     ],
     "voices": [
       "en-US-AriaNeural",
-      "en-GB-SoniaNeural"
+      "en-GB-SoniaNeural",
+      "en-US-AnaNeural"
     ]
   }
 }
