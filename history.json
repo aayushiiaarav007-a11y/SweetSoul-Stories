@@ -25,7 +25,9 @@
       "Subscribe, and let us hand you one good thing every single day.",
       "Follow now, and tomorrow's story will be waiting for you.",
       "Follow along — the next tiny story is already waiting.",
-      "If you needed this today, subscribe — we'll be here again tomorrow."
+      "If you needed this today, subscribe — we'll be here again tomorrow.",
+      "Follow SweetSoul Stories for your daily dose of joy.",
+      "If that helped even a little, subscribe and we'll do it again tomorrow."
     ],
     "desc_ctas": [
       "New wholesome moment every single day. Hit subscribe.",
@@ -36,7 +38,8 @@
       "Subscribe to SweetSoul Stories for a new heartwarming moment every single day.",
       "Subscribe for daily proof that the world still has soft edges.",
       "Subscribe for your daily dose of joy — one small, sweet story at a time.",
-      "If you want more of this in your feed, subscribing is the whole trick."
+      "If you want more of this in your feed, subscribing is the whole trick.",
+      "Follow SweetSoul Stories for daily feel-good animal and baby moments."
     ],
     "desc_openers": [
       "This is the soft part of the internet. {teaser}",
@@ -53,7 +56,8 @@
       "{teaser} Small moment, disproportionate effect on your mood.",
       "A very short {anchor_lc} story with a very large heart. {teaser}",
       "{teaser} Thirty seconds of {anchor_lc} that asks nothing of you.",
-      "{teaser} The kind of clip you send to one specific person."
+      "{teaser} The kind of clip you send to one specific person.",
+      "Some days you just need a {anchor_lc} video like this. {teaser}"
     ],
     "desc_questions": [
       "Who else needed this today? Say hi in the comments 👋",
@@ -69,7 +73,8 @@
       "On a scale of 1-10, how cute was that? Comment your score!",
       "Be honest — how many times did you rewatch? Comment the number 👇",
       "What should tomorrow's story be about? We read every comment.",
-      "Did you watch with the sound on or off? Genuinely curious 👇"
+      "Did you watch with the sound on or off? Genuinely curious 👇",
+      "Comment where you're watching from — we love seeing the map fill up 🌍"
     ],
     "flashes": [
       "SHE APPROVES",
@@ -138,7 +143,10 @@
       "WATCH THIS",
       "HIS OWN BED",
       "OH NO 😭",
-      "ZERO REGRETS"
+      "ZERO REGRETS",
+      "RIGHT ON TIME",
+      "OH DEAR 😅",
+      "CAME OUT AT LAST"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -221,7 +229,8 @@
       "One small moment, one enormous amount of love.",
       "I've watched this a hundred times and it still gets me.",
       "Watch what happens the second she turns around.",
-      "This is a very small act of love, caught on camera."
+      "This is a very small act of love, caught on camera.",
+      "This is a good day being made in real time."
     ],
     "pinned_comments": [
       "We read every comment on this channel. Say something and find out.",
@@ -237,7 +246,8 @@
       "Be honest, how many times did you watch this? I'll go first: eleven.",
       "Tag the person who sends you every animal video. It's their turn.",
       "If this made you smile, that's all we wanted today ❤️",
-      "Comment 🐾 and we'll reply to every single one today."
+      "Comment 🐾 and we'll reply to every single one today.",
+      "One word for how this made you feel. Mine was 'oh'."
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
@@ -280,10 +290,12 @@
       "BEST FRIENDS ALREADY",
       "FIRST SOFT BED",
       "THIS IS THE GOOD PART",
-      "SHE ALWAYS WAITS"
+      "SHE ALWAYS WAITS",
+      "FULL COMMITMENT"
     ],
     "title_patterns": [
-      "{anchor}: {core}"
+      "{anchor}: {core}",
+      "{core} | Tiny Heart, Huge Moment"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -366,12 +378,14 @@
       "a cat who greets the baby at the door every single morning",
       "a dog meeting his new baby sibling at the hospital",
       "a toddler who packs the puppy a lunch for the park",
-      "a puppy's first trip to the beach and a war with the waves"
+      "a puppy's first trip to the beach and a war with the waves",
+      "a puppy's first birthday celebrated by the whole family"
     ],
     "voices": [
       "en-US-EmmaNeural",
       "en-US-AnaNeural",
-      "en-US-MichelleNeural"
+      "en-US-MichelleNeural",
+      "en-US-JennyNeural"
     ]
   }
 }
