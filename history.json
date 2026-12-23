@@ -10,7 +10,7 @@
     "screen_hooks": 8,
     "title_patterns": 16,
     "topics": 4,
-    "voices": 112
+    "voices": 113
   },
   "used": {
     "ctas": [
@@ -19,7 +19,9 @@
       "If you smiled, that's the whole job done. Subscribe for more.",
       "Subscribe for one small, kind story a day. That's all we do here.",
       "Subscribe to SweetSoul Stories and let the good part reach you daily.",
-      "That's all for today. Follow along and we'll see you tomorrow."
+      "That's all for today. Follow along and we'll see you tomorrow.",
+      "If this made you smile, SweetSoul Stories has one of these for you daily.",
+      "Stay a while. We post something gentle here every day."
     ],
     "desc_ctas": [
       "New wholesome moment every single day. Hit subscribe.",
@@ -27,7 +29,8 @@
       "Subscribe — one small, kind story lands here every single day.",
       "Subscribe — this channel exists for exactly the day you're having.",
       "If this made your day, subscribing takes two seconds and keeps them coming.",
-      "Subscribe to SweetSoul Stories for a new heartwarming moment every single day."
+      "Subscribe to SweetSoul Stories for a new heartwarming moment every single day.",
+      "Subscribe for daily proof that the world still has soft edges."
     ],
     "desc_openers": [
       "This is the soft part of the internet. {teaser}",
@@ -41,7 +44,8 @@
       "{teaser} Pure, simple, wholesome joy in under a minute.",
       "We rewatched this more times than we should admit. {teaser}",
       "{teaser} Nothing dramatic happens here, and that is exactly the point.",
-      "{teaser} Small moment, disproportionate effect on your mood."
+      "{teaser} Small moment, disproportionate effect on your mood.",
+      "A very short {anchor_lc} story with a very large heart. {teaser}"
     ],
     "desc_questions": [
       "Who else needed this today? Say hi in the comments 👋",
@@ -54,7 +58,8 @@
       "First time here? Say hello in the comments 👋",
       "Which one would you take home? Comment your pick.",
       "Which part made you smile the most? Tell us in the comments 👇",
-      "On a scale of 1-10, how cute was that? Comment your score!"
+      "On a scale of 1-10, how cute was that? Comment your score!",
+      "Be honest — how many times did you rewatch? Comment the number 👇"
     ],
     "flashes": [
       "SHE APPROVES",
@@ -114,7 +119,10 @@
       "EVERY EVENING",
       "THERE SHE IS",
       "THIS BIT 👇",
-      "NAILED IT"
+      "NAILED IT",
+      "WORTH THE WAIT",
+      "PLOT TWIST",
+      "BRAVE TODAY"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -194,7 +202,8 @@
       "This is what pure joy looks like — and it's adorable.",
       "Stop scrolling — you need to see this right now.",
       "You are about to smile whether you like it or not.",
-      "One small moment, one enormous amount of love."
+      "One small moment, one enormous amount of love.",
+      "I've watched this a hundred times and it still gets me."
     ],
     "pinned_comments": [
       "We read every comment on this channel. Say something and find out.",
@@ -207,7 +216,8 @@
       "Which second got you? Drop the timestamp and we'll compare.",
       "We watched this 6 times before uploading it. Sorry not sorry 🐾",
       "Cat person or dog person? Deciding this in the comments today.",
-      "Be honest, how many times did you watch this? I'll go first: eleven."
+      "Be honest, how many times did you watch this? I'll go first: eleven.",
+      "Tag the person who sends you every animal video. It's their turn."
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
@@ -247,7 +257,8 @@
       "SHE NEVER MISSES",
       "SOUND ON 🔊",
       "SMALL PAWS BIG HEART",
-      "BEST FRIENDS ALREADY"
+      "BEST FRIENDS ALREADY",
+      "FIRST SOFT BED"
     ],
     "title_patterns": [
       "Nobody Expected This | {core}",
@@ -287,7 +298,8 @@
       "Two Seconds In And I Was Gone | {core}",
       "Everyone Needs To See This {anchor} | {core}",
       "{core} 💛 Wholesome {anchor}",
-      "{core} | Softest Thing Today"
+      "{core} | Softest Thing Today",
+      "{core} — Watch The Last 5 Seconds"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -367,15 +379,11 @@
       "a puppy learning to swim with a laughing toddler cheering",
       "a dog who learned to be gentle only around the baby",
       "a cat and a dog sharing one very small sunbeam",
-      "a cat who greets the baby at the door every single morning"
+      "a cat who greets the baby at the door every single morning",
+      "a dog meeting his new baby sibling at the hospital"
     ],
     "voices": [
-      "en-US-AriaNeural",
-      "en-GB-SoniaNeural",
-      "en-US-AnaNeural",
-      "en-US-JennyNeural",
-      "en-US-EmmaNeural",
-      "en-US-MichelleNeural"
+      "en-US-EmmaNeural"
     ]
   }
 }
