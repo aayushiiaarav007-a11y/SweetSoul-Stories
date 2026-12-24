@@ -9,7 +9,8 @@
       "Thank you for listening all the way to the end. Subscribe for the next one.",
       "Subscribe, and let us keep telling you stories worth remembering.",
       "Tell someone this story tonight, and subscribe for the next one.",
-      "Subscribe, and share this story with someone small tonight."
+      "Subscribe, and share this story with someone small tonight.",
+      "Come back tomorrow. There is always another story worth hearing."
     ],
     "topics": [
       [
@@ -267,6 +268,10 @@
       [
         "kindness to animals",
         "a boy who shares his only bread with a starving street dog"
+      ],
+      [
+        "loyalty",
+        "an old horse the farmer is urged to abandon"
       ]
     ]
   }
