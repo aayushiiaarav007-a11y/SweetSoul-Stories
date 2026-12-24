@@ -2,7 +2,7 @@
   "cycles": {
     "ctas": 30,
     "desc_ctas": 42,
-    "desc_openers": 37,
+    "desc_openers": 38,
     "desc_questions": 29,
     "flashes": 13,
     "hooks": 5,
@@ -10,7 +10,7 @@
     "screen_hooks": 8,
     "title_patterns": 17,
     "topics": 4,
-    "voices": 113
+    "voices": 114
   },
   "used": {
     "ctas": [
@@ -31,7 +31,9 @@
       "That's today's dose of soft. Follow for tomorrow's.",
       "Subscribe for more of the quiet, lovely parts of the internet.",
       "Subscribe, and tomorrow this will find you again.",
-      "Follow for daily reminders that small things carry a lot of love."
+      "Follow for daily reminders that small things carry a lot of love.",
+      "One good thing a day. Subscribe and let us handle it.",
+      "New story, same warmth, every day. Subscribe so you don't miss it."
     ],
     "desc_ctas": [
       "New wholesome moment every single day. Hit subscribe.",
@@ -45,27 +47,11 @@
       "If you want more of this in your feed, subscribing is the whole trick.",
       "Follow SweetSoul Stories for daily feel-good animal and baby moments.",
       "Follow for the softest thirty seconds of your day, daily.",
-      "There is a new one of these tomorrow. Subscribe so you catch it."
+      "There is a new one of these tomorrow. Subscribe so you catch it.",
+      "Subscribe and let something gentle reach you every day."
     ],
     "desc_openers": [
-      "This is the soft part of the internet. {teaser}",
-      "Here is your {anchor_lc} moment for today. {teaser}",
-      "Saving this one for a rough day. {teaser}",
-      "{anchor} moments like this are why the internet is worth it. {teaser}",
-      "{anchor} alert: {teaser}",
-      "{teaser} This is the kind of {anchor_lc} moment that makes your whole day better.",
-      "{teaser} Watch it twice — the second time is even sweeter.",
-      "This one melted us. {teaser}",
-      "{teaser} Pure, simple, wholesome joy in under a minute.",
-      "We rewatched this more times than we should admit. {teaser}",
-      "{teaser} Nothing dramatic happens here, and that is exactly the point.",
-      "{teaser} Small moment, disproportionate effect on your mood.",
-      "A very short {anchor_lc} story with a very large heart. {teaser}",
-      "{teaser} Thirty seconds of {anchor_lc} that asks nothing of you.",
-      "{teaser} The kind of clip you send to one specific person.",
-      "Some days you just need a {anchor_lc} video like this. {teaser}",
-      "{teaser} Watch to the end — the last few seconds are the whole thing.",
-      "If you needed a reason to smile today, here it is. {teaser}"
+      "{teaser} Watch to the end — the last few seconds are the whole thing."
     ],
     "desc_questions": [
       "Who else needed this today? Say hi in the comments 👋",
@@ -84,7 +70,8 @@
       "Did you watch with the sound on or off? Genuinely curious 👇",
       "Comment where you're watching from — we love seeing the map fill up 🌍",
       "What is your pet's most ridiculous habit? Comment below.",
-      "Would your pet do the same thing? Tell us below 👇"
+      "Would your pet do the same thing? Tell us below 👇",
+      "Who should see this today? Tag them."
     ],
     "flashes": [
       "SHE APPROVES",
@@ -162,7 +149,10 @@
       "THE PAWS",
       "SHE WAITED",
       "MY HEART",
-      "EVERY DAY THIS"
+      "EVERY DAY THIS",
+      "SAME LOVE",
+      "VERY SERIOUS BUSINESS",
+      "NEW BLANKET"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -248,7 +238,8 @@
       "This is a very small act of love, caught on camera.",
       "This is a good day being made in real time.",
       "Nobody expected the baby to react like that.",
-      "The tiniest hero you'll meet today."
+      "The tiniest hero you'll meet today.",
+      "This is the most serious thing that has ever happened to him."
     ],
     "pinned_comments": [
       "We read every comment on this channel. Say something and find out.",
@@ -267,7 +258,8 @@
       "Comment 🐾 and we'll reply to every single one today.",
       "One word for how this made you feel. Mine was 'oh'.",
       "Genuine question: who is cuter here? Reply with your pick 👇",
-      "Sound on is a completely different video, by the way 🔊"
+      "Sound on is a completely different video, by the way 🔊",
+      "New here? Welcome. We do this every single day 🐾"
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
@@ -313,13 +305,15 @@
       "SHE ALWAYS WAITS",
       "FULL COMMITMENT",
       "TOOK A MONTH 🥹",
-      "THE SAME SPOT DAILY"
+      "THE SAME SPOT DAILY",
+      "WATCH HIM THINK"
     ],
     "title_patterns": [
       "{anchor}: {core}",
       "{core} | Tiny Heart, Huge Moment",
       "{core} | Best {anchor} Of The Day",
-      "{core} | {anchor}"
+      "{core} | {anchor}",
+      "{core} (This Got Me) | {anchor}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -405,15 +399,11 @@
       "a puppy's first trip to the beach and a war with the waves",
       "a puppy's first birthday celebrated by the whole family",
       "a puppy found in a box who now has his own armchair",
-      "a puppy meeting a puddle and deciding to sit in it"
+      "a puppy meeting a puddle and deciding to sit in it",
+      "a rescue puppy meeting his new brother, a three-legged dog"
     ],
     "voices": [
-      "en-US-EmmaNeural",
-      "en-US-AnaNeural",
-      "en-US-MichelleNeural",
-      "en-US-JennyNeural",
-      "en-US-AriaNeural",
-      "en-GB-SoniaNeural"
+      "en-US-AnaNeural"
     ]
   }
 }
