@@ -37,7 +37,9 @@
       "Follow SweetSoul Stories — tiny stories, big hearts, daily.",
       "If your day got a little better, that's all we wanted. Subscribe for more.",
       "Subscribe to SweetSoul Stories — a new little moment like this every day.",
-      "Subscribe for the quiet, lovely corner of your feed."
+      "Subscribe for the quiet, lovely corner of your feed.",
+      "One tiny story a day, every day. Subscribe so you catch the next.",
+      "One small, sweet story every day. Subscribe and we'll see you tomorrow."
     ],
     "desc_ctas": [
       "New wholesome moment every single day. Hit subscribe.",
@@ -54,12 +56,14 @@
       "There is a new one of these tomorrow. Subscribe so you catch it.",
       "Subscribe and let something gentle reach you every day.",
       "We post daily. Subscribing means the next one finds you without looking.",
-      "One good thing a day. Subscribe and we'll handle the rest."
+      "One good thing a day. Subscribe and we'll handle the rest.",
+      "New wholesome story every day. Subscribe so the next one finds you."
     ],
     "desc_openers": [
       "{teaser} Watch to the end — the last few seconds are the whole thing.",
       "{teaser} Nothing dramatic happens here, and that is exactly the point.",
-      "Here is your {anchor_lc} moment for today. {teaser}"
+      "Here is your {anchor_lc} moment for today. {teaser}",
+      "Some days you just need a {anchor_lc} video like this. {teaser}"
     ],
     "desc_questions": [
       "Who else needed this today? Say hi in the comments 👋",
@@ -81,7 +85,8 @@
       "Would your pet do the same thing? Tell us below 👇",
       "Who should see this today? Tag them.",
       "One word for how this made you feel. Go 👇",
-      "What was the exact second that got you? Comment the timestamp 👇"
+      "What was the exact second that got you? Comment the timestamp 👇",
+      "Tag someone who needs to see this right now."
     ],
     "flashes": [
       "SHE APPROVES",
@@ -168,7 +173,10 @@
       "NO SHARING",
       "FIRST NAP HERE",
       "THAT FACE",
-      "BRAVE LITTLE THING"
+      "BRAVE LITTLE THING",
+      "ON DUTY",
+      "TAIL GOING WILD",
+      "HE REMEMBERED"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -257,7 +265,8 @@
       "The tiniest hero you'll meet today.",
       "This is the most serious thing that has ever happened to him.",
       "Try not to smile watching this — I dare you.",
-      "Look how carefully he does this. Nobody showed him how."
+      "Look how carefully he does this. Nobody showed him how.",
+      "Twenty seconds is all this takes. Give it to yourself."
     ],
     "pinned_comments": [
       "We read every comment on this channel. Say something and find out.",
@@ -279,7 +288,8 @@
       "Sound on is a completely different video, by the way 🔊",
       "New here? Welcome. We do this every single day 🐾",
       "Small channel, real replies. Comment and we'll talk 🐾",
-      "This is the exact kind of thing this channel is for."
+      "This is the exact kind of thing this channel is for.",
+      "Rate the ending out of 10 — I'm giving it a firm 10."
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
@@ -328,7 +338,8 @@
       "THE SAME SPOT DAILY",
       "WATCH HIM THINK",
       "TRY NOT TO SMILE",
-      "DAY ONE AT HOME"
+      "DAY ONE AT HOME",
+      "JUST WAIT 🥺"
     ],
     "title_patterns": [
       "{anchor}: {core}",
@@ -337,7 +348,8 @@
       "{core} | {anchor}",
       "{core} (This Got Me) | {anchor}",
       "Everyone Needs To See This {anchor} | {core}",
-      "Wait For The End 🥺 {core}"
+      "Wait For The End 🥺 {core}",
+      "{core} | Save This For A Bad Day"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -426,12 +438,14 @@
       "a puppy meeting a puddle and deciding to sit in it",
       "a rescue puppy meeting his new brother, a three-legged dog",
       "a puppy who fell asleep in a basket of warm laundry",
-      "a toddler and puppy taking a nap together"
+      "a toddler and puppy taking a nap together",
+      "a kitten watching the first snowfall from a warm windowsill"
     ],
     "voices": [
       "en-US-AnaNeural",
       "en-US-EmmaNeural",
-      "en-GB-SoniaNeural"
+      "en-GB-SoniaNeural",
+      "en-US-MichelleNeural"
     ]
   }
 }
