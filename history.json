@@ -41,17 +41,21 @@
       "One tiny story a day, every day. Subscribe so you catch the next.",
       "One small, sweet story every day. Subscribe and we'll see you tomorrow.",
       "Follow along, and tomorrow we'll find another one of these together.",
-      "Stay with SweetSoul Stories. There's always another gentle one coming."
+      "Stay with SweetSoul Stories. There's always another gentle one coming.",
+      "New story every day, no exceptions. Follow SweetSoul Stories.",
+      "Save this channel for the days you need something soft. Subscribe."
     ],
     "desc_ctas": [
-      "Follow SweetSoul Stories for daily feel-good animal and baby moments."
+      "Follow SweetSoul Stories for daily feel-good animal and baby moments.",
+      "Subscribe for your daily dose of joy — one small, sweet story at a time."
     ],
     "desc_openers": [
       "{teaser} Watch to the end — the last few seconds are the whole thing.",
       "{teaser} Nothing dramatic happens here, and that is exactly the point.",
       "Here is your {anchor_lc} moment for today. {teaser}",
       "Some days you just need a {anchor_lc} video like this. {teaser}",
-      "A very short {anchor_lc} story with a very large heart. {teaser}"
+      "A very short {anchor_lc} story with a very large heart. {teaser}",
+      "{teaser} Pure, simple, wholesome joy in under a minute."
     ],
     "desc_questions": [
       "Who else needed this today? Say hi in the comments 👋",
@@ -75,7 +79,8 @@
       "One word for how this made you feel. Go 👇",
       "What was the exact second that got you? Comment the timestamp 👇",
       "Tag someone who needs to see this right now.",
-      "Cat person or dog person? Settle it in the comments."
+      "Cat person or dog person? Settle it in the comments.",
+      "Comment 🐾 if you watched this more than once."
     ],
     "flashes": [
       "SHE APPROVES",
@@ -168,7 +173,10 @@
       "HE REMEMBERED",
       "LOOK HOW LITTLE",
       "TINY YAWN",
-      "MAKES NO SENSE"
+      "MAKES NO SENSE",
+      "THERE IT IS",
+      "THAT LITTLE SIGH",
+      "HERE WE GO"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -259,7 +267,8 @@
       "Try not to smile watching this — I dare you.",
       "Look how carefully he does this. Nobody showed him how.",
       "Twenty seconds is all this takes. Give it to yourself.",
-      "Nobody taught him this. He just knew."
+      "Nobody taught him this. He just knew.",
+      "This took forty attempts. Here is attempt forty-one."
     ],
     "pinned_comments": [
       "We read every comment on this channel. Say something and find out.",
@@ -283,7 +292,8 @@
       "Small channel, real replies. Comment and we'll talk 🐾",
       "This is the exact kind of thing this channel is for.",
       "Rate the ending out of 10 — I'm giving it a firm 10.",
-      "Name this little one. We're taking suggestions seriously."
+      "Name this little one. We're taking suggestions seriously.",
+      "Tell us in one word how this made you feel 👇"
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
@@ -334,7 +344,8 @@
       "TRY NOT TO SMILE",
       "DAY ONE AT HOME",
       "JUST WAIT 🥺",
-      "CUTEST THING TODAY"
+      "CUTEST THING TODAY",
+      "NOBODY TAUGHT HIM"
     ],
     "title_patterns": [
       "{anchor}: {core}",
@@ -345,7 +356,8 @@
       "Everyone Needs To See This {anchor} | {core}",
       "Wait For The End 🥺 {core}",
       "{core} | Save This For A Bad Day",
-      "{anchor} | {core} ❤️"
+      "{anchor} | {core} ❤️",
+      "The Sweetest {anchor} | {core}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -436,14 +448,16 @@
       "a puppy who fell asleep in a basket of warm laundry",
       "a toddler and puppy taking a nap together",
       "a kitten watching the first snowfall from a warm windowsill",
-      "a kitten who sits on the book every time someone reads"
+      "a kitten who sits on the book every time someone reads",
+      "a kitten meeting the household's grumpy older cat"
     ],
     "voices": [
       "en-US-AnaNeural",
       "en-US-EmmaNeural",
       "en-GB-SoniaNeural",
       "en-US-MichelleNeural",
-      "en-US-AriaNeural"
+      "en-US-AriaNeural",
+      "en-US-JennyNeural"
     ]
   }
 }
