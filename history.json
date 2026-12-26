@@ -47,13 +47,16 @@
       "Stick around. The next one is just as soft as this.",
       "Every day, one gentle story. Subscribe and let it find you.",
       "There is more where this came from. Subscribe and find out.",
-      "We'll be back tomorrow with another one. Follow so you don't miss it."
+      "We'll be back tomorrow with another one. Follow so you don't miss it.",
+      "Subscribe — the next small, sweet thing is one day away.",
+      "Tomorrow's story is already waiting for you. Follow along."
     ],
     "desc_ctas": [
       "Follow SweetSoul Stories for daily feel-good animal and baby moments.",
       "Subscribe for your daily dose of joy — one small, sweet story at a time.",
       "New wholesome moment every single day. Hit subscribe.",
-      "There is a new one of these tomorrow. Subscribe so you catch it."
+      "There is a new one of these tomorrow. Subscribe so you catch it.",
+      "If this made your day, subscribing takes two seconds and keeps them coming."
     ],
     "desc_openers": [
       "{teaser} Watch to the end — the last few seconds are the whole thing.",
@@ -63,11 +66,13 @@
       "A very short {anchor_lc} story with a very large heart. {teaser}",
       "{teaser} Pure, simple, wholesome joy in under a minute.",
       "Saving this one for a rough day. {teaser}",
-      "This one melted us. {teaser}"
+      "This one melted us. {teaser}",
+      "This is the soft part of the internet. {teaser}"
     ],
     "desc_questions": [
       "Who should see this today? Tag them.",
-      "Does your pet have a habit like this? Tell us about it below."
+      "Does your pet have a habit like this? Tell us about it below.",
+      "Be honest — how many times did you rewatch? Comment the number 👇"
     ],
     "flashes": [
       "SHE APPROVES",
@@ -169,7 +174,10 @@
       "NO NOTES",
       "TOOK HER TIME",
       "SO CAREFUL",
-      "PROBLEM SOLVED"
+      "PROBLEM SOLVED",
+      "LOOK 👀",
+      "SLEEPY BOY",
+      "THOSE EYES"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -263,7 +271,8 @@
       "Nobody taught him this. He just knew.",
       "This took forty attempts. Here is attempt forty-one.",
       "A baby, a puppy, and a moment you'll never forget.",
-      "Every morning she does this. Every single morning."
+      "Every morning she does this. Every single morning.",
+      "This one is for anyone having a hard week."
     ],
     "pinned_comments": [
       "We read every comment on this channel. Say something and find out.",
@@ -290,7 +299,8 @@
       "Name this little one. We're taking suggestions seriously.",
       "Tell us in one word how this made you feel 👇",
       "Tag the person who always sends you cute animal videos.",
-      "Somebody tell me I'm not the only one who teared up here."
+      "Somebody tell me I'm not the only one who teared up here.",
+      "Watched it again while uploading it. No regrets."
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
@@ -344,7 +354,8 @@
       "CUTEST THING TODAY",
       "NOBODY TAUGHT HIM",
       "GOING SO BADLY 😭",
-      "GUARDING HIS BABY"
+      "GUARDING HIS BABY",
+      "SHE WAITED ALL DAY"
     ],
     "title_patterns": [
       "{anchor}: {core}",
@@ -358,7 +369,8 @@
       "{anchor} | {core} ❤️",
       "The Sweetest {anchor} | {core}",
       "{core} | {anchor} Done Right",
-      "How Is This Real 🥺 {core}"
+      "How Is This Real 🥺 {core}",
+      "{core} | {anchor} Compilation Worthy"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -452,11 +464,13 @@
       "a kitten who sits on the book every time someone reads",
       "a kitten meeting the household's grumpy older cat",
       "a kitten who sleeps in the fruit bowl and refuses to move",
-      "the way a baby laughs every time the dog sneezes"
+      "the way a baby laughs every time the dog sneezes",
+      "a puppy who falls asleep standing up mid-play"
     ],
     "voices": [
       "en-US-MichelleNeural",
-      "en-GB-SoniaNeural"
+      "en-GB-SoniaNeural",
+      "en-US-AnaNeural"
     ]
   }
 }
