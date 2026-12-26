@@ -10,7 +10,8 @@
       "Subscribe, and let us keep telling you stories worth remembering.",
       "Tell someone this story tonight, and subscribe for the next one.",
       "Subscribe, and share this story with someone small tonight.",
-      "Come back tomorrow. There is always another story worth hearing."
+      "Come back tomorrow. There is always another story worth hearing.",
+      "There is a story here for every night of the week. Subscribe."
     ],
     "topics": [
       [
@@ -272,6 +273,10 @@
       [
         "loyalty",
         "an old horse the farmer is urged to abandon"
+      ],
+      [
+        "persistence",
+        "a girl who tries ninety-nine times to light a lamp in the wind"
       ]
     ]
   }
