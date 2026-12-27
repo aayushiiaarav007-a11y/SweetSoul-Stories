@@ -16,7 +16,9 @@
     "ctas": [
       "Subscribe — there's a new little moment here every single morning.",
       "Stick around. The next one is just as soft as this.",
-      "Follow SweetSoul Stories — tiny stories, big hearts, daily."
+      "Follow SweetSoul Stories — tiny stories, big hearts, daily.",
+      "One good thing a day. Subscribe and let us handle it.",
+      "Follow for daily reminders that small things carry a lot of love."
     ],
     "desc_ctas": [
       "Follow SweetSoul Stories for daily feel-good animal and baby moments.",
@@ -29,7 +31,8 @@
       "Follow for the softest thirty seconds of your day, daily.",
       "If you want more of this in your feed, subscribing is the whole trick.",
       "One good thing a day. Subscribe and we'll handle the rest.",
-      "We post daily. Subscribing means the next one finds you without looking."
+      "We post daily. Subscribing means the next one finds you without looking.",
+      "Subscribe to SweetSoul Stories for a new heartwarming moment every single day."
     ],
     "desc_openers": [
       "{teaser} Watch to the end — the last few seconds are the whole thing.",
@@ -46,7 +49,8 @@
       "We rewatched this more times than we should admit. {teaser}",
       "{anchor} alert: {teaser}",
       "{teaser} Small moment, disproportionate effect on your mood.",
-      "{teaser} The kind of clip you send to one specific person."
+      "{teaser} The kind of clip you send to one specific person.",
+      "{anchor} moments like this are why the internet is worth it. {teaser}"
     ],
     "desc_questions": [
       "Who should see this today? Tag them.",
@@ -57,7 +61,8 @@
       "If this is your kind of thing, comment 🐾 and we'll make more.",
       "Who else needed this today? Say hi in the comments 👋",
       "What was the exact second that got you? Comment the timestamp 👇",
-      "Rate this little one out of 10. No wrong answers."
+      "Rate this little one out of 10. No wrong answers.",
+      "On a scale of 1-10, how cute was that? Comment your score!"
     ],
     "flashes": [
       "SHE APPROVES",
@@ -180,7 +185,10 @@
       "FULL CONCENTRATION",
       "HE CAME BACK",
       "OKAY THEN",
-      "HE HAS OPINIONS"
+      "HE HAS OPINIONS",
+      "FAST ASLEEP",
+      "SAFE AT LAST",
+      "PHYSICS WHO"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -281,12 +289,14 @@
       "Nobody warned the cat about any of this.",
       "She was the smallest one there, and the bravest.",
       "It is the ordinary days that turn out to matter.",
-      "Nobody in this house gets any work done anymore."
+      "Nobody in this house gets any work done anymore.",
+      "Watch him think about it. That's the best bit."
     ],
     "pinned_comments": [
       "We watched this 6 times before uploading it. Sorry not sorry 🐾",
       "Small channel, real replies. Comment and we'll talk 🐾",
-      "Saving this one for a bad day. Recommend you do the same."
+      "Saving this one for a bad day. Recommend you do the same.",
+      "Name this little one. We're taking suggestions seriously."
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
@@ -347,7 +357,8 @@
       "NO SUPERVISION HERE",
       "WATCH TILL THE END",
       "PURE JOY INCOMING",
-      "NOBODY EXPECTED THIS"
+      "NOBODY EXPECTED THIS",
+      "TINY BUT MIGHTY"
     ],
     "title_patterns": [
       "{anchor}: {core}",
@@ -368,7 +379,8 @@
       "This Is Why We Love {anchor}s | {core}",
       "Two Seconds In And I Was Gone | {core}",
       "{core} 💛 Wholesome {anchor}",
-      "Not A Dry Eye | {core}"
+      "Not A Dry Eye | {core}",
+      "This {anchor} Will Melt Your Heart | {core}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -469,12 +481,14 @@
       "a nervous rescue kitten finally purring after a month",
       "a kitten fascinated by a dripping tap",
       "a rescue cat who finally let someone hold her",
-      "a dog who brings his toy to whoever looks sad"
+      "a dog who brings his toy to whoever looks sad",
+      "a kitten learning to play fetch with a laughing toddler"
     ],
     "voices": [
       "en-US-EmmaNeural",
       "en-US-MichelleNeural",
-      "en-GB-SoniaNeural"
+      "en-GB-SoniaNeural",
+      "en-US-AnaNeural"
     ]
   }
 }
