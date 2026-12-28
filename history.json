@@ -1,7 +1,7 @@
 {
   "cycles": {
     "ctas": 31,
-    "desc_ctas": 43,
+    "desc_ctas": 44,
     "desc_openers": 39,
     "desc_questions": 30,
     "flashes": 13,
@@ -26,29 +26,17 @@
       "Every day, one gentle story. Subscribe and let it find you.",
       "Subscribe to SweetSoul Stories — a new little moment like this every day.",
       "We'll be back tomorrow with another one. Follow so you don't miss it.",
-      "If this was your favourite thirty seconds today, subscribe for tomorrow's."
+      "If this was your favourite thirty seconds today, subscribe for tomorrow's.",
+      "Come back tomorrow. There's always another small moment worth seeing.",
+      "Follow now, and tomorrow's story will be waiting for you."
     ],
     "desc_ctas": [
-      "Follow SweetSoul Stories for daily feel-good animal and baby moments.",
-      "Subscribe for your daily dose of joy — one small, sweet story at a time.",
-      "New wholesome moment every single day. Hit subscribe.",
-      "There is a new one of these tomorrow. Subscribe so you catch it.",
-      "If this made your day, subscribing takes two seconds and keeps them coming.",
-      "Hit subscribe — we post a fresh dose of cute daily, and you don't want to miss tomorrow's.",
-      "Subscribe — one small, kind story lands here every single day.",
-      "Follow for the softest thirty seconds of your day, daily.",
-      "If you want more of this in your feed, subscribing is the whole trick.",
-      "One good thing a day. Subscribe and we'll handle the rest.",
-      "We post daily. Subscribing means the next one finds you without looking.",
-      "Subscribe to SweetSoul Stories for a new heartwarming moment every single day.",
-      "Subscribe and let something gentle reach you every day.",
-      "Subscribe for daily proof that the world still has soft edges.",
-      "New wholesome story every day. Subscribe so the next one finds you.",
-      "Subscribe — this channel exists for exactly the day you're having."
+      "If this made your day, subscribing takes two seconds and keeps them coming."
     ],
     "desc_openers": [
       "{teaser} Thirty seconds of {anchor_lc} that asks nothing of you.",
-      "This is the soft part of the internet. {teaser}"
+      "This is the soft part of the internet. {teaser}",
+      "{teaser} The kind of clip you send to one specific person."
     ],
     "desc_questions": [
       "Who should see this today? Tag them.",
@@ -64,7 +52,8 @@
       "What should we call this little one? Best comment wins 🏆",
       "Did this make you smile? Drop a ❤️ in the comments so we know!",
       "What is your pet's most ridiculous habit? Comment below.",
-      "First time here? Say hello in the comments 👋"
+      "First time here? Say hello in the comments 👋",
+      "Would your pet do the same thing? Tell us below 👇"
     ],
     "flashes": [
       "SHE APPROVES",
@@ -202,7 +191,10 @@
       "SOMEHOW YES",
       "HIS OWN WAY",
       "STILL KNOWS HER",
-      "WHAT IS THAT"
+      "WHAT IS THAT",
+      "NO MORE HIDING",
+      "TOGETHER NOW",
+      "IT'S HAPPENING"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -308,7 +300,8 @@
       "This is the first time anyone has been gentle with him.",
       "Nothing dramatic happens here. That's the point.",
       "Nobody expected this, and it changed everything.",
-      "Two seconds in and my heart was gone."
+      "Two seconds in and my heart was gone.",
+      "The bond between these two will warm you to your core."
     ],
     "pinned_comments": [
       "We watched this 6 times before uploading it. Sorry not sorry 🐾",
@@ -318,7 +311,8 @@
       "Somebody tell me I'm not the only one who teared up here.",
       "Tag the person who sends you every animal video. It's their turn.",
       "Genuine question: how did nobody cry filming this?",
-      "Okay but the part at the end though 🥹 What was your favourite second?"
+      "Okay but the part at the end though 🥹 What was your favourite second?",
+      "Genuine question: who is cuter here? Reply with your pick 👇"
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
@@ -384,7 +378,8 @@
       "LOOK AT HIS FACE",
       "THE LOOK AT THE END",
       "HE THINKS HE'S BIG",
-      "THIS MELTED ME"
+      "THIS MELTED ME",
+      "SOMEONE'S ABOUT TO LOSE"
     ],
     "title_patterns": [
       "{anchor}: {core}",
@@ -410,7 +405,8 @@
       "{core} — And It Gets Better",
       "{core} | Wholesome {anchor}",
       "{core} | Softest Thing Today",
-      "The Internet Loves This {anchor} | {core}"
+      "The Internet Loves This {anchor} | {core}",
+      "{anchor} - {core}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -516,11 +512,13 @@
       "a puppy who waits by the window every day for the school bus",
       "a puppy who fell asleep holding the toddler's sleeve",
       "a kitten's first Christmas tree and a lot of poor decisions",
-      "a kitten who hunts snowflakes through the glass"
+      "a kitten who hunts snowflakes through the glass",
+      "a puppy and kitten cuddling under a warm blanket"
     ],
     "voices": [
       "en-US-AnaNeural",
-      "en-GB-SoniaNeural"
+      "en-GB-SoniaNeural",
+      "en-US-EmmaNeural"
     ]
   }
 }
