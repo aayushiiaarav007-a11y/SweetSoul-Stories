@@ -2,7 +2,7 @@
   "cycles": {
     "ctas": 31,
     "desc_ctas": 43,
-    "desc_openers": 38,
+    "desc_openers": 39,
     "desc_questions": 30,
     "flashes": 13,
     "hooks": 5,
@@ -10,7 +10,7 @@
     "screen_hooks": 8,
     "title_patterns": 17,
     "topics": 4,
-    "voices": 116
+    "voices": 117
   },
   "used": {
     "ctas": [
@@ -22,7 +22,9 @@
       "There is more where this came from. Subscribe and find out.",
       "There's a new sweet story here every single day. Come back tomorrow.",
       "Subscribe, and tomorrow this will find you again.",
-      "If your day got a little better, that's all we wanted. Subscribe for more."
+      "If your day got a little better, that's all we wanted. Subscribe for more.",
+      "Every day, one gentle story. Subscribe and let it find you.",
+      "Subscribe to SweetSoul Stories — a new little moment like this every day."
     ],
     "desc_ctas": [
       "Follow SweetSoul Stories for daily feel-good animal and baby moments.",
@@ -38,27 +40,11 @@
       "We post daily. Subscribing means the next one finds you without looking.",
       "Subscribe to SweetSoul Stories for a new heartwarming moment every single day.",
       "Subscribe and let something gentle reach you every day.",
-      "Subscribe for daily proof that the world still has soft edges."
+      "Subscribe for daily proof that the world still has soft edges.",
+      "New wholesome story every day. Subscribe so the next one finds you."
     ],
     "desc_openers": [
-      "{teaser} Watch to the end — the last few seconds are the whole thing.",
-      "{teaser} Nothing dramatic happens here, and that is exactly the point.",
-      "Here is your {anchor_lc} moment for today. {teaser}",
-      "Some days you just need a {anchor_lc} video like this. {teaser}",
-      "A very short {anchor_lc} story with a very large heart. {teaser}",
-      "{teaser} Pure, simple, wholesome joy in under a minute.",
-      "Saving this one for a rough day. {teaser}",
-      "This one melted us. {teaser}",
-      "This is the soft part of the internet. {teaser}",
-      "{teaser} This is the kind of {anchor_lc} moment that makes your whole day better.",
-      "{teaser} Watch it twice — the second time is even sweeter.",
-      "We rewatched this more times than we should admit. {teaser}",
-      "{anchor} alert: {teaser}",
-      "{teaser} Small moment, disproportionate effect on your mood.",
-      "{teaser} The kind of clip you send to one specific person.",
-      "{anchor} moments like this are why the internet is worth it. {teaser}",
-      "{teaser} Thirty seconds of {anchor_lc} that asks nothing of you.",
-      "If you needed a reason to smile today, here it is. {teaser}"
+      "{teaser} Thirty seconds of {anchor_lc} that asks nothing of you."
     ],
     "desc_questions": [
       "Who should see this today? Tag them.",
@@ -72,7 +58,8 @@
       "Rate this little one out of 10. No wrong answers.",
       "On a scale of 1-10, how cute was that? Comment your score!",
       "What should we call this little one? Best comment wins 🏆",
-      "Did this make you smile? Drop a ❤️ in the comments so we know!"
+      "Did this make you smile? Drop a ❤️ in the comments so we know!",
+      "What is your pet's most ridiculous habit? Comment below."
     ],
     "flashes": [
       "SHE APPROVES",
@@ -204,7 +191,10 @@
       "PROUD OF HER",
       "AWWW",
       "THE BEST BIT",
-      "SHE DID IT"
+      "SHE DID IT",
+      "NOBODY MOVES",
+      "STILL THERE",
+      "SOMEHOW YES"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -308,7 +298,8 @@
       "Nobody in this house gets any work done anymore.",
       "Watch him think about it. That's the best bit.",
       "This is the first time anyone has been gentle with him.",
-      "Nothing dramatic happens here. That's the point."
+      "Nothing dramatic happens here. That's the point.",
+      "Nobody expected this, and it changed everything."
     ],
     "pinned_comments": [
       "We watched this 6 times before uploading it. Sorry not sorry 🐾",
@@ -316,7 +307,8 @@
       "Saving this one for a bad day. Recommend you do the same.",
       "Name this little one. We're taking suggestions seriously.",
       "Somebody tell me I'm not the only one who teared up here.",
-      "Tag the person who sends you every animal video. It's their turn."
+      "Tag the person who sends you every animal video. It's their turn.",
+      "Genuine question: how did nobody cry filming this?"
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
@@ -380,7 +372,8 @@
       "NOBODY EXPECTED THIS",
       "TINY BUT MIGHTY",
       "LOOK AT HIS FACE",
-      "THE LOOK AT THE END"
+      "THE LOOK AT THE END",
+      "HE THINKS HE'S BIG"
     ],
     "title_patterns": [
       "{anchor}: {core}",
@@ -404,7 +397,8 @@
       "Not A Dry Eye | {core}",
       "This {anchor} Will Melt Your Heart | {core}",
       "{core} — And It Gets Better",
-      "{core} | Wholesome {anchor}"
+      "{core} | Wholesome {anchor}",
+      "{core} | Softest Thing Today"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -508,15 +502,11 @@
       "a dog who brings his toy to whoever looks sad",
       "a kitten learning to play fetch with a laughing toddler",
       "a puppy who waits by the window every day for the school bus",
-      "a puppy who fell asleep holding the toddler's sleeve"
+      "a puppy who fell asleep holding the toddler's sleeve",
+      "a kitten's first Christmas tree and a lot of poor decisions"
     ],
     "voices": [
-      "en-US-EmmaNeural",
-      "en-US-MichelleNeural",
-      "en-GB-SoniaNeural",
-      "en-US-AnaNeural",
-      "en-US-AriaNeural",
-      "en-US-JennyNeural"
+      "en-US-AnaNeural"
     ]
   }
 }
