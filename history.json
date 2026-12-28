@@ -20,7 +20,9 @@
       "One good thing a day. Subscribe and let us handle it.",
       "Follow for daily reminders that small things carry a lot of love.",
       "There is more where this came from. Subscribe and find out.",
-      "There's a new sweet story here every single day. Come back tomorrow."
+      "There's a new sweet story here every single day. Come back tomorrow.",
+      "Subscribe, and tomorrow this will find you again.",
+      "If your day got a little better, that's all we wanted. Subscribe for more."
     ],
     "desc_ctas": [
       "Follow SweetSoul Stories for daily feel-good animal and baby moments.",
@@ -35,7 +37,8 @@
       "One good thing a day. Subscribe and we'll handle the rest.",
       "We post daily. Subscribing means the next one finds you without looking.",
       "Subscribe to SweetSoul Stories for a new heartwarming moment every single day.",
-      "Subscribe and let something gentle reach you every day."
+      "Subscribe and let something gentle reach you every day.",
+      "Subscribe for daily proof that the world still has soft edges."
     ],
     "desc_openers": [
       "{teaser} Watch to the end — the last few seconds are the whole thing.",
@@ -54,7 +57,8 @@
       "{teaser} Small moment, disproportionate effect on your mood.",
       "{teaser} The kind of clip you send to one specific person.",
       "{anchor} moments like this are why the internet is worth it. {teaser}",
-      "{teaser} Thirty seconds of {anchor_lc} that asks nothing of you."
+      "{teaser} Thirty seconds of {anchor_lc} that asks nothing of you.",
+      "If you needed a reason to smile today, here it is. {teaser}"
     ],
     "desc_questions": [
       "Who should see this today? Tag them.",
@@ -67,7 +71,8 @@
       "What was the exact second that got you? Comment the timestamp 👇",
       "Rate this little one out of 10. No wrong answers.",
       "On a scale of 1-10, how cute was that? Comment your score!",
-      "What should we call this little one? Best comment wins 🏆"
+      "What should we call this little one? Best comment wins 🏆",
+      "Did this make you smile? Drop a ❤️ in the comments so we know!"
     ],
     "flashes": [
       "SHE APPROVES",
@@ -196,7 +201,10 @@
       "PHYSICS WHO",
       "COMMITTED",
       "NEARLY THERE",
-      "PROUD OF HER"
+      "PROUD OF HER",
+      "AWWW",
+      "THE BEST BIT",
+      "SHE DID IT"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -299,14 +307,16 @@
       "It is the ordinary days that turn out to matter.",
       "Nobody in this house gets any work done anymore.",
       "Watch him think about it. That's the best bit.",
-      "This is the first time anyone has been gentle with him."
+      "This is the first time anyone has been gentle with him.",
+      "Nothing dramatic happens here. That's the point."
     ],
     "pinned_comments": [
       "We watched this 6 times before uploading it. Sorry not sorry 🐾",
       "Small channel, real replies. Comment and we'll talk 🐾",
       "Saving this one for a bad day. Recommend you do the same.",
       "Name this little one. We're taking suggestions seriously.",
-      "Somebody tell me I'm not the only one who teared up here."
+      "Somebody tell me I'm not the only one who teared up here.",
+      "Tag the person who sends you every animal video. It's their turn."
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
@@ -369,7 +379,8 @@
       "PURE JOY INCOMING",
       "NOBODY EXPECTED THIS",
       "TINY BUT MIGHTY",
-      "LOOK AT HIS FACE"
+      "LOOK AT HIS FACE",
+      "THE LOOK AT THE END"
     ],
     "title_patterns": [
       "{anchor}: {core}",
@@ -392,7 +403,8 @@
       "{core} 💛 Wholesome {anchor}",
       "Not A Dry Eye | {core}",
       "This {anchor} Will Melt Your Heart | {core}",
-      "{core} — And It Gets Better"
+      "{core} — And It Gets Better",
+      "{core} | Wholesome {anchor}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -495,14 +507,16 @@
       "a rescue cat who finally let someone hold her",
       "a dog who brings his toy to whoever looks sad",
       "a kitten learning to play fetch with a laughing toddler",
-      "a puppy who waits by the window every day for the school bus"
+      "a puppy who waits by the window every day for the school bus",
+      "a puppy who fell asleep holding the toddler's sleeve"
     ],
     "voices": [
       "en-US-EmmaNeural",
       "en-US-MichelleNeural",
       "en-GB-SoniaNeural",
       "en-US-AnaNeural",
-      "en-US-AriaNeural"
+      "en-US-AriaNeural",
+      "en-US-JennyNeural"
     ]
   }
 }
