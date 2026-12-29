@@ -32,19 +32,23 @@
       "Stay for tomorrow's story. It's just as soft as this one.",
       "If you smiled, that's the whole job done. Subscribe for more.",
       "Follow SweetSoul Stories — we keep the gentle ones coming.",
-      "One tiny story a day, every day. Subscribe so you catch the next."
+      "One tiny story a day, every day. Subscribe so you catch the next.",
+      "If you needed this today, subscribe — we'll be here again tomorrow.",
+      "If that helped even a little, subscribe and we'll do it again tomorrow."
     ],
     "desc_ctas": [
       "If this made your day, subscribing takes two seconds and keeps them coming.",
       "New wholesome story every day. Subscribe so the next one finds you.",
-      "Subscribe — this channel exists for exactly the day you're having."
+      "Subscribe — this channel exists for exactly the day you're having.",
+      "There is a new one of these tomorrow. Subscribe so you catch it."
     ],
     "desc_openers": [
       "{teaser} Thirty seconds of {anchor_lc} that asks nothing of you.",
       "This is the soft part of the internet. {teaser}",
       "{teaser} The kind of clip you send to one specific person.",
       "{teaser} Small moment, disproportionate effect on your mood.",
-      "Here is your {anchor_lc} moment for today. {teaser}"
+      "Here is your {anchor_lc} moment for today. {teaser}",
+      "Saving this one for a rough day. {teaser}"
     ],
     "desc_questions": [
       "Who should see this today? Tag them.",
@@ -63,7 +67,8 @@
       "First time here? Say hello in the comments 👋",
       "Would your pet do the same thing? Tell us below 👇",
       "Comment 🐾 if you watched this more than once.",
-      "Comment where you're watching from — we love seeing the map fill up 🌍"
+      "Comment where you're watching from — we love seeing the map fill up 🌍",
+      "Tag someone who needs to see this right now."
     ],
     "flashes": [
       "SHE APPROVES",
@@ -210,7 +215,10 @@
       "ANY SECOND NOW",
       "KEEP GOING",
       "HOLD ON 🥹",
-      "CERTIFIED CUTE"
+      "CERTIFIED CUTE",
+      "WELL THEN 😭",
+      "HERE IT COMES",
+      "TOO PURE"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -319,7 +327,8 @@
       "Two seconds in and my heart was gone.",
       "The bond between these two will warm you to your core.",
       "This dog has been waiting for this moment his whole life.",
-      "This tiny thing changed one family forever."
+      "This tiny thing changed one family forever.",
+      "Some friendships do not need words at all."
     ],
     "pinned_comments": [
       "We watched this 6 times before uploading it. Sorry not sorry 🐾",
@@ -332,7 +341,8 @@
       "Okay but the part at the end though 🥹 What was your favourite second?",
       "Genuine question: who is cuter here? Reply with your pick 👇",
       "Be honest, how many times did you watch this? I'll go first: eleven.",
-      "Does your pet do this too? I need to know it's not just this one."
+      "Does your pet do this too? I need to know it's not just this one.",
+      "If this made you smile, that's all we wanted today ❤️"
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
@@ -401,7 +411,8 @@
       "THIS MELTED ME",
       "SOMEONE'S ABOUT TO LOSE",
       "HIS FIRST TIME",
-      "TAKE THIRTY SECONDS"
+      "TAKE THIRTY SECONDS",
+      "THIS JUST HAPPENED"
     ],
     "title_patterns": [
       "{anchor}: {core}",
@@ -430,7 +441,8 @@
       "The Internet Loves This {anchor} | {core}",
       "{anchor} - {core}",
       "{anchor}: {core} 😭❤️",
-      "{anchor} That Fixed My Whole Day | {core}"
+      "{anchor} That Fixed My Whole Day | {core}",
+      "{core} | Daily Dose Of Cute"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -539,14 +551,16 @@
       "a kitten who hunts snowflakes through the glass",
       "a puppy and kitten cuddling under a warm blanket",
       "a rescue kitten finding a forever home",
-      "a toddler teaching a puppy to sit"
+      "a toddler teaching a puppy to sit",
+      "two dogs who each wait for their own child at the gate"
     ],
     "voices": [
       "en-US-AnaNeural",
       "en-GB-SoniaNeural",
       "en-US-EmmaNeural",
       "en-US-JennyNeural",
-      "en-US-MichelleNeural"
+      "en-US-MichelleNeural",
+      "en-US-AriaNeural"
     ]
   }
 }
