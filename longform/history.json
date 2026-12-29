@@ -11,7 +11,8 @@
       "Tell someone this story tonight, and subscribe for the next one.",
       "Subscribe, and share this story with someone small tonight.",
       "Come back tomorrow. There is always another story worth hearing.",
-      "There is a story here for every night of the week. Subscribe."
+      "There is a story here for every night of the week. Subscribe.",
+      "That is the end of today's story. Follow along for tomorrow's."
     ],
     "topics": [
       [
@@ -277,6 +278,10 @@
       [
         "persistence",
         "a girl who tries ninety-nine times to light a lamp in the wind"
+      ],
+      [
+        "bravery",
+        "a girl who walks through a storm to warn a sleeping village"
       ]
     ]
   }
