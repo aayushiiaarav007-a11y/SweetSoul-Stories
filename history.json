@@ -28,15 +28,19 @@
       "We'll be back tomorrow with another one. Follow so you don't miss it.",
       "If this was your favourite thirty seconds today, subscribe for tomorrow's.",
       "Come back tomorrow. There's always another small moment worth seeing.",
-      "Follow now, and tomorrow's story will be waiting for you."
+      "Follow now, and tomorrow's story will be waiting for you.",
+      "Stay for tomorrow's story. It's just as soft as this one.",
+      "If you smiled, that's the whole job done. Subscribe for more."
     ],
     "desc_ctas": [
-      "If this made your day, subscribing takes two seconds and keeps them coming."
+      "If this made your day, subscribing takes two seconds and keeps them coming.",
+      "New wholesome story every day. Subscribe so the next one finds you."
     ],
     "desc_openers": [
       "{teaser} Thirty seconds of {anchor_lc} that asks nothing of you.",
       "This is the soft part of the internet. {teaser}",
-      "{teaser} The kind of clip you send to one specific person."
+      "{teaser} The kind of clip you send to one specific person.",
+      "{teaser} Small moment, disproportionate effect on your mood."
     ],
     "desc_questions": [
       "Who should see this today? Tag them.",
@@ -53,7 +57,8 @@
       "Did this make you smile? Drop a ❤️ in the comments so we know!",
       "What is your pet's most ridiculous habit? Comment below.",
       "First time here? Say hello in the comments 👋",
-      "Would your pet do the same thing? Tell us below 👇"
+      "Would your pet do the same thing? Tell us below 👇",
+      "Comment 🐾 if you watched this more than once."
     ],
     "flashes": [
       "SHE APPROVES",
@@ -194,7 +199,10 @@
       "WHAT IS THAT",
       "NO MORE HIDING",
       "TOGETHER NOW",
-      "IT'S HAPPENING"
+      "IT'S HAPPENING",
+      "GOOD LUCK 😅",
+      "NO BRAKES",
+      "ANY SECOND NOW"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -301,7 +309,8 @@
       "Nothing dramatic happens here. That's the point.",
       "Nobody expected this, and it changed everything.",
       "Two seconds in and my heart was gone.",
-      "The bond between these two will warm you to your core."
+      "The bond between these two will warm you to your core.",
+      "This dog has been waiting for this moment his whole life."
     ],
     "pinned_comments": [
       "We watched this 6 times before uploading it. Sorry not sorry 🐾",
@@ -312,7 +321,8 @@
       "Tag the person who sends you every animal video. It's their turn.",
       "Genuine question: how did nobody cry filming this?",
       "Okay but the part at the end though 🥹 What was your favourite second?",
-      "Genuine question: who is cuter here? Reply with your pick 👇"
+      "Genuine question: who is cuter here? Reply with your pick 👇",
+      "Be honest, how many times did you watch this? I'll go first: eleven."
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
@@ -379,7 +389,8 @@
       "THE LOOK AT THE END",
       "HE THINKS HE'S BIG",
       "THIS MELTED ME",
-      "SOMEONE'S ABOUT TO LOSE"
+      "SOMEONE'S ABOUT TO LOSE",
+      "HIS FIRST TIME"
     ],
     "title_patterns": [
       "{anchor}: {core}",
@@ -406,7 +417,8 @@
       "{core} | Wholesome {anchor}",
       "{core} | Softest Thing Today",
       "The Internet Loves This {anchor} | {core}",
-      "{anchor} - {core}"
+      "{anchor} - {core}",
+      "{anchor}: {core} 😭❤️"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -513,12 +525,14 @@
       "a puppy who fell asleep holding the toddler's sleeve",
       "a kitten's first Christmas tree and a lot of poor decisions",
       "a kitten who hunts snowflakes through the glass",
-      "a puppy and kitten cuddling under a warm blanket"
+      "a puppy and kitten cuddling under a warm blanket",
+      "a rescue kitten finding a forever home"
     ],
     "voices": [
       "en-US-AnaNeural",
       "en-GB-SoniaNeural",
-      "en-US-EmmaNeural"
+      "en-US-EmmaNeural",
+      "en-US-JennyNeural"
     ]
   }
 }
