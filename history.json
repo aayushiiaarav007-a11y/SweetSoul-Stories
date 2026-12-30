@@ -40,7 +40,9 @@
       "SweetSoul Stories, every day, for the days you need something kind.",
       "New story every day, no exceptions. Follow SweetSoul Stories.",
       "That's today's dose of soft. Follow for tomorrow's.",
-      "Save this channel for the days you need something soft. Subscribe."
+      "Save this channel for the days you need something soft. Subscribe.",
+      "Follow for more of this. Tomorrow's is already written.",
+      "Stay a while. We post something gentle here every day."
     ],
     "desc_ctas": [
       "If this made your day, subscribing takes two seconds and keeps them coming.",
@@ -49,7 +51,8 @@
       "There is a new one of these tomorrow. Subscribe so you catch it.",
       "Follow SweetSoul Stories for daily feel-good animal and baby moments.",
       "Subscribe and let something gentle reach you every day.",
-      "If you want more of this in your feed, subscribing is the whole trick."
+      "If you want more of this in your feed, subscribing is the whole trick.",
+      "Follow for the softest thirty seconds of your day, daily."
     ],
     "desc_openers": [
       "{teaser} Thirty seconds of {anchor_lc} that asks nothing of you.",
@@ -60,7 +63,8 @@
       "Saving this one for a rough day. {teaser}",
       "This one melted us. {teaser}",
       "A very short {anchor_lc} story with a very large heart. {teaser}",
-      "We rewatched this more times than we should admit. {teaser}"
+      "We rewatched this more times than we should admit. {teaser}",
+      "{teaser} Pure, simple, wholesome joy in under a minute."
     ],
     "desc_questions": [
       "Who should see this today? Tag them.",
@@ -83,14 +87,18 @@
       "Tag someone who needs to see this right now.",
       "Cat person or dog person? Settle it in the comments.",
       "One word for how this made you feel. Go 👇",
-      "Comment 🥹 if the ending got you too."
+      "Comment 🥹 if the ending got you too.",
+      "Did you watch with the sound on or off? Genuinely curious 👇"
     ],
     "flashes": [
       "IT'S HAPPENING",
       "HE CAME BACK",
       "HERE WE GO",
       "PLOT TWIST",
-      "ZERO REGRETS"
+      "ZERO REGRETS",
+      "NO NOTES",
+      "TINY YAWN",
+      "TRUST 🤍"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -203,7 +211,8 @@
       "Some friendships do not need words at all.",
       "This baby's reaction is absolutely priceless.",
       "He is very proud of himself and he should be.",
-      "It is not going to work, and he is going to try anyway."
+      "It is not going to work, and he is going to try anyway.",
+      "This is what being chosen looks like."
     ],
     "pinned_comments": [
       "We watched this 6 times before uploading it. Sorry not sorry 🐾",
@@ -220,7 +229,8 @@
       "If this made you smile, that's all we wanted today ❤️",
       "If you made it to the end, you're my favourite kind of person 🤍",
       "Watched it again while uploading it. No regrets.",
-      "We read every comment on this channel. Say something and find out."
+      "We read every comment on this channel. Say something and find out.",
+      "This is the exact kind of thing this channel is for."
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
@@ -293,7 +303,8 @@
       "THIS JUST HAPPENED",
       "LAST ONE LEFT",
       "YOU'LL WATCH TWICE",
-      "SHE RUNS THIS HOUSE"
+      "SHE RUNS THIS HOUSE",
+      "HE FINALLY RELAXED"
     ],
     "title_patterns": [
       "{anchor}: {core}",
@@ -326,7 +337,8 @@
       "{core} | Daily Dose Of Cute",
       "You'll Watch This Twice | {core}",
       "{anchor} You Need To See: {core}",
-      "I Watched This 10 Times | {core}"
+      "I Watched This 10 Times | {core}",
+      "{anchor}: {core} — Stay Till The End"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -439,12 +451,14 @@
       "two dogs who each wait for their own child at the gate",
       "a cat who sleeps on the pregnant owner's lap every evening",
       "a dog and a rabbit who nap in the same basket",
-      "a kitten who hides in the same shoe every evening"
+      "a kitten who hides in the same shoe every evening",
+      "a scared puppy who hid for a week and then chose one person"
     ],
     "voices": [
       "en-US-JennyNeural",
       "en-US-AriaNeural",
-      "en-US-EmmaNeural"
+      "en-US-EmmaNeural",
+      "en-US-MichelleNeural"
     ]
   }
 }
