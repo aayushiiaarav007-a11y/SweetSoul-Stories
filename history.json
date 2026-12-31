@@ -52,7 +52,9 @@
       "That's all for today. Follow along and we'll see you tomorrow.",
       "Subscribe for one small, kind story a day. That's all we do here.",
       "Subscribe for more of the quiet, lovely parts of the internet.",
-      "New story, same warmth, every day. Subscribe so you don't miss it."
+      "New story, same warmth, every day. Subscribe so you don't miss it.",
+      "Subscribe for daily proof that the world still has soft edges.",
+      "One small, sweet story every day. Subscribe and we'll see you tomorrow."
     ],
     "desc_ctas": [
       "If this made your day, subscribing takes two seconds and keeps them coming.",
@@ -67,7 +69,8 @@
       "Subscribe for daily proof that the world still has soft edges.",
       "One good thing a day. Subscribe and we'll handle the rest.",
       "We post daily. Subscribing means the next one finds you without looking.",
-      "New wholesome moment every single day. Hit subscribe."
+      "New wholesome moment every single day. Hit subscribe.",
+      "Subscribe for your daily dose of joy — one small, sweet story at a time."
     ],
     "desc_openers": [
       "{teaser} Thirty seconds of {anchor_lc} that asks nothing of you.",
@@ -84,13 +87,15 @@
       "{teaser} Watch to the end — the last few seconds are the whole thing.",
       "If you needed a reason to smile today, here it is. {teaser}",
       "{teaser} Watch it twice — the second time is even sweeter.",
-      "{teaser} Nothing dramatic happens here, and that is exactly the point."
+      "{teaser} Nothing dramatic happens here, and that is exactly the point.",
+      "{anchor} alert: {teaser}"
     ],
     "desc_questions": [
       "One word for how this made you feel. Go 👇",
       "Comment 🐾 if you watched this more than once.",
       "On a scale of 1-10, how cute was that? Comment your score!",
-      "What should we call this little one? Best comment wins 🏆"
+      "What should we call this little one? Best comment wins 🏆",
+      "Rate this little one out of 10. No wrong answers."
     ],
     "flashes": [
       "IT'S HAPPENING",
@@ -115,7 +120,10 @@
       "EVERY DAY THIS",
       "SHE DECIDED",
       "STILL GOING",
-      "DIDN'T SEE IT"
+      "DIDN'T SEE IT",
+      "THE BEST BIT",
+      "HIS OWN WAY",
+      "TOO CUTE"
     ],
     "hooks": [
       "This is the sweetest thing I've filmed all year.",
@@ -234,7 +242,8 @@
       "Confidence: enormous. Coordination: none.",
       "He does not know he is being kind. He just is.",
       "This kind of thing does not happen twice.",
-      "This is going about as well as you'd expect."
+      "This is going about as well as you'd expect.",
+      "She has never lost this game and she is not about to."
     ],
     "pinned_comments": [
       "We watched this 6 times before uploading it. Sorry not sorry 🐾",
@@ -257,7 +266,8 @@
       "What should tomorrow's story be about? Best idea gets made.",
       "Comment 🐾 and we'll reply to every single one today.",
       "Fun fact: this took 40 takes of nothing happening before THIS happened 😅",
-      "Cat person or dog person? Deciding this in the comments today."
+      "Cat person or dog person? Deciding this in the comments today.",
+      "New here? Welcome. We do this every single day 🐾"
     ],
     "screen_hooks": [
       "HE CHECKS ON HER",
@@ -336,7 +346,8 @@
       "HE CHOSE HER",
       "IT GETS BETTER",
       "DON'T SCROLL PAST",
-      "TINY AND FEARLESS"
+      "TINY AND FEARLESS",
+      "SHE PICKED THE BABY"
     ],
     "title_patterns": [
       "{anchor}: {core}",
@@ -375,7 +386,8 @@
       "{core} 🐾 {anchor}",
       "Someone Send Help 🥹 {core}",
       "{core} | Proof The Internet Is Fine",
-      "{core} | You Have To See This"
+      "{core} | You Have To See This",
+      "Nobody Expected This | {core}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -494,12 +506,14 @@
       "a kitten and an old dog who share one favourite chair",
       "a puppy who brings one sock to every visitor as a gift",
       "a dog who walks the child to the school gate and back",
-      "a kitten learning to jump and misjudging every distance"
+      "a kitten learning to jump and misjudging every distance",
+      "a puppy who has decided the mailbox is his enemy"
     ],
     "voices": [
       "en-US-AnaNeural",
       "en-US-EmmaNeural",
-      "en-GB-SoniaNeural"
+      "en-GB-SoniaNeural",
+      "en-US-JennyNeural"
     ]
   }
 }
