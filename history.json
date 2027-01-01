@@ -15,13 +15,17 @@
   "used": {
     "ctas": [
       "There is more where this came from. Subscribe and find out.",
-      "If that helped even a little, subscribe and we'll do it again tomorrow."
+      "If that helped even a little, subscribe and we'll do it again tomorrow.",
+      "That's today's dose of soft. Follow for tomorrow's.",
+      "Subscribe and let something gentle find you every day."
     ],
     "desc_ctas": [
-      "New wholesome story every day. Subscribe so the next one finds you."
+      "New wholesome story every day. Subscribe so the next one finds you.",
+      "One good thing a day. Subscribe and we'll handle the rest."
     ],
     "desc_openers": [
-      "A very short {anchor_lc} story with a very large heart. {teaser}"
+      "A very short {anchor_lc} story with a very large heart. {teaser}",
+      "Saving this one for a rough day. {teaser}"
     ],
     "desc_questions": [
       "One word for how this made you feel. Go 👇",
@@ -31,7 +35,8 @@
       "Rate this little one out of 10. No wrong answers.",
       "What should tomorrow's story be about? We read every comment.",
       "Who else needed this today? Say hi in the comments 👋",
-      "Which part made you smile the most? Tell us in the comments 👇"
+      "Which part made you smile the most? Tell us in the comments 👇",
+      "Does your pet have a habit like this? Tell us about it below."
     ],
     "flashes": [
       "IT'S HAPPENING",
@@ -68,10 +73,14 @@
       "OH NO 😭",
       "PROUD OF HER",
       "PURE JOY",
-      "EARS UP 🥺"
+      "EARS UP 🥺",
+      "TOOK HER TIME",
+      "SAFE AT LAST",
+      "BIG WORLD, SMALL PUP"
     ],
     "hooks": [
-      "She has never lost this game and she is not about to."
+      "She has never lost this game and she is not about to.",
+      "That little sigh at the end broke me."
     ],
     "pinned_comments": [
       "We watched this 6 times before uploading it. Sorry not sorry 🐾",
@@ -98,13 +107,16 @@
       "New here? Welcome. We do this every single day 🐾",
       "Sound on is a completely different video, by the way 🔊",
       "Tell us in one word how this made you feel 👇",
-      "Tag the person who always sends you cute animal videos."
+      "Tag the person who always sends you cute animal videos.",
+      "One word for how this made you feel. Mine was 'oh'."
     ],
     "screen_hooks": [
-      "THE GENTLEST BOY"
+      "THE GENTLEST BOY",
+      "IT GETS BETTER"
     ],
     "title_patterns": [
-      "Two Seconds In And I Was Gone | {core}"
+      "Two Seconds In And I Was Gone | {core}",
+      "{core} | Wholesome {anchor}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -227,10 +239,12 @@
       "a puppy who has decided the mailbox is his enemy",
       "a puppy discovering snow for the first time",
       "a kitten meeting a bowl of water for the first time",
-      "a three-legged puppy outrunning everyone at the park"
+      "a three-legged puppy outrunning everyone at the park",
+      "a kitten meeting a feather and losing the fight"
     ],
     "voices": [
-      "en-US-AnaNeural"
+      "en-US-AnaNeural",
+      "en-GB-SoniaNeural"
     ]
   }
 }
