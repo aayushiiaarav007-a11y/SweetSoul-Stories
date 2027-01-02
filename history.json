@@ -19,17 +19,21 @@
       "That's today's dose of soft. Follow for tomorrow's.",
       "Subscribe and let something gentle find you every day.",
       "That's all for today. Follow along and we'll see you tomorrow.",
-      "Follow SweetSoul Stories — we keep the gentle ones coming."
+      "Follow SweetSoul Stories — we keep the gentle ones coming.",
+      "Subscribe to SweetSoul Stories and let the good part reach you daily.",
+      "Subscribe for daily proof that the world still has soft edges."
     ],
     "desc_ctas": [
       "New wholesome story every day. Subscribe so the next one finds you.",
       "One good thing a day. Subscribe and we'll handle the rest.",
-      "Subscribe — this channel exists for exactly the day you're having."
+      "Subscribe — this channel exists for exactly the day you're having.",
+      "Subscribe — one small, kind story lands here every single day."
     ],
     "desc_openers": [
       "A very short {anchor_lc} story with a very large heart. {teaser}",
       "Saving this one for a rough day. {teaser}",
-      "We rewatched this more times than we should admit. {teaser}"
+      "We rewatched this more times than we should admit. {teaser}",
+      "{teaser} Nothing dramatic happens here, and that is exactly the point."
     ],
     "desc_questions": [
       "One word for how this made you feel. Go 👇",
@@ -41,7 +45,8 @@
       "Who else needed this today? Say hi in the comments 👋",
       "Which part made you smile the most? Tell us in the comments 👇",
       "Does your pet have a habit like this? Tell us about it below.",
-      "What was the exact second that got you? Comment the timestamp 👇"
+      "What was the exact second that got you? Comment the timestamp 👇",
+      "Cat person or dog person? Settle it in the comments."
     ],
     "flashes": [
       "IT'S HAPPENING",
@@ -84,12 +89,16 @@
       "BIG WORLD, SMALL PUP",
       "TOTALLY WORTH IT",
       "THE PAWS",
-      "FIRST TIME"
+      "FIRST TIME",
+      "THE TAIL 🥹",
+      "ALMOST GOT IT",
+      "NEW FAVOURITE"
     ],
     "hooks": [
       "She has never lost this game and she is not about to.",
       "That little sigh at the end broke me.",
-      "Some friendships do not need words at all."
+      "Some friendships do not need words at all.",
+      "Some moments are too small to photograph and too big to forget."
     ],
     "pinned_comments": [
       "We watched this 6 times before uploading it. Sorry not sorry 🐾",
@@ -118,17 +127,20 @@
       "Tell us in one word how this made you feel 👇",
       "Tag the person who always sends you cute animal videos.",
       "One word for how this made you feel. Mine was 'oh'.",
-      "Rate the ending out of 10 — I'm giving it a firm 10."
+      "Rate the ending out of 10 — I'm giving it a firm 10.",
+      "Which second got you? Drop the timestamp and we'll compare."
     ],
     "screen_hooks": [
       "THE GENTLEST BOY",
       "IT GETS BETTER",
-      "THE ENDING THOUGH"
+      "THE ENDING THOUGH",
+      "THIS IS NEW TO HIM"
     ],
     "title_patterns": [
       "Two Seconds In And I Was Gone | {core}",
       "{core} | Wholesome {anchor}",
-      "{anchor} Moment Of The Day | {core}"
+      "{anchor} Moment Of The Day | {core}",
+      "{anchor}: {core}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -253,12 +265,14 @@
       "a kitten meeting a bowl of water for the first time",
       "a three-legged puppy outrunning everyone at the park",
       "a kitten meeting a feather and losing the fight",
-      "a kitten who has claimed the warmest laundry basket"
+      "a kitten who has claimed the warmest laundry basket",
+      "a kitten who insists on supervising bath time"
     ],
     "voices": [
       "en-US-AnaNeural",
       "en-GB-SoniaNeural",
-      "en-US-AriaNeural"
+      "en-US-AriaNeural",
+      "en-US-JennyNeural"
     ]
   }
 }
