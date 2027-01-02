@@ -6,7 +6,7 @@
     "desc_questions": 31,
     "flashes": 14,
     "hooks": 6,
-    "pinned_comments": 24,
+    "pinned_comments": 25,
     "screen_hooks": 9,
     "title_patterns": 18,
     "topics": 4,
@@ -23,21 +23,25 @@
       "Subscribe to SweetSoul Stories and let the good part reach you daily.",
       "Subscribe for daily proof that the world still has soft edges.",
       "There's a new sweet story here every single day. Come back tomorrow.",
-      "If your day got a little better, that's all we wanted. Subscribe for more."
+      "If your day got a little better, that's all we wanted. Subscribe for more.",
+      "Every day, one gentle story. Subscribe and let it find you.",
+      "If this made you smile, SweetSoul Stories has one of these for you daily."
     ],
     "desc_ctas": [
       "New wholesome story every day. Subscribe so the next one finds you.",
       "One good thing a day. Subscribe and we'll handle the rest.",
       "Subscribe — this channel exists for exactly the day you're having.",
       "Subscribe — one small, kind story lands here every single day.",
-      "If this made your day, subscribing takes two seconds and keeps them coming."
+      "If this made your day, subscribing takes two seconds and keeps them coming.",
+      "Follow SweetSoul Stories for daily feel-good animal and baby moments."
     ],
     "desc_openers": [
       "A very short {anchor_lc} story with a very large heart. {teaser}",
       "Saving this one for a rough day. {teaser}",
       "We rewatched this more times than we should admit. {teaser}",
       "{teaser} Nothing dramatic happens here, and that is exactly the point.",
-      "Some days you just need a {anchor_lc} video like this. {teaser}"
+      "Some days you just need a {anchor_lc} video like this. {teaser}",
+      "{anchor} moments like this are why the internet is worth it. {teaser}"
     ],
     "desc_questions": [
       "One word for how this made you feel. Go 👇",
@@ -51,7 +55,8 @@
       "Does your pet have a habit like this? Tell us about it below.",
       "What was the exact second that got you? Comment the timestamp 👇",
       "Cat person or dog person? Settle it in the comments.",
-      "Tag someone who needs to see this right now."
+      "Tag someone who needs to see this right now.",
+      "Did you watch with the sound on or off? Genuinely curious 👇"
     ],
     "flashes": [
       "IT'S HAPPENING",
@@ -100,59 +105,37 @@
       "NEW FAVOURITE",
       "DID YOU SEE",
       "WHAT IS THAT",
-      "WELL THEN 😭"
+      "WELL THEN 😭",
+      "SLOWLY NOW",
+      "SO CAREFUL",
+      "ALWAYS GENTLE"
     ],
     "hooks": [
       "She has never lost this game and she is not about to.",
       "That little sigh at the end broke me.",
       "Some friendships do not need words at all.",
       "Some moments are too small to photograph and too big to forget.",
-      "There is nothing careful about this, and that is the beauty."
+      "There is nothing careful about this, and that is the beauty.",
+      "It took four seconds for these two to become inseparable."
     ],
     "pinned_comments": [
-      "We watched this 6 times before uploading it. Sorry not sorry 🐾",
-      "Small channel, real replies. Comment and we'll talk 🐾",
-      "Saving this one for a bad day. Recommend you do the same.",
-      "Name this little one. We're taking suggestions seriously.",
-      "Somebody tell me I'm not the only one who teared up here.",
-      "Tag the person who sends you every animal video. It's their turn.",
-      "Genuine question: how did nobody cry filming this?",
-      "Okay but the part at the end though 🥹 What was your favourite second?",
-      "Genuine question: who is cuter here? Reply with your pick 👇",
-      "Be honest, how many times did you watch this? I'll go first: eleven.",
-      "Does your pet do this too? I need to know it's not just this one.",
-      "If this made you smile, that's all we wanted today ❤️",
-      "If you made it to the end, you're my favourite kind of person 🤍",
-      "Watched it again while uploading it. No regrets.",
-      "We read every comment on this channel. Say something and find out.",
-      "This is the exact kind of thing this channel is for.",
-      "The last three seconds are the reason this exists 🥹",
-      "What should tomorrow's story be about? Best idea gets made.",
-      "Comment 🐾 and we'll reply to every single one today.",
-      "Fun fact: this took 40 takes of nothing happening before THIS happened 😅",
-      "Cat person or dog person? Deciding this in the comments today.",
-      "New here? Welcome. We do this every single day 🐾",
-      "Sound on is a completely different video, by the way 🔊",
-      "Tell us in one word how this made you feel 👇",
-      "Tag the person who always sends you cute animal videos.",
-      "One word for how this made you feel. Mine was 'oh'.",
-      "Rate the ending out of 10 — I'm giving it a firm 10.",
-      "Which second got you? Drop the timestamp and we'll compare.",
-      "If this showed up at the right moment for you today, say so 👇"
+      "Watched it again while uploading it. No regrets."
     ],
     "screen_hooks": [
       "THE GENTLEST BOY",
       "IT GETS BETTER",
       "THE ENDING THOUGH",
       "THIS IS NEW TO HIM",
-      "THIS IS TRUST"
+      "THIS IS TRUST",
+      "SHE NEVER MISSES"
     ],
     "title_patterns": [
       "Two Seconds In And I Was Gone | {core}",
       "{core} | Wholesome {anchor}",
       "{anchor} Moment Of The Day | {core}",
       "{anchor}: {core}",
-      "This Is Why We Love {anchor}s | {core}"
+      "This Is Why We Love {anchor}s | {core}",
+      "{core} (Try Not To Smile) | {anchor}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -279,14 +262,16 @@
       "a kitten meeting a feather and losing the fight",
       "a kitten who has claimed the warmest laundry basket",
       "a kitten who insists on supervising bath time",
-      "a toddler reading a picture book to three sleepy puppies"
+      "a toddler reading a picture book to three sleepy puppies",
+      "a dog carrying his blanket to a crying baby"
     ],
     "voices": [
       "en-US-AnaNeural",
       "en-GB-SoniaNeural",
       "en-US-AriaNeural",
       "en-US-JennyNeural",
-      "en-US-EmmaNeural"
+      "en-US-EmmaNeural",
+      "en-US-MichelleNeural"
     ]
   }
 }
