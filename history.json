@@ -21,19 +21,23 @@
       "That's all for today. Follow along and we'll see you tomorrow.",
       "Follow SweetSoul Stories — we keep the gentle ones coming.",
       "Subscribe to SweetSoul Stories and let the good part reach you daily.",
-      "Subscribe for daily proof that the world still has soft edges."
+      "Subscribe for daily proof that the world still has soft edges.",
+      "There's a new sweet story here every single day. Come back tomorrow.",
+      "If your day got a little better, that's all we wanted. Subscribe for more."
     ],
     "desc_ctas": [
       "New wholesome story every day. Subscribe so the next one finds you.",
       "One good thing a day. Subscribe and we'll handle the rest.",
       "Subscribe — this channel exists for exactly the day you're having.",
-      "Subscribe — one small, kind story lands here every single day."
+      "Subscribe — one small, kind story lands here every single day.",
+      "If this made your day, subscribing takes two seconds and keeps them coming."
     ],
     "desc_openers": [
       "A very short {anchor_lc} story with a very large heart. {teaser}",
       "Saving this one for a rough day. {teaser}",
       "We rewatched this more times than we should admit. {teaser}",
-      "{teaser} Nothing dramatic happens here, and that is exactly the point."
+      "{teaser} Nothing dramatic happens here, and that is exactly the point.",
+      "Some days you just need a {anchor_lc} video like this. {teaser}"
     ],
     "desc_questions": [
       "One word for how this made you feel. Go 👇",
@@ -46,7 +50,8 @@
       "Which part made you smile the most? Tell us in the comments 👇",
       "Does your pet have a habit like this? Tell us about it below.",
       "What was the exact second that got you? Comment the timestamp 👇",
-      "Cat person or dog person? Settle it in the comments."
+      "Cat person or dog person? Settle it in the comments.",
+      "Tag someone who needs to see this right now."
     ],
     "flashes": [
       "IT'S HAPPENING",
@@ -92,13 +97,17 @@
       "FIRST TIME",
       "THE TAIL 🥹",
       "ALMOST GOT IT",
-      "NEW FAVOURITE"
+      "NEW FAVOURITE",
+      "DID YOU SEE",
+      "WHAT IS THAT",
+      "WELL THEN 😭"
     ],
     "hooks": [
       "She has never lost this game and she is not about to.",
       "That little sigh at the end broke me.",
       "Some friendships do not need words at all.",
-      "Some moments are too small to photograph and too big to forget."
+      "Some moments are too small to photograph and too big to forget.",
+      "There is nothing careful about this, and that is the beauty."
     ],
     "pinned_comments": [
       "We watched this 6 times before uploading it. Sorry not sorry 🐾",
@@ -128,19 +137,22 @@
       "Tag the person who always sends you cute animal videos.",
       "One word for how this made you feel. Mine was 'oh'.",
       "Rate the ending out of 10 — I'm giving it a firm 10.",
-      "Which second got you? Drop the timestamp and we'll compare."
+      "Which second got you? Drop the timestamp and we'll compare.",
+      "If this showed up at the right moment for you today, say so 👇"
     ],
     "screen_hooks": [
       "THE GENTLEST BOY",
       "IT GETS BETTER",
       "THE ENDING THOUGH",
-      "THIS IS NEW TO HIM"
+      "THIS IS NEW TO HIM",
+      "THIS IS TRUST"
     ],
     "title_patterns": [
       "Two Seconds In And I Was Gone | {core}",
       "{core} | Wholesome {anchor}",
       "{anchor} Moment Of The Day | {core}",
-      "{anchor}: {core}"
+      "{anchor}: {core}",
+      "This Is Why We Love {anchor}s | {core}"
     ],
     "topics": [
       "a puppy who greets every single person on the morning walk",
@@ -266,13 +278,15 @@
       "a three-legged puppy outrunning everyone at the park",
       "a kitten meeting a feather and losing the fight",
       "a kitten who has claimed the warmest laundry basket",
-      "a kitten who insists on supervising bath time"
+      "a kitten who insists on supervising bath time",
+      "a toddler reading a picture book to three sleepy puppies"
     ],
     "voices": [
       "en-US-AnaNeural",
       "en-GB-SoniaNeural",
       "en-US-AriaNeural",
-      "en-US-JennyNeural"
+      "en-US-JennyNeural",
+      "en-US-EmmaNeural"
     ]
   }
 }
